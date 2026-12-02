@@ -381,6 +381,55 @@ Example for "gee":
 
 Return ONLY the JSON object.`;
 
+/**
+ * Collect the complete string values from a JSON array named `key`, even if
+ * the text was cut off partway through the array (or the object).
+ * @param {string} text - Raw model output
+ * @param {string} key - Array property name, e.g. "packages"
+ * @returns {string[]} Complete strings found in that array
+ */
+function salvageStringArray(text, key) {
+  const start = text.search(new RegExp(`"${key}"\\s*:\\s*\\[`));
+  if (start === -1) return [];
+  const rest = text.slice(text.indexOf('[', start) + 1);
+  const end = rest.indexOf(']');
+  const body = end === -1 ? rest : rest.slice(0, end);
+  // Only strings with a closing quote count, so a name cut off mid-word is dropped
+  return [...body.matchAll(/"((?:[^"\\]|\\.)*)"/g)].map(m => m[1]);
+}
+
+/**
+ * Parse Claude's search reply into package suggestions and search terms.
+ * Falls back to recovering complete entries when the JSON is invalid,
+ * typically because the reply hit the token limit.
+ * @param {string} responseText - Raw model output
+ * @returns {{packages: string[], terms: string[], salvaged: boolean}}
+ */
+function parseAIResponse(responseText) {
+  const text = responseText || '';
+  const jsonMatch = text.match(/\{[\s\S]*\}/);
+  if (jsonMatch) {
+    try {
+      const parsed = JSON.parse(jsonMatch[0]);
+      return {
+        packages: Array.isArray(parsed.packages) ? parsed.packages.filter(p => typeof p === 'string') : [],
+        terms: Array.isArray(parsed.terms) ? parsed.terms.filter(t => typeof t === 'string') : [],
+        salvaged: false
+      };
+    } catch (err) {
+      // fall through to salvage
+    }
+  }
+  const packages = salvageStringArray(text, 'packages');
+  const terms = salvageStringArray(text, 'terms');
+  if (packages.length === 0 && terms.length === 0) {
+    console.error('Failed to parse AI response:', text);
+  } else {
+    console.warn(`Recovered ${packages.length} packages and ${terms.length} terms from an incomplete AI response`);
+  }
+  return { packages, terms, salvaged: true };
+}
+
 // Allowed origins for CORS
 const ALLOWED_ORIGINS = [
   'https://rwarehouse.netlify.app',
@@ -524,19 +573,11 @@ exports.handler = async function(event, context) {
       .map(block => block.text)
       .join('');
 
-    // Parse JSON response
-    let aiPackages = [];
-    let searchTerms = [];
-    try {
-      const jsonMatch = responseText.match(/\{[\s\S]*\}/);
-      if (jsonMatch) {
-        const parsed = JSON.parse(jsonMatch[0]);
-        aiPackages = parsed.packages || [];
-        searchTerms = parsed.terms || [];
-      }
-    } catch (parseError) {
-      console.error('Failed to parse AI response:', responseText);
+    if (response.stop_reason === 'max_tokens') {
+      console.warn(`Claude reply hit the ${config.limits.maxTokens.search}-token limit; recovering what parsed`);
     }
+
+    const { packages: aiPackages, terms: searchTerms } = parseAIResponse(responseText);
 
     console.log(`Claude suggested: ${aiPackages.join(', ')}`);
     console.log(`Claude search terms: ${searchTerms.join(', ')}`);
@@ -643,6 +684,7 @@ module.exports.buildDocumentIndex = buildDocumentIndex;
 module.exports.calculateFieldBM25 = calculateFieldBM25;
 module.exports.searchPackages = searchPackages;
 module.exports.loadPackages = loadPackages;
+module.exports.parseAIResponse = parseAIResponse;
 module.exports.localIndexPaths = localIndexPaths;
 module.exports.BM25_K1 = BM25_K1;
 module.exports.BM25_B = BM25_B;
