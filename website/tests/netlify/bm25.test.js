@@ -1,3 +1,6 @@
+// Don't read the real bundled index; tests supply packages via mocked fetch
+process.env.SEARCH_INDEX_PATH = '/nonexistent/packages-search.json';
+
 // bm25.test.js
 // Tests for BM25 search algorithm implementation
 

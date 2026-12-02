@@ -895,6 +895,32 @@ function getCachedSearch(query) {
   return cache[q] || null;
 }
 
+const AI_SEARCH_TIMEOUT_MS = 15000;
+
+// Why an AI search failed, so the fallback notice can say what happened
+// and handleSearch can decide whether a retry is worthwhile.
+// reason: 'timeout' | 'network' | 'server' | 'busy' | 'rejected'
+class AISearchError extends Error {
+  constructor(reason, message) {
+    super(message);
+    this.name = 'AISearchError';
+    this.reason = reason;
+  }
+}
+
+// Failures worth one retry: a second attempt usually reaches a warm
+// function instance. Rate limits ('busy') and bad requests are not retried.
+const RETRYABLE_AI_ERRORS = new Set(['timeout', 'network', 'server']);
+
+const AI_FALLBACK_NOTICES = {
+  timeout: 'AI search took too long — showing keyword results. Search again to retry AI search.',
+  network: 'Couldn’t reach AI search (check your connection) — showing keyword results.',
+  server: 'AI search ran into a problem — showing keyword results.',
+  busy: 'AI search is busy — showing keyword results. Try again in a minute.',
+  rejected: 'AI search couldn’t handle that query — showing keyword results.',
+  empty: 'AI search found no matching packages — showing keyword results.'
+};
+
 // AI-powered semantic search with caching
 async function aiSearch(query) {
   // Check cache first
@@ -906,23 +932,35 @@ async function aiSearch(query) {
 
   // Call API with timeout (Netlify functions have 10s limit)
   const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 15000);
+  const timeoutId = setTimeout(() => controller.abort(), AI_SEARCH_TIMEOUT_MS);
 
   try {
     console.log('Calling AI search API for:', query);
-    const response = await fetch('/api/search', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ query }),
-      signal: controller.signal
-    });
+    let response;
+    try {
+      response = await fetch('/api/search', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query }),
+        signal: controller.signal
+      });
+    } catch (error) {
+      if (error.name === 'AbortError') {
+        console.warn('AI search timed out');
+        throw new AISearchError('timeout', 'AI search timed out');
+      }
+      throw new AISearchError('network', `AI search request failed: ${error.message}`);
+    }
 
     clearTimeout(timeoutId);
 
     if (!response.ok) {
       const errorData = await response.json().catch(() => ({}));
       console.error('AI search returned error:', response.status, errorData);
-      throw new Error(`AI search failed: ${response.status}`);
+      const reason = response.status === 429 ? 'busy'
+        : response.status >= 500 ? 'server'
+        : 'rejected';
+      throw new AISearchError(reason, `AI search failed: ${response.status}`);
     }
 
     const data = await response.json();
@@ -935,12 +973,8 @@ async function aiSearch(query) {
     }
 
     return lookupPackages(packageNames);
-  } catch (error) {
+  } finally {
     clearTimeout(timeoutId);
-    if (error.name === 'AbortError') {
-      console.warn('AI search timed out');
-    }
-    throw error;
   }
 }
 
@@ -989,21 +1023,34 @@ async function handleSearch() {
     </div>
   `;
 
+  const fallBackToLocal = (reason) => {
+    const localResults = searchPackages(query);
+    renderSearchResults(localResults, 'search-results',
+      AI_FALLBACK_NOTICES[reason] || AI_FALLBACK_NOTICES.server);
+  };
+
   try {
-    // Try AI search first
-    const results = await aiSearch(query);
+    // Try AI search first, retrying once on transient failures
+    let results;
+    try {
+      results = await aiSearch(query);
+    } catch (error) {
+      if (!RETRYABLE_AI_ERRORS.has(error.reason)) throw error;
+      console.warn(`AI search failed (${error.reason}), retrying once:`, error);
+      const loading = resultsContainer.querySelector('.search-loading');
+      if (loading) loading.textContent = 'Still searching with AI...';
+      results = await aiSearch(query);
+    }
 
     if (results.length > 0) {
       renderSearchResults(results);
     } else {
       // Fall back to local search if AI returns nothing
-      const localResults = searchPackages(query);
-      renderSearchResults(localResults, 'search-results', 'AI search unavailable — showing local results');
+      fallBackToLocal('empty');
     }
   } catch (error) {
     console.warn('AI search failed, using local search:', error);
-    const localResults = searchPackages(query);
-    renderSearchResults(localResults, 'search-results', 'AI search unavailable — showing local results');
+    fallBackToLocal(error.reason);
   } finally {
     isSearching = false;
   }

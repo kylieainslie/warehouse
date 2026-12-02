@@ -2,6 +2,8 @@
 // Netlify serverless function for AI-powered semantic search
 // Uses Claude to expand queries, then searches package metadata
 
+const fs = require('fs');
+const path = require('path');
 const Anthropic = require('@anthropic-ai/sdk');
 const config = require('./config');
 const { rateLimitMiddleware } = require('./rate-limiter');
@@ -14,12 +16,58 @@ let packagesCache = null;
 let docIndexCache = null;
 
 /**
- * Load the package search index from the deployed site.
+ * Places the search index may be found when bundled with the function
+ * (see `included_files` in netlify.toml). Where Netlify puts included files
+ * relative to the function code depends on the bundler, so several
+ * locations are tried. SEARCH_INDEX_PATH overrides the list (used in tests).
+ * @returns {string[]} Candidate file paths, in the order to try them
+ */
+function localIndexPaths() {
+  if (process.env.SEARCH_INDEX_PATH) return [process.env.SEARCH_INDEX_PATH];
+  const relative = path.join('data', 'packages-search.json');
+  return [
+    path.resolve(__dirname, '..', '..', relative),
+    path.resolve(process.cwd(), relative),
+    process.env.LAMBDA_TASK_ROOT && path.resolve(process.env.LAMBDA_TASK_ROOT, relative)
+  ].filter(Boolean);
+}
+
+/**
+ * Read the search index from a file bundled with the function.
+ * Much faster on a cold start than downloading it from the site.
+ * @returns {Array<Object>|null} Array of package objects, or null if not found
+ */
+function loadLocalPackages() {
+  for (const file of localIndexPaths()) {
+    try {
+      if (!fs.existsSync(file)) continue;
+      const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+      const packages = data.packages || data;
+      if (Array.isArray(packages) && packages.length > 0) {
+        console.log(`Loaded ${packages.length} packages from bundled file ${file}`);
+        return packages;
+      }
+    } catch (err) {
+      console.error(`Failed to read bundled index ${file}:`, err.message);
+    }
+  }
+  return null;
+}
+
+/**
+ * Load the package search index, preferring the copy bundled with the
+ * function and falling back to downloading it from the deployed site.
  * Results are cached in memory for the lifetime of the function instance.
  * @returns {Promise<Array<Object>>} Array of package objects
  */
 async function loadPackages() {
   if (packagesCache) return packagesCache;
+
+  const local = loadLocalPackages();
+  if (local) {
+    packagesCache = local;
+    return packagesCache;
+  }
 
   try {
     // Fetch from the deployed site - use lightweight search index
@@ -594,6 +642,8 @@ module.exports.calculateIDF = calculateIDF;
 module.exports.buildDocumentIndex = buildDocumentIndex;
 module.exports.calculateFieldBM25 = calculateFieldBM25;
 module.exports.searchPackages = searchPackages;
+module.exports.loadPackages = loadPackages;
+module.exports.localIndexPaths = localIndexPaths;
 module.exports.BM25_K1 = BM25_K1;
 module.exports.BM25_B = BM25_B;
 module.exports.FIELD_WEIGHTS = FIELD_WEIGHTS;
