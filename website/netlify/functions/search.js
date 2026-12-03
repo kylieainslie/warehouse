@@ -2,9 +2,12 @@
 // Netlify serverless function for AI-powered semantic search
 // Uses Claude to expand queries, then searches package metadata
 
+const fs = require('fs');
+const path = require('path');
 const Anthropic = require('@anthropic-ai/sdk');
 const config = require('./config');
 const { rateLimitMiddleware } = require('./rate-limiter');
+const { withAuditLog } = require('./audit-log');
 
 // Cache for package data (loaded once per cold start)
 let packagesCache = null;
@@ -14,12 +17,58 @@ let packagesCache = null;
 let docIndexCache = null;
 
 /**
- * Load the package search index from the deployed site.
+ * Places the search index may be found when bundled with the function
+ * (see `included_files` in netlify.toml). Where Netlify puts included files
+ * relative to the function code depends on the bundler, so several
+ * locations are tried. SEARCH_INDEX_PATH overrides the list (used in tests).
+ * @returns {string[]} Candidate file paths, in the order to try them
+ */
+function localIndexPaths() {
+  if (process.env.SEARCH_INDEX_PATH) return [process.env.SEARCH_INDEX_PATH];
+  const relative = path.join('data', 'packages-search.json');
+  return [
+    path.resolve(__dirname, '..', '..', relative),
+    path.resolve(process.cwd(), relative),
+    process.env.LAMBDA_TASK_ROOT && path.resolve(process.env.LAMBDA_TASK_ROOT, relative)
+  ].filter(Boolean);
+}
+
+/**
+ * Read the search index from a file bundled with the function.
+ * Much faster on a cold start than downloading it from the site.
+ * @returns {Array<Object>|null} Array of package objects, or null if not found
+ */
+function loadLocalPackages() {
+  for (const file of localIndexPaths()) {
+    try {
+      if (!fs.existsSync(file)) continue;
+      const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+      const packages = data.packages || data;
+      if (Array.isArray(packages) && packages.length > 0) {
+        console.log(`Loaded ${packages.length} packages from bundled file ${file}`);
+        return packages;
+      }
+    } catch (err) {
+      console.error(`Failed to read bundled index ${file}:`, err.message);
+    }
+  }
+  return null;
+}
+
+/**
+ * Load the package search index, preferring the copy bundled with the
+ * function and falling back to downloading it from the deployed site.
  * Results are cached in memory for the lifetime of the function instance.
  * @returns {Promise<Array<Object>>} Array of package objects
  */
 async function loadPackages() {
   if (packagesCache) return packagesCache;
+
+  const local = loadLocalPackages();
+  if (local) {
+    packagesCache = local;
+    return packagesCache;
+  }
 
   try {
     // Fetch from the deployed site - use lightweight search index
@@ -333,6 +382,75 @@ Example for "gee":
 
 Return ONLY the JSON object.`;
 
+/**
+ * Collect the complete string values from a JSON array named `key`, even if
+ * the text was cut off partway through the array (or the object).
+ * @param {string} text - Raw model output
+ * @param {string} key - Array property name, e.g. "packages"
+ * @returns {string[]} Complete strings found in that array
+ */
+function salvageStringArray(text, key) {
+  const start = text.search(new RegExp(`"${key}"\\s*:\\s*\\[`));
+  if (start === -1) return [];
+  // Walk the array character by character so that brackets and escaped quotes
+  // inside strings (e.g. "credible interval [0,1]") don't end the array early
+  const values = [];
+  let current = null; // raw text of the string being read, or null when outside one
+  for (let i = text.indexOf('[', start) + 1; i < text.length; i++) {
+    const ch = text[i];
+    if (current === null) {
+      if (ch === ']') break;
+      if (ch === '"') current = '';
+    } else if (ch === '\\') {
+      current += ch + (text[i + 1] ?? '');
+      i++;
+    } else if (ch === '"') {
+      // Only strings with a closing quote count, so a name cut off mid-word is dropped
+      try {
+        values.push(JSON.parse(`"${current}"`));
+      } catch (err) {
+        values.push(current);
+      }
+      current = null;
+    } else {
+      current += ch;
+    }
+  }
+  return values;
+}
+
+/**
+ * Parse Claude's search reply into package suggestions and search terms.
+ * Falls back to recovering complete entries when the JSON is invalid,
+ * typically because the reply hit the token limit.
+ * @param {string} responseText - Raw model output
+ * @returns {{packages: string[], terms: string[], salvaged: boolean}}
+ */
+function parseAIResponse(responseText) {
+  const text = responseText || '';
+  const jsonMatch = text.match(/\{[\s\S]*\}/);
+  if (jsonMatch) {
+    try {
+      const parsed = JSON.parse(jsonMatch[0]);
+      return {
+        packages: Array.isArray(parsed.packages) ? parsed.packages.filter(p => typeof p === 'string') : [],
+        terms: Array.isArray(parsed.terms) ? parsed.terms.filter(t => typeof t === 'string') : [],
+        salvaged: false
+      };
+    } catch (err) {
+      // fall through to salvage
+    }
+  }
+  const packages = salvageStringArray(text, 'packages');
+  const terms = salvageStringArray(text, 'terms');
+  if (packages.length === 0 && terms.length === 0) {
+    console.error('Failed to parse AI response:', text);
+  } else {
+    console.warn(`Recovered ${packages.length} packages and ${terms.length} terms from an incomplete AI response`);
+  }
+  return { packages, terms, salvaged: true };
+}
+
 // Allowed origins for CORS
 const ALLOWED_ORIGINS = [
   'https://rwarehouse.netlify.app',
@@ -359,7 +477,7 @@ function getCorsOrigin(event) {
  * @param {Object} context - Netlify function context
  * @returns {Promise<Object>} HTTP response with matched packages
  */
-exports.handler = async function(event, context) {
+exports.handler = withAuditLog('search', async function(event, context) {
   // CORS headers
   const headers = {
     'Content-Type': 'application/json',
@@ -434,8 +552,6 @@ exports.handler = async function(event, context) {
       };
     }
 
-    console.log(`Processing search query: "${query.trim()}"`);
-
     // Check for exact package name match BEFORE calling Claude API
     // This saves API tokens for direct package lookups like "ggplot2" or "dplyr"
     const queryLower = query.trim().toLowerCase();
@@ -476,19 +592,11 @@ exports.handler = async function(event, context) {
       .map(block => block.text)
       .join('');
 
-    // Parse JSON response
-    let aiPackages = [];
-    let searchTerms = [];
-    try {
-      const jsonMatch = responseText.match(/\{[\s\S]*\}/);
-      if (jsonMatch) {
-        const parsed = JSON.parse(jsonMatch[0]);
-        aiPackages = parsed.packages || [];
-        searchTerms = parsed.terms || [];
-      }
-    } catch (parseError) {
-      console.error('Failed to parse AI response:', responseText);
+    if (response.stop_reason === 'max_tokens') {
+      console.warn(`Claude reply hit the ${config.limits.maxTokens.search}-token limit; recovering what parsed`);
     }
+
+    const { packages: aiPackages, terms: searchTerms } = parseAIResponse(responseText);
 
     console.log(`Claude suggested: ${aiPackages.join(', ')}`);
     console.log(`Claude search terms: ${searchTerms.join(', ')}`);
@@ -583,7 +691,7 @@ exports.handler = async function(event, context) {
       })
     };
   }
-};
+});
 
 // Export helper functions and constants for testing
 module.exports.tokenize = tokenize;
@@ -594,6 +702,9 @@ module.exports.calculateIDF = calculateIDF;
 module.exports.buildDocumentIndex = buildDocumentIndex;
 module.exports.calculateFieldBM25 = calculateFieldBM25;
 module.exports.searchPackages = searchPackages;
+module.exports.loadPackages = loadPackages;
+module.exports.parseAIResponse = parseAIResponse;
+module.exports.localIndexPaths = localIndexPaths;
 module.exports.BM25_K1 = BM25_K1;
 module.exports.BM25_B = BM25_B;
 module.exports.FIELD_WEIGHTS = FIELD_WEIGHTS;

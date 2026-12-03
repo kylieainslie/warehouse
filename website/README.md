@@ -2,7 +2,7 @@
 
 **Find R packages by what they do, not what they're called.**
 
-[thewarehouse-pkg.netlify.app](https://thewarehouse-pkg.netlify.app/)
+[rwarehouse.netlify.app](https://rwarehouse.netlify.app/)
 
 ## What is this?
 

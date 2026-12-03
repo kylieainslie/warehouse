@@ -9,6 +9,8 @@ on:
 jobs:
   update-data:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write   # push the data commit and upload the pkgmatch index release asset
     timeout-minutes: 150
 
     defaults:
@@ -31,7 +33,7 @@ jobs:
 
       - name: Install R packages
         run: |
-          Rscript -e 'install.packages(c("httr2", "jsonlite", "dplyr", "purrr", "DBI", "RSQLite", "tibble", "stringr", "googlesheets4", "gargle"))'
+          Rscript -e 'install.packages(c("httr2", "jsonlite", "dplyr", "purrr", "DBI", "RSQLite", "tibble", "stringr", "googlesheets4", "gargle", "pkgmatch"))'
 
       # --- Packages ---
 
@@ -66,6 +68,29 @@ jobs:
       - name: Export JSON files
         run: |
           Rscript -e 'source("R/export_json.R"); export_all()'
+
+      # --- pkgmatch index ---
+      # Lets pkgmatch / rwarehouse search all Warehouse packages offline.
+      # Published as a release asset (not committed) so the repo doesn't grow
+      # by ~4 MB a week. Failures here must not block the weekly data update.
+
+      - name: Build pkgmatch index
+        id: pkgmatch_index
+        continue-on-error: true
+        run: |
+          Rscript -e 'source("R/export_pkgmatch.R"); export_pkgmatch_index()'
+
+      - name: Publish pkgmatch index
+        if: steps.pkgmatch_index.outcome == 'success'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh release view pkgmatch-index >/dev/null 2>&1; then
+            gh release create pkgmatch-index --title "pkgmatch index (updated weekly)" --latest=false \
+              --notes "BM25 index of all Warehouse packages for pkgmatch. Rebuilt weekly by the Update Data workflow. Use with pkgmatch::pkgmatch_similar_pkgs(query, idfs = readRDS(\"warehouse-bm25.Rds\")). warehouse-bm25.json records the build date, pkgmatch version and md5."
+          fi
+          gh release upload pkgmatch-index data/pkgmatch/warehouse-bm25.Rds data/pkgmatch/warehouse-bm25.json --clobber
 
       # --- Discover ---
 
