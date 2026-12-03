@@ -390,29 +390,42 @@ function topicMatches(packages, query, limit = 10) {
   return out;
 }
 
-// How many topic matches to interleave near the top of the results. Tested
-// on 20 benchmark queries: 2 lifts topic packages (crime -> ozcrime) without
-// pushing out popular packages Claude finds for other queries.
-const TOPIC_SLOTS = 2;
+// How many topic matches compete with Claude's suggestions for the top places
+const TOPIC_POOL = 10;
+
+// Reciprocal rank fusion constant (the usual value). Larger values flatten
+// the difference between ranks.
+const RRF_K = 60;
 
 /**
- * Interleave a few topic matches with the ranked results, after the first:
- * r1, t1, r2, t2, r3, ... so each one displaces at most one result.
- * @param {string[]} ranked - Results in order (Claude's suggestions first)
- * @param {string[]} topics - Topic matches in order
- * @param {number} slots - How many topic matches to interleave
- * @returns {string[]} Results without duplicates
+ * Rank packages from several ranked lists with reciprocal rank fusion: each
+ * list gives a package 1 / (RRF_K + rank), and the scores are summed. No list
+ * comes first automatically: the top of each list scores the same, and a
+ * package in several lists ranks above one in a single list.
+ * @param {string[][]} rankings - Ranked lists of package names (best first)
+ * @param {number} limit - Maximum number of names to return
+ * @param {string[]} tiebreak - Ranking that orders packages with equal
+ *   scores (e.g. the top of two lists); otherwise the best single rank wins
+ * @returns {string[]} Combined ranking
  */
-function interleaveTopics(ranked, topics, slots = TOPIC_SLOTS) {
-  const extra = topics.slice(0, slots);
-  const out = ranked.slice(0, 1);
-  let i = 0;
-  for (const name of ranked.slice(1)) {
-    if (i < extra.length) out.push(extra[i++]);
-    out.push(name);
+function fuseRankings(rankings, limit = 100, tiebreak = []) {
+  const scores = new Map();
+  const bestRank = new Map();
+  for (const list of rankings) {
+    const seen = new Set();
+    list.forEach((name, i) => {
+      if (seen.has(name)) return; // count each package once per list
+      seen.add(name);
+      scores.set(name, (scores.get(name) || 0) + 1 / (RRF_K + i + 1));
+      bestRank.set(name, Math.min(bestRank.get(name) ?? Infinity, i));
+    });
   }
-  out.push(...extra.slice(i));
-  return [...new Set(out)];
+  const tieRank = new Map(tiebreak.map((name, i) => [name, i]));
+  const tie = name => tieRank.get(name) ?? Infinity;
+  return [...scores.keys()]
+    .sort((a, b) => (scores.get(b) - scores.get(a)) || (tie(a) - tie(b)) ||
+      (bestRank.get(a) - bestRank.get(b)))
+    .slice(0, limit);
 }
 
 // System prompt - Claude recommends packages based on its knowledge
@@ -766,36 +779,22 @@ exports.handler = withAuditLog('search', async function(event, context) {
     const allTerms = [query.trim(), ...filteredTerms];
     const dbMatches = searchPackages(packages, allTerms, MAX_RESULTS);
 
-    // Combine: Claude's suggestions first, then DB matches
-    const packageSet = new Set();
-    const ranked = [];
+    // Claude's suggestions that exist in our database, with our spelling
+    const byLowerName = new Map(packages.map(p => [p.package_name.toLowerCase(), p.package_name]));
+    const aiMatches = [...new Set(aiPackages
+      .map(name => byLowerName.get(String(name).toLowerCase()))
+      .filter(Boolean))];
 
-    // Add Claude's suggestions that exist in our database
-    for (const name of aiPackages) {
-      if (ranked.length >= MAX_RESULTS) break;
-      const found = packages.find(p =>
-        p.package_name.toLowerCase() === name.toLowerCase()
-      );
-      if (found && !packageSet.has(found.package_name)) {
-        packageSet.add(found.package_name);
-        ranked.push(found.package_name);
-      }
-    }
-
-    // Add database search results
-    for (const name of dbMatches) {
-      if (ranked.length >= MAX_RESULTS) break;
-      if (!packageSet.has(name)) {
-        packageSet.add(name);
-        ranked.push(name);
-      }
-    }
-
-    // Packages literally about the topic (e.g. "crime" -> crimedata, ozcrime)
-    // can be missing from Claude's suggestions and buried by its extra search
-    // terms; interleave the top ones near the top
-    const finalResults = interleaveTopics(ranked, topicMatches(packages, query.trim()))
-      .slice(0, MAX_RESULTS);
+    // Top places: Claude's suggestions and packages literally about the topic
+    // (e.g. "crime" -> crimedata, ozcrime) ranked together, neither first by
+    // default. Then the remaining keyword matches.
+    const topics = topicMatches(packages, query.trim(), TOPIC_POOL);
+    const finalResults = [...new Set([
+      // Ties (e.g. Claude's #1 and the top topic match) go to the better
+      // keyword match for the query and Claude's terms
+      ...fuseRankings([aiMatches, topics], MAX_RESULTS, dbMatches),
+      ...dbMatches
+    ])].slice(0, MAX_RESULTS);
 
     return {
       statusCode: 200,
@@ -839,7 +838,7 @@ module.exports.buildDocumentIndex = buildDocumentIndex;
 module.exports.calculateFieldBM25 = calculateFieldBM25;
 module.exports.searchPackages = searchPackages;
 module.exports.topicMatches = topicMatches;
-module.exports.interleaveTopics = interleaveTopics;
+module.exports.fuseRankings = fuseRankings;
 module.exports.loadPackages = loadPackages;
 module.exports.parseAIResponse = parseAIResponse;
 module.exports.homepageUrl = homepageUrl;

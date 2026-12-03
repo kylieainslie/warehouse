@@ -4,7 +4,7 @@
 
 const path = require('path');
 process.env.SEARCH_INDEX_PATH = '/nonexistent';
-const { topicMatches, interleaveTopics } = require(path.join(__dirname, '../../netlify/functions/search.js'));
+const { topicMatches, fuseRankings } = require(path.join(__dirname, '../../netlify/functions/search.js'));
 
 const packages = [
   { package_name: 'ozcrime', title: 'Tidy Australian Crime Data', description: 'Crime statistics.' },
@@ -39,22 +39,33 @@ describe('topicMatches', () => {
   });
 });
 
-describe('interleaveTopics', () => {
-  test('puts topic matches between results, after the first', () => {
-    expect(interleaveTopics(['spatstat', 'sf', 'leaflet', 'MASS'], ['ozcrime', 'ukpolice'], 2))
-      .toEqual(['spatstat', 'ozcrime', 'sf', 'ukpolice', 'leaflet', 'MASS']);
+describe('fuseRankings', () => {
+  test("Claude's picks aren't automatically first", () => {
+    // Claude suggests general tools; the topic matches are about crime
+    const ai = ['spatstat', 'sf', 'leaflet', 'MASS', 'ozcrime'];
+    const topics = ['crimedata', 'ozcrime', 'ukpolice'];
+    const fused = fuseRankings([ai, topics]);
+    // ozcrime is in both lists, so it beats everything in only one
+    expect(fused[0]).toBe('ozcrime');
+    // The top of each list ranks equally: crimedata sits beside spatstat
+    expect(fused.slice(1, 3)).toEqual(expect.arrayContaining(['spatstat', 'crimedata']));
+    // 3rd topic match ties with Claude's 3rd pick, and beats its 4th
+    expect(fused.indexOf('ukpolice')).toBeLessThan(fused.indexOf('MASS'));
   });
 
-  test('uses at most `slots` topic matches and drops duplicates', () => {
-    expect(interleaveTopics(['a', 'b', 'c'], ['b', 'x', 'y'], 2)).toEqual(['a', 'b', 'x', 'c']);
+  test('ties go to the tie-break ranking, not to the first list', () => {
+    expect(fuseRankings([['a'], ['b']], 10, ['b', 'a'])).toEqual(['b', 'a']);
+    // Without a tie-break ranking, the best single rank and then list order decide
+    expect(fuseRankings([['a', 'b'], ['c']])).toEqual(['a', 'c', 'b']);
   });
 
-  test('appends topic matches when there are few results', () => {
-    expect(interleaveTopics([], ['ozcrime', 'ukpolice'], 2)).toEqual(['ozcrime', 'ukpolice']);
-    expect(interleaveTopics(['spatstat'], ['ozcrime'], 2)).toEqual(['spatstat', 'ozcrime']);
+  test('duplicates within a list count once, and limit is applied', () => {
+    expect(fuseRankings([['a', 'a', 'b'], ['b']])).toEqual(['b', 'a']);
+    expect(fuseRankings([['a', 'b', 'c']], 2)).toEqual(['a', 'b']);
   });
 
-  test('no topic matches leaves results unchanged', () => {
-    expect(interleaveTopics(['plotly', 'ggiraph'], [], 2)).toEqual(['plotly', 'ggiraph']);
+  test('empty input gives no results', () => {
+    expect(fuseRankings([])).toEqual([]);
+    expect(fuseRankings([[], []])).toEqual([]);
   });
 });
