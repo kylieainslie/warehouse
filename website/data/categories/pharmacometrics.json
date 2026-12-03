@@ -125,9 +125,18 @@
     "maintainer": "Kyle T Baron <kyleb@metrumrg.com>",
     "url": "https://github.com/metrumresearchgroup/mrgsolve",
     "exports": [],
-    "topics": ["mrgsolve", "ode", "r", "rstats"],
+    "topics": [
+      "mrgsolve",
+      "ode",
+      "r",
+      "rstats"
+    ],
     "score": "NA",
-    "stars": 175
+    "stars": 175,
+    "cran_version": "2.0.1",
+    "published": "2026-05-20",
+    "downloads": 2243,
+    "revdeps": 6
   },
   {
     "id": 19835,
@@ -242,7 +251,12 @@
     "maintainer": "Kyle Baron <kyleb@metrumrg.com>",
     "url": "https://github.com/metrumresearchgroup/pmtables",
     "exports": [],
-    "topics": ["latex", "rstats", "table", "tex"],
+    "topics": [
+      "latex",
+      "rstats",
+      "table",
+      "tex"
+    ],
     "score": "NA",
     "stars": 11
   },

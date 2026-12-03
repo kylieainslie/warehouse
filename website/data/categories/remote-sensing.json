@@ -1227,7 +1227,11 @@
     "stars": 594,
     "primary_category": "spatial",
     "source_universe": "rspatial",
-    "search_text": "terra Spatial Data Analysis Methods for spatial data analysis with vector (points,\nlines, polygons) and raster (grid) data. Methods for vector\ndata include geometric operations such as intersect and buffer.\nRaster methods include local, focal, global, zonal and\ngeometric operations. The predict and interpolate methods\nfacilitate the use of regression type (interpolation, machine\nlearning) models for spatial prediction, including with\nsatellite remote sensing data. Processing of very large files\nis supported. See the manual and tutorials on\n<https://rspatial.org/> to get started. %in% activeCat activeCat<- add_abline add_box add_grid add_legend add_mtext add<- addCats adjacent aggregate align all.equal allNA animate app approximate ar_info area Arith as.array as.bool as.contour as.data.frame as.factor as.int as.lines as.list as.matrix as.points as.polygons as.raster atan_2 atan2 autocor barplot bestMatch blocks boundaries boxplot buffer cartogram catalyze categories cats cbind2 cellFromRowCol cellFromRowColCombine cellFromXY cells cellSize centroids chunk clamp clamp_ts classify clearance clearVSIcache click colFromCell colFromX colMeans colorize colSums coltab coltab<- combineGeoms combineLevels compare Compare compareGeom concats contour convHull costDist countNA cover crds crop crosstab crs crs<- datatype deepcopy delaunay densify density depth depth<- depthName depthName<- depthUnit depthUnit<- describe diff direction disagg distance divide dots draw droplevels elongate emptyGeoms erase expanse ext ext<- extend extract extractAlong extractRange fileBlocksize fillHoles fillTime flip flowAccumulation focal focal3D focalCpp focalMat focalPairs focalReg focalValues forceCCW free_RAM freq gaps gdal gdalCache geom geomtype getGDALconfig getTileExtents global graticule gridDist gridDistance halo has.colors has.RGB has.time hasMinMax hasValues head hist hull identical ifel image impose inext init inMemory inset interpIDW interpNear interpolate intersect is.bool is.empty is.factor is.flipped is.int is.lines is.lonlat is.num is.points is.polygons is.related is.rotated is.valid isFALSE isTRUE k_means lapp layerCor levels libVersion linearUnits lines logic Logic longnames longnames<- makeNodes makeTiles makeValid makeVRT map_extent map.pal mask match math Math Math2 mean median mem_info merge mergeLines mergeTime meta metags metags<- minmax modal mosaic na.omit NAflag NAflag<- names ncell ncol ncol<- nearby nearest NIDP nlyr nlyr<- noNA normalize.longitude north not.na nrow nrow<- nseg nsrc origin origin<- pairs panel patches perim persp pitfinder plet plot plotRGB points polys prcomp predict princomp project quantile query rangeFill rapp rast rasterize rasterizeGeom rasterizeWin rcl readRDS readStart readStop readValues rectify regress relate removeDupNodes res res<- resample rescale rev RGB RGB<- roll rotate round rowColCombine rowColFromCell rowFromCell rowFromY rowMeans rowSums same.crs sapp saveRDS sbar scale scale_linear scoff scoff<- sds segregate sel selectHighest selectRange serialize set.cats set.crs set.ext set.names set.RGB set.values set.window setGDALconfig setMinMax setValues shade sharedPaths shift sieve simplifyGeom simplifyLevels size snap sort sources spatSample spin split sprc stdev stretch subset subst summary Summary surfArea svc symdif t tail tapp terrain terraOptions text thresh tighten time time<- timeInfo tmpFiles toMemory trans trim union unique units units<- unloadGDALdrivers unserialize unwrap update values values<- varnames varnames<- vect vector_layers viewshed voronoi vrt vrt_tiles watershed weighted.mean where.max where.min which.lyr which.max which.min width window window<- wrap wrapCache writeCDF writeRaster writeStart writeStop writeValues writeVector xapp xFromCell xFromCol xmax xmax<- xmin xmin<- xres xyFromCell yFromCell yFromRow ymax ymax<- ymin ymin<- yres zonal zoom geospatial raster spatial vector proj gdal geos cpp"
+    "search_text": "terra Spatial Data Analysis Methods for spatial data analysis with vector (points,\nlines, polygons) and raster (grid) data. Methods for vector\ndata include geometric operations such as intersect and buffer.\nRaster methods include local, focal, global, zonal and\ngeometric operations. The predict and interpolate methods\nfacilitate the use of regression type (interpolation, machine\nlearning) models for spatial prediction, including with\nsatellite remote sensing data. Processing of very large files\nis supported. See the manual and tutorials on\n<https://rspatial.org/> to get started. %in% activeCat activeCat<- add_abline add_box add_grid add_legend add_mtext add<- addCats adjacent aggregate align all.equal allNA animate app approximate ar_info area Arith as.array as.bool as.contour as.data.frame as.factor as.int as.lines as.list as.matrix as.points as.polygons as.raster atan_2 atan2 autocor barplot bestMatch blocks boundaries boxplot buffer cartogram catalyze categories cats cbind2 cellFromRowCol cellFromRowColCombine cellFromXY cells cellSize centroids chunk clamp clamp_ts classify clearance clearVSIcache click colFromCell colFromX colMeans colorize colSums coltab coltab<- combineGeoms combineLevels compare Compare compareGeom concats contour convHull costDist countNA cover crds crop crosstab crs crs<- datatype deepcopy delaunay densify density depth depth<- depthName depthName<- depthUnit depthUnit<- describe diff direction disagg distance divide dots draw droplevels elongate emptyGeoms erase expanse ext ext<- extend extract extractAlong extractRange fileBlocksize fillHoles fillTime flip flowAccumulation focal focal3D focalCpp focalMat focalPairs focalReg focalValues forceCCW free_RAM freq gaps gdal gdalCache geom geomtype getGDALconfig getTileExtents global graticule gridDist gridDistance halo has.colors has.RGB has.time hasMinMax hasValues head hist hull identical ifel image impose inext init inMemory inset interpIDW interpNear interpolate intersect is.bool is.empty is.factor is.flipped is.int is.lines is.lonlat is.num is.points is.polygons is.related is.rotated is.valid isFALSE isTRUE k_means lapp layerCor levels libVersion linearUnits lines logic Logic longnames longnames<- makeNodes makeTiles makeValid makeVRT map_extent map.pal mask match math Math Math2 mean median mem_info merge mergeLines mergeTime meta metags metags<- minmax modal mosaic na.omit NAflag NAflag<- names ncell ncol ncol<- nearby nearest NIDP nlyr nlyr<- noNA normalize.longitude north not.na nrow nrow<- nseg nsrc origin origin<- pairs panel patches perim persp pitfinder plet plot plotRGB points polys prcomp predict princomp project quantile query rangeFill rapp rast rasterize rasterizeGeom rasterizeWin rcl readRDS readStart readStop readValues rectify regress relate removeDupNodes res res<- resample rescale rev RGB RGB<- roll rotate round rowColCombine rowColFromCell rowFromCell rowFromY rowMeans rowSums same.crs sapp saveRDS sbar scale scale_linear scoff scoff<- sds segregate sel selectHighest selectRange serialize set.cats set.crs set.ext set.names set.RGB set.values set.window setGDALconfig setMinMax setValues shade sharedPaths shift sieve simplifyGeom simplifyLevels size snap sort sources spatSample spin split sprc stdev stretch subset subst summary Summary surfArea svc symdif t tail tapp terrain terraOptions text thresh tighten time time<- timeInfo tmpFiles toMemory trans trim union unique units units<- unloadGDALdrivers unserialize unwrap update values values<- varnames varnames<- vect vector_layers viewshed voronoi vrt vrt_tiles watershed weighted.mean where.max where.min which.lyr which.max which.min width window window<- wrap wrapCache writeCDF writeRaster writeStart writeStop writeValues writeVector xapp xFromCell xFromCol xmax xmax<- xmin xmin<- xres xyFromCell yFromCell yFromRow ymax ymax<- ymin ymin<- yres zonal zoom geospatial raster spatial vector proj gdal geos cpp",
+    "cran_version": "1.9-60",
+    "published": "2026-11-20",
+    "downloads": 482028,
+    "revdeps": 464
   },
   {
     "id": 1230,
@@ -1608,7 +1612,11 @@
     "stars": 521,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "sits Satellite Image Time Series Analysis for Earth Observation Data\nCubes An end-to-end toolkit for land use and land cover\nclassification using big Earth observation data. Builds\nsatellite image data cubes from cloud collections. Supports\nvisualization methods for images and time series and smoothing\nfilters for dealing with noisy time series. Enables merging of\nmulti-source imagery (SAR, optical, DEM). Includes functions\nfor quality assessment of training samples using self-organized\nmaps and to reduce training samples imbalance. Provides machine\nlearning algorithms including support vector machines, random\nforests, extreme gradient boosting, multi-layer perceptrons,\ntemporal convolution neural networks, and temporal attention\nencoders. Performs efficient classification of big Earth\nobservation data cubes and includes functions for\npost-classification smoothing based on Bayesian inference.\nEnables best practices for estimating area and assessing\naccuracy of land change. Includes object-based spatio-temporal\nsegmentation for space-time OBIA. Minimum recommended\nrequirements: 16 GB RAM and 4 CPU dual-core. impute_linear sits_accuracy sits_accuracy_summary sits_add_base_cube sits_apply sits_as_sf sits_as_stars sits_as_terra sits_bands sits_bands<- sits_bbox sits_classify sits_clean sits_cluster_clean sits_cluster_dendro sits_cluster_frequency sits_colors sits_colors_qgis sits_colors_reset sits_colors_set sits_colors_show sits_combine_predictions sits_confidence_sampling sits_config sits_config_show sits_config_user_file sits_cube sits_cube_copy sits_factory_function sits_filter sits_formula_linear sits_formula_logref sits_geo_dist sits_get_class sits_get_data sits_get_probs sits_impute sits_kfold_validate sits_label_classification sits_labels sits_labels_summary sits_labels<- sits_lightgbm sits_lighttae sits_list_collections sits_merge sits_mgrs_to_roi sits_mixture_model sits_mlp sits_model_export sits_mosaic sits_patterns sits_pred_features sits_pred_normalize sits_pred_references sits_pred_sample sits_predictors sits_reclassify sits_reduce sits_reduce_imbalance sits_regularize sits_resnet sits_rfor sits_roi_to_mgrs sits_roi_to_tiles sits_run_examples sits_run_tests sits_sample sits_sampling_design sits_segment sits_select sits_sgolay sits_show_prediction sits_slic sits_smooth sits_som_clean_samples sits_som_evaluate_cluster sits_som_map sits_som_remove_samples sits_stats sits_stratified_sampling sits_svm sits_tae sits_tempcnn sits_texture sits_tiles_to_roi sits_timeline sits_timeseries_to_csv sits_to_csv sits_to_xlsx sits_train sits_tuning sits_tuning_hparams sits_uncertainty sits_uncertainty_sampling sits_validate sits_variance sits_view sits_whittaker sits_xgboost big-earth-data cbers earth-observation eo-datacubes geospatial image-time-series land-cover-classification landsat planetary-computer r-spatial remote-sensing rspatial satellite-image-time-series satellite-imagery sentinel-2 stac-api stac-catalog openblas cpp openmp"
+    "search_text": "sits Satellite Image Time Series Analysis for Earth Observation Data\nCubes An end-to-end toolkit for land use and land cover\nclassification using big Earth observation data. Builds\nsatellite image data cubes from cloud collections. Supports\nvisualization methods for images and time series and smoothing\nfilters for dealing with noisy time series. Enables merging of\nmulti-source imagery (SAR, optical, DEM). Includes functions\nfor quality assessment of training samples using self-organized\nmaps and to reduce training samples imbalance. Provides machine\nlearning algorithms including support vector machines, random\nforests, extreme gradient boosting, multi-layer perceptrons,\ntemporal convolution neural networks, and temporal attention\nencoders. Performs efficient classification of big Earth\nobservation data cubes and includes functions for\npost-classification smoothing based on Bayesian inference.\nEnables best practices for estimating area and assessing\naccuracy of land change. Includes object-based spatio-temporal\nsegmentation for space-time OBIA. Minimum recommended\nrequirements: 16 GB RAM and 4 CPU dual-core. impute_linear sits_accuracy sits_accuracy_summary sits_add_base_cube sits_apply sits_as_sf sits_as_stars sits_as_terra sits_bands sits_bands<- sits_bbox sits_classify sits_clean sits_cluster_clean sits_cluster_dendro sits_cluster_frequency sits_colors sits_colors_qgis sits_colors_reset sits_colors_set sits_colors_show sits_combine_predictions sits_confidence_sampling sits_config sits_config_show sits_config_user_file sits_cube sits_cube_copy sits_factory_function sits_filter sits_formula_linear sits_formula_logref sits_geo_dist sits_get_class sits_get_data sits_get_probs sits_impute sits_kfold_validate sits_label_classification sits_labels sits_labels_summary sits_labels<- sits_lightgbm sits_lighttae sits_list_collections sits_merge sits_mgrs_to_roi sits_mixture_model sits_mlp sits_model_export sits_mosaic sits_patterns sits_pred_features sits_pred_normalize sits_pred_references sits_pred_sample sits_predictors sits_reclassify sits_reduce sits_reduce_imbalance sits_regularize sits_resnet sits_rfor sits_roi_to_mgrs sits_roi_to_tiles sits_run_examples sits_run_tests sits_sample sits_sampling_design sits_segment sits_select sits_sgolay sits_show_prediction sits_slic sits_smooth sits_som_clean_samples sits_som_evaluate_cluster sits_som_map sits_som_remove_samples sits_stats sits_stratified_sampling sits_svm sits_tae sits_tempcnn sits_texture sits_tiles_to_roi sits_timeline sits_timeseries_to_csv sits_to_csv sits_to_xlsx sits_train sits_tuning sits_tuning_hparams sits_uncertainty sits_uncertainty_sampling sits_validate sits_variance sits_view sits_whittaker sits_xgboost big-earth-data cbers earth-observation eo-datacubes geospatial image-time-series land-cover-classification landsat planetary-computer r-spatial remote-sensing rspatial satellite-image-time-series satellite-imagery sentinel-2 stac-api stac-catalog openblas cpp openmp",
+    "cran_version": "1.5.4",
+    "published": "2026-01-14",
+    "downloads": 795,
+    "revdeps": 0
   },
   {
     "id": 763,
@@ -1715,7 +1723,11 @@
     "stars": 27,
     "primary_category": "spatial",
     "source_universe": "r-spatial",
-    "search_text": "link2GI Linking Geographic Information Systems, Remote Sensing and Other\nCommand Line Tools Functions and tools for using open GIS and remote sensing\ncommand-line interfaces in a reproducible environment. add2Path createFolders findGDAL findGRASS findOTB findSAGA gvec2sf initProj linkGDAL linkGRASS linkOTB linkSAGA loadEnvi makGlobalVar parseOTBAlgorithms parseOTBFunction runOTB saveEnvi searchGDALW searchGDALX searchGRASSW searchGRASSX searchOTBW searchOTBX searchSAGAW searchSAGAX setup_default setupProj sf2gvec "
+    "search_text": "link2GI Linking Geographic Information Systems, Remote Sensing and Other\nCommand Line Tools Functions and tools for using open GIS and remote sensing\ncommand-line interfaces in a reproducible environment. add2Path createFolders findGDAL findGRASS findOTB findSAGA gvec2sf initProj linkGDAL linkGRASS linkOTB linkSAGA loadEnvi makGlobalVar parseOTBAlgorithms parseOTBFunction runOTB saveEnvi searchGDALW searchGDALX searchGRASSW searchGRASSX searchOTBW searchOTBX searchSAGAW searchSAGAX setup_default setupProj sf2gvec ",
+    "cran_version": "0.7-2",
+    "published": "2025-12-23",
+    "downloads": 955,
+    "revdeps": 1
   },
   {
     "id": 1431,
@@ -1868,7 +1880,11 @@
     "stars": 35,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "weatherOz An API Client for Australian Weather and Climate Data Resources Provides automated downloading, parsing and formatting of\nweather data for Australia through API endpoints provided by\nthe Department of Primary Industries and Regional Development\n(DPIRD) of Western Australia and by the Science and Technology\nDivision of the Queensland Government's Department of\nEnvironment and Science (DES). As well as the Bureau of\nMeteorology (BOM) of the Australian government precis and\ncoastal forecasts, and downloading and importing radar and\nsatellite imagery files. DPIRD weather data are accessed\nthrough public APIs provided by DPIRD,\n<https://www.dpird.wa.gov.au/online-tools/apis/>, providing\naccess to weather station data from the DPIRD weather station\nnetwork.  Australia-wide weather data are based on data from\nthe Australian Bureau of Meteorology (BOM) data and accessed\nthrough SILO (Scientific Information for Land Owners) Jeffrey\net al. (2001) <doi:10.1016/S1364-8152(01)00008-1>.  DPIRD data\nare made available under a Creative Commons Attribution 3.0\nLicence (CC BY 3.0 AU) license\n<https://creativecommons.org/licenses/by/3.0/au/deed.en>. SILO\ndata are released under a Creative Commons Attribution 4.0\nInternational licence (CC BY 4.0)\n<https://creativecommons.org/licenses/by/4.0/>. BOM data are\n(c) Australian Government Bureau of Meteorology and released\nunder a Creative Commons (CC) Attribution 3.0 licence or Public\nAccess Licence (PAL) as appropriate, see\n<http://www.bom.gov.au/other/copyright.shtml> for further\ndetails. find_forecast_towns find_nearby_stations find_stations_in get_available_imagery get_available_radar get_coastal_forecast get_data_drill get_data_drill_apsim get_dpird_apsim get_dpird_availability get_dpird_extremes get_dpird_minute get_dpird_summaries get_key get_patched_point get_patched_point_apsim get_precis_forecast get_radar_imagery get_satellite_imagery get_stations_metadata parse_ag_bulletin parse_coastal_forecast parse_precis_forecast plot write_apsim_met dpird bom meteorological-data weather-forecast australia weather weather-data meteorology western-australia australia-bureau-of-meteorology western-australia-agriculture australia-agriculture australia-climate australia-weather api-client climate data rainfall weather-api"
+    "search_text": "weatherOz An API Client for Australian Weather and Climate Data Resources Provides automated downloading, parsing and formatting of\nweather data for Australia through API endpoints provided by\nthe Department of Primary Industries and Regional Development\n(DPIRD) of Western Australia and by the Science and Technology\nDivision of the Queensland Government's Department of\nEnvironment and Science (DES). As well as the Bureau of\nMeteorology (BOM) of the Australian government precis and\ncoastal forecasts, and downloading and importing radar and\nsatellite imagery files. DPIRD weather data are accessed\nthrough public APIs provided by DPIRD,\n<https://www.dpird.wa.gov.au/online-tools/apis/>, providing\naccess to weather station data from the DPIRD weather station\nnetwork.  Australia-wide weather data are based on data from\nthe Australian Bureau of Meteorology (BOM) data and accessed\nthrough SILO (Scientific Information for Land Owners) Jeffrey\net al. (2001) <doi:10.1016/S1364-8152(01)00008-1>.  DPIRD data\nare made available under a Creative Commons Attribution 3.0\nLicence (CC BY 3.0 AU) license\n<https://creativecommons.org/licenses/by/3.0/au/deed.en>. SILO\ndata are released under a Creative Commons Attribution 4.0\nInternational licence (CC BY 4.0)\n<https://creativecommons.org/licenses/by/4.0/>. BOM data are\n(c) Australian Government Bureau of Meteorology and released\nunder a Creative Commons (CC) Attribution 3.0 licence or Public\nAccess Licence (PAL) as appropriate, see\n<http://www.bom.gov.au/other/copyright.shtml> for further\ndetails. find_forecast_towns find_nearby_stations find_stations_in get_available_imagery get_available_radar get_coastal_forecast get_data_drill get_data_drill_apsim get_dpird_apsim get_dpird_availability get_dpird_extremes get_dpird_minute get_dpird_summaries get_key get_patched_point get_patched_point_apsim get_precis_forecast get_radar_imagery get_satellite_imagery get_stations_metadata parse_ag_bulletin parse_coastal_forecast parse_precis_forecast plot write_apsim_met dpird bom meteorological-data weather-forecast australia weather weather-data meteorology western-australia australia-bureau-of-meteorology western-australia-agriculture australia-agriculture australia-climate australia-weather api-client climate data rainfall weather-api",
+    "cran_version": "3.0.1",
+    "published": "2026-09-29",
+    "downloads": 573,
+    "revdeps": 0
   },
   {
     "id": 86,
@@ -2309,7 +2325,11 @@
     "stars": 33,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "chirps API Client for CHIRPS and CHIRTS API Client for the Climate Hazards Center 'CHIRPS' and\n'CHIRTS'.  The 'CHIRPS' data is a quasi-global (50\u00b0S \u2013 50\u00b0N)\nhigh-resolution (0.05 arc-degrees) rainfall data set, which\nincorporates satellite imagery and in-situ station data to\ncreate gridded rainfall time series for trend analysis and\nseasonal drought monitoring. 'CHIRTS' is a quasi-global (60\u00b0S \u2013\n70\u00b0N), high-resolution data set of daily maximum and minimum\ntemperatures. For more details on 'CHIRPS' and 'CHIRTS' data\nplease visit its official home page\n<https://www.chc.ucsb.edu/data>. as.geojson get_chirps get_chirts get_esi get_imerg precip_indices chirps climatology precipitation-data"
+    "search_text": "chirps API Client for CHIRPS and CHIRTS API Client for the Climate Hazards Center 'CHIRPS' and\n'CHIRTS'.  The 'CHIRPS' data is a quasi-global (50\u00b0S \u2013 50\u00b0N)\nhigh-resolution (0.05 arc-degrees) rainfall data set, which\nincorporates satellite imagery and in-situ station data to\ncreate gridded rainfall time series for trend analysis and\nseasonal drought monitoring. 'CHIRTS' is a quasi-global (60\u00b0S \u2013\n70\u00b0N), high-resolution data set of daily maximum and minimum\ntemperatures. For more details on 'CHIRPS' and 'CHIRTS' data\nplease visit its official home page\n<https://www.chc.ucsb.edu/data>. as.geojson get_chirps get_chirts get_esi get_imerg precip_indices chirps climatology precipitation-data",
+    "cran_version": "2.0.0",
+    "published": "2026-11-04",
+    "downloads": 1398,
+    "revdeps": 0
   },
   {
     "id": 1153,
@@ -2398,7 +2418,11 @@
     "stars": 55,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "rsi Efficiently Retrieve and Process Satellite Imagery Downloads spatial data from spatiotemporal asset catalogs\n('STAC'), computes standard spectral indices from the Awesome\nSpectral Indices project (Montero et al. (2023)\n<doi:10.1038/s41597-023-02096-0>) against raster data, and\nglues the outputs together into predictor bricks. Methods focus\non interoperability with the broader spatial ecosystem;\nfunction arguments and outputs use classes from 'sf' and\n'terra', and data downloading functions support complex 'CQL2'\nqueries using 'rstac'. alos_palsar_mask_function calculate_indices default_query_function filter_bands filter_platforms get_alos_palsar_imagery get_dem get_landsat_imagery get_naip_imagery get_sentinel1_imagery get_sentinel2_imagery get_stac_data landsat_mask_function landsat_platform_filter rsi_download_rasters rsi_gdal_config_options rsi_gdalwarp_options rsi_query_api sentinel2_mask_function sign_planetary_computer spectral_indices spectral_indices_url stack_rasters "
+    "search_text": "rsi Efficiently Retrieve and Process Satellite Imagery Downloads spatial data from spatiotemporal asset catalogs\n('STAC'), computes standard spectral indices from the Awesome\nSpectral Indices project (Montero et al. (2023)\n<doi:10.1038/s41597-023-02096-0>) against raster data, and\nglues the outputs together into predictor bricks. Methods focus\non interoperability with the broader spatial ecosystem;\nfunction arguments and outputs use classes from 'sf' and\n'terra', and data downloading functions support complex 'CQL2'\nqueries using 'rstac'. alos_palsar_mask_function calculate_indices default_query_function filter_bands filter_platforms get_alos_palsar_imagery get_dem get_landsat_imagery get_naip_imagery get_sentinel1_imagery get_sentinel2_imagery get_stac_data landsat_mask_function landsat_platform_filter rsi_download_rasters rsi_gdal_config_options rsi_gdalwarp_options rsi_query_api sentinel2_mask_function sign_planetary_computer spectral_indices spectral_indices_url stack_rasters ",
+    "cran_version": "0.3.3",
+    "published": "2026-04-09",
+    "downloads": 838,
+    "revdeps": 0
   },
   {
     "id": 335,
@@ -2434,7 +2458,11 @@
     "stars": 9,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "camsRad Client for CAMS Radiation Service Copernicus Atmosphere Monitoring Service (CAMS) Radiation\nService provides time series of global, direct, and diffuse\nirradiations on horizontal surface, and direct irradiation on\nnormal plane for the actual weather conditions as well as for\nclear-sky conditions. The geographical coverage is the\nfield-of-view of the Meteosat satellite, roughly speaking\nEurope, Africa, Atlantic Ocean, Middle East. The time coverage\nof data is from 2004-02-01 up to 2 days ago. Data are available\nwith a time step ranging from 15 min to 1 month. For license\nterms and to create an account, please see\n<http://www.soda-pro.com/web-services/radiation/cams-radiation-service>. cams_api cams_get_mcclear cams_get_radiation cams_set_user peer-reviewed"
+    "search_text": "camsRad Client for CAMS Radiation Service Copernicus Atmosphere Monitoring Service (CAMS) Radiation\nService provides time series of global, direct, and diffuse\nirradiations on horizontal surface, and direct irradiation on\nnormal plane for the actual weather conditions as well as for\nclear-sky conditions. The geographical coverage is the\nfield-of-view of the Meteosat satellite, roughly speaking\nEurope, Africa, Atlantic Ocean, Middle East. The time coverage\nof data is from 2004-02-01 up to 2 days ago. Data are available\nwith a time step ranging from 15 min to 1 month. For license\nterms and to create an account, please see\n<http://www.soda-pro.com/web-services/radiation/cams-radiation-service>. cams_api cams_get_mcclear cams_get_radiation cams_set_user peer-reviewed",
+    "cran_version": "0.3.0",
+    "published": "2016-11-30",
+    "downloads": 562,
+    "revdeps": 0
   },
   {
     "id": 779,
@@ -2561,7 +2589,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "geoflow Orchestrate Geospatial (Meta)Data Management Workflows and\nManage FAIR Services An engine to facilitate the orchestration and execution of metadata-driven data management workflows, in compliance with 'FAIR' \n  (Findable, Accessible, Interoperable and Reusable) data management principles. By means of a pivot metadata model, relying on the 'DublinCore' standard (<https://dublincore.org/>), \n  a unique source of metadata can be used to operate multiple and inter-connected data management actions. Users can also customise their own workflows by creating specific actions \n  but the library comes with a set of native actions targeting common geographic information and data management, in particular actions oriented to the publication on the web of metadata \n  and data resources to provide standard discovery and access services. At first, default actions of the library were meant to focus on providing turn-key actions for geospatial (meta)data: \n  1) by creating manage geospatial (meta)data complying with 'ISO/TC211' (<https://committee.iso.org/home/tc211>) and 'OGC' (<https://www.ogc.org/standards/>) geographic information standards \n  (eg 19115/19119/19110/19139) and related best practices (eg. 'INSPIRE'); and 2) by facilitating extraction, reading and publishing of standard geospatial (meta)data within widely used software \n  that compound a Spatial Data Infrastructure ('SDI'), including spatial databases (eg. 'PostGIS'), metadata catalogues (eg. 'GeoNetwork', 'CSW' servers), data servers (eg. 'GeoServer'). The library was \n  then extended to actions for other domains: 1) biodiversity (meta)data standard management including handling of 'EML' metadata, and their management with 'DataOne' servers, 2) in situ sensors, \n  remote sensing and model outputs  (meta)data standard management by handling part of 'CF' conventions, 'NetCDF' data format and 'OPeNDAP' access protocol, and their management with 'Thredds' servers, \n  3) generic / domain agnostic (meta)data standard managers ('DublinCore', 'DataCite'), to facilitate the publication of data within (meta)data repositories such as 'Zenodo' (<https://zenodo.org>) \n  or DataVerse (<https://dataverse.org/>). The execution of several actions will then allow to cross-reference (meta)data resources in each action performed, offering a way to bind resources \n  between each other (eg. reference 'Zenodo' 'DOI' in 'GeoNetwork'/'GeoServer' metadata, or vice versa reference 'GeoNetwork'/'GeoServer' links in 'Zenodo' or 'EML' metadata). The use of\n  standardized configuration files ('JSON' or 'YAML' formats) allow fully reproducible workflows to facilitate the work of data and information managers.  "
+    "search_text": "geoflow Orchestrate Geospatial (Meta)Data Management Workflows and\nManage FAIR Services An engine to facilitate the orchestration and execution of metadata-driven data management workflows, in compliance with 'FAIR' \n  (Findable, Accessible, Interoperable and Reusable) data management principles. By means of a pivot metadata model, relying on the 'DublinCore' standard (<https://dublincore.org/>), \n  a unique source of metadata can be used to operate multiple and inter-connected data management actions. Users can also customise their own workflows by creating specific actions \n  but the library comes with a set of native actions targeting common geographic information and data management, in particular actions oriented to the publication on the web of metadata \n  and data resources to provide standard discovery and access services. At first, default actions of the library were meant to focus on providing turn-key actions for geospatial (meta)data: \n  1) by creating manage geospatial (meta)data complying with 'ISO/TC211' (<https://committee.iso.org/home/tc211>) and 'OGC' (<https://www.ogc.org/standards/>) geographic information standards \n  (eg 19115/19119/19110/19139) and related best practices (eg. 'INSPIRE'); and 2) by facilitating extraction, reading and publishing of standard geospatial (meta)data within widely used software \n  that compound a Spatial Data Infrastructure ('SDI'), including spatial databases (eg. 'PostGIS'), metadata catalogues (eg. 'GeoNetwork', 'CSW' servers), data servers (eg. 'GeoServer'). The library was \n  then extended to actions for other domains: 1) biodiversity (meta)data standard management including handling of 'EML' metadata, and their management with 'DataOne' servers, 2) in situ sensors, \n  remote sensing and model outputs  (meta)data standard management by handling part of 'CF' conventions, 'NetCDF' data format and 'OPeNDAP' access protocol, and their management with 'Thredds' servers, \n  3) generic / domain agnostic (meta)data standard managers ('DublinCore', 'DataCite'), to facilitate the publication of data within (meta)data repositories such as 'Zenodo' (<https://zenodo.org>) \n  or DataVerse (<https://dataverse.org/>). The execution of several actions will then allow to cross-reference (meta)data resources in each action performed, offering a way to bind resources \n  between each other (eg. reference 'Zenodo' 'DOI' in 'GeoNetwork'/'GeoServer' metadata, or vice versa reference 'GeoNetwork'/'GeoServer' links in 'Zenodo' or 'EML' metadata). The use of\n  standardized configuration files ('JSON' or 'YAML' formats) allow fully reproducible workflows to facilitate the work of data and information managers.  ",
+    "cran_version": "1.4.0",
+    "published": "2026-09-05",
+    "downloads": 520,
+    "revdeps": 0
   },
   {
     "id": 2224,
@@ -2580,7 +2612,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "CDSE 'Copernicus Data Space Ecosystem' API Wrapper Provides interface to the 'Copernicus Data Space Ecosystem' API \n    <https://dataspace.copernicus.eu/analyse/apis>, mainly for searching the catalog of available\n    data from Copernicus Sentinel missions and obtaining the images for just the area of interest \n    based on selected spectral bands. The package uses the 'Sentinel Hub' REST API interface\n    <https://dataspace.copernicus.eu/analyse/apis/sentinel-hub> that provides access to various \n    satellite imagery archives. It allows you to access raw satellite data, rendered images, \n    statistical analysis, and other features. \n    This package is in no way officially related to or endorsed by Copernicus.  "
+    "search_text": "CDSE 'Copernicus Data Space Ecosystem' API Wrapper Provides interface to the 'Copernicus Data Space Ecosystem' API \n    <https://dataspace.copernicus.eu/analyse/apis>, mainly for searching the catalog of available\n    data from Copernicus Sentinel missions and obtaining the images for just the area of interest \n    based on selected spectral bands. The package uses the 'Sentinel Hub' REST API interface\n    <https://dataspace.copernicus.eu/analyse/apis/sentinel-hub> that provides access to various \n    satellite imagery archives. It allows you to access raw satellite data, rendered images, \n    statistical analysis, and other features. \n    This package is in no way officially related to or endorsed by Copernicus.  ",
+    "cran_version": "0.3.2",
+    "published": "2026-03-28",
+    "downloads": 749,
+    "revdeps": 0
   },
   {
     "id": 3045,
@@ -2599,7 +2635,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "DyMEP Dynamic Multi Environment Phenology-Model Mechanistically models/predicts the phenology (macro-phases) of 10 crop plants (trained on a big dataset over 80 years derived from the German weather service (DWD) <https://opendata.dwd.de/>). Can be applied for remote sensing purposes, dynamically check the best subset of available covariates for the given dataset and crop.  "
+    "search_text": "DyMEP Dynamic Multi Environment Phenology-Model Mechanistically models/predicts the phenology (macro-phases) of 10 crop plants (trained on a big dataset over 80 years derived from the German weather service (DWD) <https://opendata.dwd.de/>). Can be applied for remote sensing purposes, dynamically check the best subset of available covariates for the given dataset and crop.  ",
+    "cran_version": "0.1.2",
+    "published": "2024-05-02",
+    "downloads": 465,
+    "revdeps": 0
   },
   {
     "id": 3221,
@@ -2618,7 +2658,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "EmissV Tools for Create Emissions for Air Quality Models Processing tools to create emissions for use in numerical air \n  quality models. Emissions can be calculated both using emission factors \n  and activity data (Schuch et al 2018) <doi:10.21105/joss.00662> or using \n  pollutant inventories (Schuch et al., 2018) <doi:10.30564/jasr.v1i1.347>. \n  Functions to process individual point emissions, line emissions and \n  area emissions of pollutants are available as well as methods to \n  incorporate alternative data for Spatial distribution of emissions \n  such as satellite images (Gavidia-Calderon et. al, 2018) \n  <doi:10.1016/j.atmosenv.2018.09.026> or openstreetmap data \n  (Andrade et al, 2015) <doi:10.3389/fenvs.2015.00009>.  "
+    "search_text": "EmissV Tools for Create Emissions for Air Quality Models Processing tools to create emissions for use in numerical air \n  quality models. Emissions can be calculated both using emission factors \n  and activity data (Schuch et al 2018) <doi:10.21105/joss.00662> or using \n  pollutant inventories (Schuch et al., 2018) <doi:10.30564/jasr.v1i1.347>. \n  Functions to process individual point emissions, line emissions and \n  area emissions of pollutants are available as well as methods to \n  incorporate alternative data for Spatial distribution of emissions \n  such as satellite images (Gavidia-Calderon et. al, 2018) \n  <doi:10.1016/j.atmosenv.2018.09.026> or openstreetmap data \n  (Andrade et al, 2015) <doi:10.3389/fenvs.2015.00009>.  ",
+    "cran_version": "0.666.0.0",
+    "published": "2025-11-16",
+    "downloads": 636,
+    "revdeps": 0
   },
   {
     "id": 3492,
@@ -2637,7 +2681,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "FjordLight Available Light Within the Water Column and on the Seafloor of\nArctic Fjords Satellite data collected between 2003 and 2022,\n\tin conjunction with gridded bathymetric data (50-150 m resolution),\n\tare used to estimate the irradiance reaching the bottom of a series of representative EU Arctic fjords. \n\tAn Earth System Science Data (ESSD) manuscript, Schlegel et al. (2024),\t\n\tprovides a detailed explanation of the methodology.  "
+    "search_text": "FjordLight Available Light Within the Water Column and on the Seafloor of\nArctic Fjords Satellite data collected between 2003 and 2022,\n\tin conjunction with gridded bathymetric data (50-150 m resolution),\n\tare used to estimate the irradiance reaching the bottom of a series of representative EU Arctic fjords. \n\tAn Earth System Science Data (ESSD) manuscript, Schlegel et al. (2024),\t\n\tprovides a detailed explanation of the methodology.  ",
+    "cran_version": "1.0.1",
+    "published": "2024-08-19",
+    "downloads": 524,
+    "revdeps": 0
   },
   {
     "id": 3522,
@@ -2656,7 +2704,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ForestTools Tools for Analyzing Remote Sensing Forest Data Tools for analyzing remote sensing forest data, including functions for detecting treetops from canopy models, outlining tree crowns, and calculating textural metrics.  "
+    "search_text": "ForestTools Tools for Analyzing Remote Sensing Forest Data Tools for analyzing remote sensing forest data, including functions for detecting treetops from canopy models, outlining tree crowns, and calculating textural metrics.  ",
+    "cran_version": "1.0.3",
+    "published": "2025-02-04",
+    "downloads": 828,
+    "revdeps": 1
   },
   {
     "id": 3693,
@@ -2675,7 +2727,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "GNSSseg Homogenization of GNSS Series Homogenize GNSS (Global Navigation Satellite System) time-series. The general model is a segmentation in the mean model including a periodic function and considering monthly variances,  see Quarello (2020) <arXiv:2005.04683>.   "
+    "search_text": "GNSSseg Homogenization of GNSS Series Homogenize GNSS (Global Navigation Satellite System) time-series. The general model is a segmentation in the mean model including a periodic function and considering monthly variances,  see Quarello (2020) <arXiv:2005.04683>.   ",
+    "cran_version": "6.0",
+    "published": "2020-06-02",
+    "downloads": 506,
+    "revdeps": 0
   },
   {
     "id": 4421,
@@ -2694,7 +2750,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "LAIr Converting NDVI to LAI of Field, Proximal and Satellite Data Convert Leaf Area Index (LAI) from the Normalized Difference Vegetation Index (NDVI) using available equations from literature. \n    Detailed description of conversion equations in Bajocco et al. 2022 <doi:10.3390/rs14153554>.  "
+    "search_text": "LAIr Converting NDVI to LAI of Field, Proximal and Satellite Data Convert Leaf Area Index (LAI) from the Normalized Difference Vegetation Index (NDVI) using available equations from literature. \n    Detailed description of conversion equations in Bajocco et al. 2022 <doi:10.3390/rs14153554>.  ",
+    "cran_version": "0.3.0",
+    "published": "2024-02-22",
+    "downloads": 485,
+    "revdeps": 0
   },
   {
     "id": 4516,
@@ -2713,7 +2773,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "LSRS Land Surface Remote Sensing Rapid satellite data streams in operational applications\n    have clear benefits for monitoring land cover, \n    especially when information can be delivered as fast as changing\n    surface conditions. Over the past decade,\n    remote sensing has become a key tool for monitoring and predicting\n    environmental variables by using satellite data. \n    This package presents the main applications in remote sensing for \n    land surface monitoring and land cover mapping (soil, vegetation, water...).\n     Tomlinson, C.J., Chapman, L., Thornes, E., Baker, C (2011) <doi:10.1002/met.287>.  "
+    "search_text": "LSRS Land Surface Remote Sensing Rapid satellite data streams in operational applications\n    have clear benefits for monitoring land cover, \n    especially when information can be delivered as fast as changing\n    surface conditions. Over the past decade,\n    remote sensing has become a key tool for monitoring and predicting\n    environmental variables by using satellite data. \n    This package presents the main applications in remote sensing for \n    land surface monitoring and land cover mapping (soil, vegetation, water...).\n     Tomlinson, C.J., Chapman, L., Thornes, E., Baker, C (2011) <doi:10.1002/met.287>.  ",
+    "cran_version": "0.2.0",
+    "published": "2018-03-07",
+    "downloads": 479,
+    "revdeps": 0
   },
   {
     "id": 4517,
@@ -2732,7 +2796,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "LST Land Surface Temperature Retrieval for Landsat 8 Calculates Land Surface Temperature from Landsat band 10 and 11.\n  Revision of the Single-Channel Algorithm for Land Surface Temperature Retrieval From Landsat Thermal-Infrared Data. Jimenez-Munoz JC, Cristobal J, Sobrino JA, et al (2009). <doi: 10.1109/TGRS.2008.2007125>.\n  Land surface temperature retrieval from LANDSAT TM 5. Sobrino JA, Jim\u00e9nez-Mu\u00f1oz JC, Paolini L (2004). <doi:10.1016/j.rse.2004.02.003>.\n  Surface temperature estimation in Singhbhum Shear Zone of India using Landsat-7 ETM+ thermal infrared data. Srivastava PK, Majumdar TJ, Bhattacharya AK (2009). <doi: 10.1016/j.asr.2009.01.023>.\n  Mapping land surface emissivity from NDVI: Application to European, African, and South American areas. Valor E (1996). <doi:10.1016/0034-4257(96)00039-9>.\n  On the relationship between thermal emissivity and the normalized difference vegetation index for natural surfaces. Van de Griend AA, Owe M (1993). <doi:10.1080/01431169308904400>.\n  Land Surface Temperature Retrieval from Landsat 8 TIRS\u2014Comparison between Radiative Transfer Equation-Based Method, Split Window Algorithm and Single Channel Method. Yu X, Guo X, Wu Z (2014). <doi:10.3390/rs6109829>.\n  Calibration and Validation of land surface temperature for Landsat8-TIRS sensor. Land product validation and evolution. Skokovi\u0107 D, Sobrino JA, Jimenez-Munoz JC, Soria G, Julien Y, Mattar C, Crist\u00f3bal J. (2014).  "
+    "search_text": "LST Land Surface Temperature Retrieval for Landsat 8 Calculates Land Surface Temperature from Landsat band 10 and 11.\n  Revision of the Single-Channel Algorithm for Land Surface Temperature Retrieval From Landsat Thermal-Infrared Data. Jimenez-Munoz JC, Cristobal J, Sobrino JA, et al (2009). <doi: 10.1109/TGRS.2008.2007125>.\n  Land surface temperature retrieval from LANDSAT TM 5. Sobrino JA, Jim\u00e9nez-Mu\u00f1oz JC, Paolini L (2004). <doi:10.1016/j.rse.2004.02.003>.\n  Surface temperature estimation in Singhbhum Shear Zone of India using Landsat-7 ETM+ thermal infrared data. Srivastava PK, Majumdar TJ, Bhattacharya AK (2009). <doi: 10.1016/j.asr.2009.01.023>.\n  Mapping land surface emissivity from NDVI: Application to European, African, and South American areas. Valor E (1996). <doi:10.1016/0034-4257(96)00039-9>.\n  On the relationship between thermal emissivity and the normalized difference vegetation index for natural surfaces. Van de Griend AA, Owe M (1993). <doi:10.1080/01431169308904400>.\n  Land Surface Temperature Retrieval from Landsat 8 TIRS\u2014Comparison between Radiative Transfer Equation-Based Method, Split Window Algorithm and Single Channel Method. Yu X, Guo X, Wu Z (2014). <doi:10.3390/rs6109829>.\n  Calibration and Validation of land surface temperature for Landsat8-TIRS sensor. Land product validation and evolution. Skokovi\u0107 D, Sobrino JA, Jimenez-Munoz JC, Soria G, Julien Y, Mattar C, Crist\u00f3bal J. (2014).  ",
+    "cran_version": "2.0.0",
+    "published": "2024-11-19",
+    "downloads": 599,
+    "revdeps": 0
   },
   {
     "id": 4753,
@@ -2751,7 +2819,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "MGPSDK Interact with the Maxar 'MGP' Application Programming Interfaces Provides an interface to the Maxar Geospatial Platform (MGP) Application Programming Interface. <https://www.maxar.com/maxar-geospatial-platform>\n    It facilitates imagery searches using the MGP Streaming Application Programming Interface via the Web Feature Service (WFS) method, and supports image downloads through Web Map Service (WMS) and Web Map Tile Service (WMTS)\n    Open Geospatial Consortium (OGC) methods. \n    Additionally, it integrates with the Maxar Geospatial Platform Basemaps Application Programming Interface for accessing Maxar basemaps imagery and seamlines. \n    The package also offers seamless integration with the Maxar Geospatial Platform Discovery Application Programming Interface, allowing users to search, filter, and sort Maxar content, \n    while retrieving detailed metadata in formats like SpatioTemporal Asset Catalog (STAC) and GeoJSON.  "
+    "search_text": "MGPSDK Interact with the Maxar 'MGP' Application Programming Interfaces Provides an interface to the Maxar Geospatial Platform (MGP) Application Programming Interface. <https://www.maxar.com/maxar-geospatial-platform>\n    It facilitates imagery searches using the MGP Streaming Application Programming Interface via the Web Feature Service (WFS) method, and supports image downloads through Web Map Service (WMS) and Web Map Tile Service (WMTS)\n    Open Geospatial Consortium (OGC) methods. \n    Additionally, it integrates with the Maxar Geospatial Platform Basemaps Application Programming Interface for accessing Maxar basemaps imagery and seamlines. \n    The package also offers seamless integration with the Maxar Geospatial Platform Discovery Application Programming Interface, allowing users to search, filter, and sort Maxar content, \n    while retrieving detailed metadata in formats like SpatioTemporal Asset Catalog (STAC) and GeoJSON.  ",
+    "cran_version": "1.0.0",
+    "published": "2023-09-23",
+    "downloads": 433,
+    "revdeps": 0
   },
   {
     "id": 4836,
@@ -2770,7 +2842,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "MODISTools Interface to the 'MODIS Land Products Subsets' Web Services Programmatic interface to the Oak Ridge National Laboratories\n    'MODIS Land Products Subsets' web services \n    (<https://modis.ornl.gov/data/modis_webservice.html>). Allows for easy\n    downloads of 'MODIS' time series directly to your R workspace or\n    your computer.  "
+    "search_text": "MODISTools Interface to the 'MODIS Land Products Subsets' Web Services Programmatic interface to the Oak Ridge National Laboratories\n    'MODIS Land Products Subsets' web services \n    (<https://modis.ornl.gov/data/modis_webservice.html>). Allows for easy\n    downloads of 'MODIS' time series directly to your R workspace or\n    your computer.  ",
+    "cran_version": "1.1.6",
+    "published": "2026-01-14",
+    "downloads": 1480,
+    "revdeps": 1
   },
   {
     "id": 5474,
@@ -2789,7 +2865,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "OpenStreetMap Access to Open Street Map Raster Images Accesses high resolution raster maps using the OpenStreetMap\n    protocol. Dozens of road, satellite, and topographic map servers are directly\n    supported. Additionally raster maps\n    may be constructed using custom tile servers.  Maps can be\n    plotted using either base graphics, or ggplot2. This package is not affiliated\n    with the OpenStreetMap.org mapping project.  "
+    "search_text": "OpenStreetMap Access to Open Street Map Raster Images Accesses high resolution raster maps using the OpenStreetMap\n    protocol. Dozens of road, satellite, and topographic map servers are directly\n    supported. Additionally raster maps\n    may be constructed using custom tile servers.  Maps can be\n    plotted using either base graphics, or ggplot2. This package is not affiliated\n    with the OpenStreetMap.org mapping project.  ",
+    "cran_version": "0.4.1",
+    "published": "2025-09-29",
+    "downloads": 2775,
+    "revdeps": 2
   },
   {
     "id": 5505,
@@ -2808,7 +2888,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "OtsuFire Fire Scars, Severity and Regeneration Mapping Using 'Otsu'\nThresholding \n    Tools to segment fire scars and assess severity and vegetation regeneration using \n    'Otsu' thresholding on Relative Burn Ratio (RBR) and differenced Normalized Burn Ratio (dNBR) image composites. \n    Includes support for mosaic handling, polygon metrics, post-fire regeneration detection, day-of-year flagging, \n    and validation against reference datasets. Designed for analysis of fire history in the Iberian Peninsula. \n    Input Landsat composites follow the methodology described in Quintero et al. (2025) <doi:10.2139/ssrn.4929831>.  "
+    "search_text": "OtsuFire Fire Scars, Severity and Regeneration Mapping Using 'Otsu'\nThresholding \n    Tools to segment fire scars and assess severity and vegetation regeneration using \n    'Otsu' thresholding on Relative Burn Ratio (RBR) and differenced Normalized Burn Ratio (dNBR) image composites. \n    Includes support for mosaic handling, polygon metrics, post-fire regeneration detection, day-of-year flagging, \n    and validation against reference datasets. Designed for analysis of fire history in the Iberian Peninsula. \n    Input Landsat composites follow the methodology described in Quintero et al. (2025) <doi:10.2139/ssrn.4929831>.  ",
+    "cran_version": "0.1.4",
+    "published": "2025-06-14",
+    "downloads": 388,
+    "revdeps": 0
   },
   {
     "id": 5841,
@@ -2827,7 +2911,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "PlanetNICFI Processing of the 'Planet NICFI' Satellite Imagery It includes functions to download and process the 'Planet NICFI' (Norway's International Climate and Forest Initiative) Satellite Imagery utilizing the Planet Mosaics API <https://developers.planet.com/docs/basemaps/reference/#tag/Basemaps-and-Mosaics>. 'GDAL' (library for raster and vector geospatial data formats) and 'aria2c' (paralleled download utility) must be installed and configured in the user's Operating System.  "
+    "search_text": "PlanetNICFI Processing of the 'Planet NICFI' Satellite Imagery It includes functions to download and process the 'Planet NICFI' (Norway's International Climate and Forest Initiative) Satellite Imagery utilizing the Planet Mosaics API <https://developers.planet.com/docs/basemaps/reference/#tag/Basemaps-and-Mosaics>. 'GDAL' (library for raster and vector geospatial data formats) and 'aria2c' (paralleled download utility) must be installed and configured in the user's Operating System.  ",
+    "cran_version": "1.0.5",
+    "published": "2023-09-28",
+    "downloads": 505,
+    "revdeps": 0
   },
   {
     "id": 6202,
@@ -2846,7 +2934,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "RFplus Machine Learning for Merging Satellite and Ground Precipitation\nData A machine learning algorithm that merges satellite and ground precipitation data using Random Forest for spatial prediction, residual modeling for bias correction, and quantile mapping for adjustment, ensuring accurate estimates across temporal scales and regions.  "
+    "search_text": "RFplus Machine Learning for Merging Satellite and Ground Precipitation\nData A machine learning algorithm that merges satellite and ground precipitation data using Random Forest for spatial prediction, residual modeling for bias correction, and quantile mapping for adjustment, ensuring accurate estimates across temporal scales and regions.  ",
+    "cran_version": "1.5-4",
+    "published": "2025-04-01",
+    "downloads": 396,
+    "revdeps": 0
   },
   {
     "id": 6420,
@@ -2865,7 +2957,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "RStoolbox Remote Sensing Data Analysis Toolbox for remote sensing image processing and analysis such as\n    calculating spectral indexes, principal component transformation, unsupervised\n    and supervised classification or fractional cover analyses.  "
+    "search_text": "RStoolbox Remote Sensing Data Analysis Toolbox for remote sensing image processing and analysis such as\n    calculating spectral indexes, principal component transformation, unsupervised\n    and supervised classification or fractional cover analyses.  ",
+    "cran_version": "1.0.2.3",
+    "published": "2026-07-22",
+    "downloads": 1598,
+    "revdeps": 0
   },
   {
     "id": 6501,
@@ -2884,7 +2980,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "Rbeast Bayesian Change-Point Detection and Time Series Decomposition Interpretation of time series data is affected by model choices. Different models can give different or even contradicting estimates of patterns, trends, and mechanisms for the same data--a limitation alleviated by the Bayesian estimator of abrupt change,seasonality, and trend (BEAST) of this package. BEAST seeks to improve time series decomposition by forgoing the \"single-best-model\" concept and embracing all competing models into the inference via a Bayesian model averaging scheme. It is a flexible tool to uncover abrupt changes (i.e., change-points, breakpoints, structural breaks, or join-points), cyclic variations (e.g., seasonality), and nonlinear trends in time-series observations. BEAST not just tells when changes occur but also quantifies how likely the detected changes are true. It detects not just piecewise linear trends but also arbitrary nonlinear trends. BEAST is applicable to real-valued time series data of all kinds, be it for remote sensing, economics, climate sciences, ecology, and hydrology. Example applications include its use to identify regime shifts in ecological data, map forest disturbance and land degradation from satellite imagery, detect market trends in economic data, pinpoint anomaly and extreme events in climate data, and unravel system dynamics in biological data. Details on BEAST are reported in Zhao et al. (2019) <doi:10.1016/j.rse.2019.04.034>.  "
+    "search_text": "Rbeast Bayesian Change-Point Detection and Time Series Decomposition Interpretation of time series data is affected by model choices. Different models can give different or even contradicting estimates of patterns, trends, and mechanisms for the same data--a limitation alleviated by the Bayesian estimator of abrupt change,seasonality, and trend (BEAST) of this package. BEAST seeks to improve time series decomposition by forgoing the \"single-best-model\" concept and embracing all competing models into the inference via a Bayesian model averaging scheme. It is a flexible tool to uncover abrupt changes (i.e., change-points, breakpoints, structural breaks, or join-points), cyclic variations (e.g., seasonality), and nonlinear trends in time-series observations. BEAST not just tells when changes occur but also quantifies how likely the detected changes are true. It detects not just piecewise linear trends but also arbitrary nonlinear trends. BEAST is applicable to real-valued time series data of all kinds, be it for remote sensing, economics, climate sciences, ecology, and hydrology. Example applications include its use to identify regime shifts in ecological data, map forest disturbance and land degradation from satellite imagery, detect market trends in economic data, pinpoint anomaly and extreme events in climate data, and unravel system dynamics in biological data. Details on BEAST are reported in Zhao et al. (2019) <doi:10.1016/j.rse.2019.04.034>.  ",
+    "cran_version": "1.0.2",
+    "published": "2025-12-19",
+    "downloads": 859,
+    "revdeps": 0
   },
   {
     "id": 6636,
@@ -2903,7 +3003,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ReadDIM Read ESA SNAP Processed Raster Format in R It helps you to read (.dim) images with CRS directly into R programming. One can import both Sentinel 1 and 2 images or any processed data with this software.  "
+    "search_text": "ReadDIM Read ESA SNAP Processed Raster Format in R It helps you to read (.dim) images with CRS directly into R programming. One can import both Sentinel 1 and 2 images or any processed data with this software.  ",
+    "cran_version": "0.2.11",
+    "published": "2023-05-13",
+    "downloads": 497,
+    "revdeps": 0
   },
   {
     "id": 7249,
@@ -2922,7 +3026,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ShapeSelectForest Shape Selection for Landsat Time Series of Forest Dynamics Landsat satellites collect important data about global forest conditions. Documentation about Landsat's role in forest disturbance estimation is available at the site <https://landsat.gsfc.nasa.gov/>. By constrained quadratic B-splines, this package delivers an optimal shape-restricted trajectory to a time series of Landsat imagery for the purpose of modeling annual forest disturbance dynamics to behave in an ecologically sensible manner assuming one of seven possible \"shapes\", namely, flat, decreasing, one-jump (decreasing, jump up, decreasing), inverted vee (increasing then decreasing), vee (decreasing then increasing), linear increasing, and double-jump (decreasing, jump up, decreasing, jump up, decreasing). The main routine selects the best shape according to the minimum Bayes information criterion (BIC) or the cone information criterion (CIC), which is defined as the log of the estimated predictive squared error. The package also provides parameters summarizing the temporal pattern including year(s) of inflection, magnitude of change, pre- and post-inflection rates of growth or recovery. In addition, it contains routines for converting a flat map of disturbance agents to time-series disturbance maps and a graphical routine displaying the fitted trajectory of Landsat imagery.   "
+    "search_text": "ShapeSelectForest Shape Selection for Landsat Time Series of Forest Dynamics Landsat satellites collect important data about global forest conditions. Documentation about Landsat's role in forest disturbance estimation is available at the site <https://landsat.gsfc.nasa.gov/>. By constrained quadratic B-splines, this package delivers an optimal shape-restricted trajectory to a time series of Landsat imagery for the purpose of modeling annual forest disturbance dynamics to behave in an ecologically sensible manner assuming one of seven possible \"shapes\", namely, flat, decreasing, one-jump (decreasing, jump up, decreasing), inverted vee (increasing then decreasing), vee (decreasing then increasing), linear increasing, and double-jump (decreasing, jump up, decreasing, jump up, decreasing). The main routine selects the best shape according to the minimum Bayes information criterion (BIC) or the cone information criterion (CIC), which is defined as the log of the estimated predictive squared error. The package also provides parameters summarizing the temporal pattern including year(s) of inflection, magnitude of change, pre- and post-inflection rates of growth or recovery. In addition, it contains routines for converting a flat map of disturbance agents to time-series disturbance maps and a graphical routine displaying the fitted trajectory of Landsat imagery.   ",
+    "cran_version": "1.7",
+    "published": "2023-08-19",
+    "downloads": 529,
+    "revdeps": 0
   },
   {
     "id": 7348,
@@ -2941,7 +3049,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "SoilSaltIndex Soil Salinity Indices Generation using Satellite Data The developed function generates soil salinity indices using satellite data, utilizing multiple spectral bands such as Blue, Green, Red, Near-Infrared (NIR),\n             and Shortwave Infrared (SWIR1, SWIR2). It computes 24 different salinity indices crucial for monitoring and analyzing salt-affected soils efficiently.\n             For more details see, Rani, et al. (2022). <DOI: 10.1007/s12517-022-09682-3>. One of the key features of the developed function is its flexibility.\n             Users can provide any combination of the required spectral bands, and the function will automatically calculate only the relevant indices based on the available data.\n             This dynamic capability ensures that users can maximize the utility of their data without the need for all spectral bands, making the package versatile and user-friendly.\n             Outputs are provided as GeoTIFF file format, facilitating easy integration with GIS workflows.  "
+    "search_text": "SoilSaltIndex Soil Salinity Indices Generation using Satellite Data The developed function generates soil salinity indices using satellite data, utilizing multiple spectral bands such as Blue, Green, Red, Near-Infrared (NIR),\n             and Shortwave Infrared (SWIR1, SWIR2). It computes 24 different salinity indices crucial for monitoring and analyzing salt-affected soils efficiently.\n             For more details see, Rani, et al. (2022). <DOI: 10.1007/s12517-022-09682-3>. One of the key features of the developed function is its flexibility.\n             Users can provide any combination of the required spectral bands, and the function will automatically calculate only the relevant indices based on the available data.\n             This dynamic capability ensures that users can maximize the utility of their data without the need for all spectral bands, making the package versatile and user-friendly.\n             Outputs are provided as GeoTIFF file format, facilitating easy integration with GIS workflows.  ",
+    "cran_version": "0.1.0",
+    "published": "2024-06-11",
+    "downloads": 491,
+    "revdeps": 0
   },
   {
     "id": 7971,
@@ -2960,7 +3072,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "VegSpecIndex Vegetation and Spectral Indices for Environmental Assessment Earth system dynamics, such as plant dynamics, water bodies, and fire regimes, are widely monitored using spectral indicators obtained from multispectral remote sensing products. There is a great need for spectral index catalogues and computing tools as a result of the quick rise of suggested spectral indices. Unfortunately, the majority of these resources lack a standard Application Programming Interface, are out-of-date, closed-source, or are not linked to a catalogue. We now introduce 'VegSpecIndex', a standardised list of spectral indices for studies of the earth system. A thorough inventory of spectral indices is offered by 'VegSpecIndex' and is connected to an R library. For every spectral index, 'VegSpecIndex' provides a comprehensive collection of information, such as names, formulae, and source references. The user community may add more items to the catalogue, which will keep 'VegSpecIndex' up to date and allow for further scientific uses. Additionally, the R library makes it possible to apply the catalogue to actual data, which makes it easier to employ remote sensing resources effectively across a variety of Earth system domains.  "
+    "search_text": "VegSpecIndex Vegetation and Spectral Indices for Environmental Assessment Earth system dynamics, such as plant dynamics, water bodies, and fire regimes, are widely monitored using spectral indicators obtained from multispectral remote sensing products. There is a great need for spectral index catalogues and computing tools as a result of the quick rise of suggested spectral indices. Unfortunately, the majority of these resources lack a standard Application Programming Interface, are out-of-date, closed-source, or are not linked to a catalogue. We now introduce 'VegSpecIndex', a standardised list of spectral indices for studies of the earth system. A thorough inventory of spectral indices is offered by 'VegSpecIndex' and is connected to an R library. For every spectral index, 'VegSpecIndex' provides a comprehensive collection of information, such as names, formulae, and source references. The user community may add more items to the catalogue, which will keep 'VegSpecIndex' up to date and allow for further scientific uses. Additionally, the R library makes it possible to apply the catalogue to actual data, which makes it easier to employ remote sensing resources effectively across a variety of Earth system domains.  ",
+    "cran_version": "0.1.0",
+    "published": "2025-03-27",
+    "downloads": 362,
+    "revdeps": 0
   },
   {
     "id": 8107,
@@ -2979,7 +3095,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "Xcertainty Estimating Lengths and Uncertainty from Photogrammetric Imagery Implementation of Bayesian models for estimating object lengths and morphological relationships between object lengths using photographic data collected from drones.  The Bayesian model is described in \"Bayesian approach for predicting photogrammetric uncertainty in morphometric measurements derived from drones\" (Bierlich et al., 2021, <doi:10.3354/meps13814>).  "
+    "search_text": "Xcertainty Estimating Lengths and Uncertainty from Photogrammetric Imagery Implementation of Bayesian models for estimating object lengths and morphological relationships between object lengths using photographic data collected from drones.  The Bayesian model is described in \"Bayesian approach for predicting photogrammetric uncertainty in morphometric measurements derived from drones\" (Bierlich et al., 2021, <doi:10.3354/meps13814>).  ",
+    "cran_version": "1.0.1",
+    "published": "2024-10-26",
+    "downloads": 487,
+    "revdeps": 0
   },
   {
     "id": 8377,
@@ -2998,7 +3118,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "agriwater Evapotranspiration and Energy Fluxes Spatial Analysis Spatial modeling of energy balance and actual \n    evapotranspiration using satellite images and meteorological data. \n    Options of satellite are: Landsat-8 (with and without thermal bands), \n    Sentinel-2 and MODIS. Respectively spatial resolutions are 30, 100, \n    10 and 250 meters. User can use data from a single meteorological \n    station or a grid of meteorological stations (using any spatial \n    interpolation method). Silva, Teixeira, and Manzione (2019) <doi:10.1016/j.envsoft.2019.104497>.  "
+    "search_text": "agriwater Evapotranspiration and Energy Fluxes Spatial Analysis Spatial modeling of energy balance and actual \n    evapotranspiration using satellite images and meteorological data. \n    Options of satellite are: Landsat-8 (with and without thermal bands), \n    Sentinel-2 and MODIS. Respectively spatial resolutions are 30, 100, \n    10 and 250 meters. User can use data from a single meteorological \n    station or a grid of meteorological stations (using any spatial \n    interpolation method). Silva, Teixeira, and Manzione (2019) <doi:10.1016/j.envsoft.2019.104497>.  ",
+    "cran_version": "1.0.2",
+    "published": "2023-06-08",
+    "downloads": 621,
+    "revdeps": 0
   },
   {
     "id": 8567,
@@ -3017,7 +3141,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "appeears Interface to 'AppEEARS' NASA Web Services Programmatic interface to the NASA Application for Extracting and Exploring Analysis Ready Samples services (AppEEARS; <https://appeears.earthdatacloud.nasa.gov/>).\n The package provides easy access to analysis ready earth observation data in R.  "
+    "search_text": "appeears Interface to 'AppEEARS' NASA Web Services Programmatic interface to the NASA Application for Extracting and Exploring Analysis Ready Samples services (AppEEARS; <https://appeears.earthdatacloud.nasa.gov/>).\n The package provides easy access to analysis ready earth observation data in R.  ",
+    "cran_version": "1.2",
+    "published": "2025-11-26",
+    "downloads": 601,
+    "revdeps": 0
   },
   {
     "id": 8625,
@@ -3036,7 +3164,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "argosfilter Argos Locations Filter Filters animal satellite tracking data obtained from the Argos system(<https://www.argos-system.org/>), following the algorithm described in Freitas et al (2008) <doi:10.1111/j.1748-7692.2007.00180.x>. It is especially indicated for telemetry studies of marine animals, where Argos locations are predominantly of low-quality.  "
+    "search_text": "argosfilter Argos Locations Filter Filters animal satellite tracking data obtained from the Argos system(<https://www.argos-system.org/>), following the algorithm described in Freitas et al (2008) <doi:10.1111/j.1748-7692.2007.00180.x>. It is especially indicated for telemetry studies of marine animals, where Argos locations are predominantly of low-quality.  ",
+    "cran_version": "0.71",
+    "published": "2026-05-03",
+    "downloads": 918,
+    "revdeps": 0
   },
   {
     "id": 8693,
@@ -3055,7 +3187,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "asteRisk Computation of Satellite Position Provides basic functionalities to calculate the position of\n    satellites given a known state vector. The package includes implementations\n    of the SGP4 and SDP4 simplified perturbation models to propagate orbital\n    state vectors, as well as utilities to read TLE files and convert coordinates\n    between different frames of reference. Several of the functionalities of the\n    package (including the high-precision numerical orbit propagator) require\n    the coefficients and data included in the 'asteRiskData' package, available\n    in a 'drat' repository. To install this data package, run \n    'install.packages(\"asteRiskData\", repos=\"https://rafael-ayala.github.io/drat/\")'.\n    Felix R. Hoots, Ronald L. Roehrich and T.S. Kelso (1988) <https://celestrak.org/NORAD/documentation/spacetrk.pdf>.\n    David Vallado, Paul Crawford, Richard Hujsak and T.S. Kelso (2012) <doi:10.2514/6.2006-6753>.\n    Felix R. Hoots, Paul W. Schumacher Jr. and Robert A. Glover (2014) <doi:10.2514/1.9161>.  "
+    "search_text": "asteRisk Computation of Satellite Position Provides basic functionalities to calculate the position of\n    satellites given a known state vector. The package includes implementations\n    of the SGP4 and SDP4 simplified perturbation models to propagate orbital\n    state vectors, as well as utilities to read TLE files and convert coordinates\n    between different frames of reference. Several of the functionalities of the\n    package (including the high-precision numerical orbit propagator) require\n    the coefficients and data included in the 'asteRiskData' package, available\n    in a 'drat' repository. To install this data package, run \n    'install.packages(\"asteRiskData\", repos=\"https://rafael-ayala.github.io/drat/\")'.\n    Felix R. Hoots, Ronald L. Roehrich and T.S. Kelso (1988) <https://celestrak.org/NORAD/documentation/spacetrk.pdf>.\n    David Vallado, Paul Crawford, Richard Hujsak and T.S. Kelso (2012) <doi:10.2514/6.2006-6753>.\n    Felix R. Hoots, Paul W. Schumacher Jr. and Robert A. Glover (2014) <doi:10.2514/1.9161>.  ",
+    "cran_version": "1.4.5",
+    "published": "2025-11-02",
+    "downloads": 755,
+    "revdeps": 0
   },
   {
     "id": 8914,
@@ -3074,7 +3210,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "bayesEO Bayesian Smoothing of Remote Sensing Image Classification A  Bayesian smoothing method for post-processing of remote \n    sensing image classification which refines the\n    labelling in a classified image in order to enhance its classification accuracy.\n    Combines pixel-based classification methods with a spatial post-processing\n    method to remove outliers and misclassified pixels.  "
+    "search_text": "bayesEO Bayesian Smoothing of Remote Sensing Image Classification A  Bayesian smoothing method for post-processing of remote \n    sensing image classification which refines the\n    labelling in a classified image in order to enhance its classification accuracy.\n    Combines pixel-based classification methods with a spatial post-processing\n    method to remove outliers and misclassified pixels.  ",
+    "cran_version": "0.2.2",
+    "published": "2025-09-24",
+    "downloads": 511,
+    "revdeps": 0
   },
   {
     "id": 8916,
@@ -3093,7 +3233,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "bayesImageS Bayesian Methods for Image Segmentation using a Potts Model Various algorithms for segmentation of 2D and 3D images, such\n    as computed tomography and satellite remote sensing. This package implements\n    Bayesian image analysis using the hidden Potts model with external field\n    prior of Moores et al. (2015) <doi:10.1016/j.csda.2014.12.001>.\n    Latent labels are sampled using chequerboard updating or Swendsen-Wang.\n    Algorithms for the smoothing parameter include pseudolikelihood, path sampling,\n    the exchange algorithm, approximate Bayesian computation (ABC-MCMC and ABC-SMC),\n    and the parametric functional approximate Bayesian (PFAB) algorithm. Refer to\n    Moores, Pettitt & Mengersen (2020) <doi:10.1007/978-3-030-42553-1_6> for an overview\n    and also to <doi:10.1007/s11222-014-9525-6> and <doi:10.1214/18-BA1130> for\n    further details of specific algorithms.  "
+    "search_text": "bayesImageS Bayesian Methods for Image Segmentation using a Potts Model Various algorithms for segmentation of 2D and 3D images, such\n    as computed tomography and satellite remote sensing. This package implements\n    Bayesian image analysis using the hidden Potts model with external field\n    prior of Moores et al. (2015) <doi:10.1016/j.csda.2014.12.001>.\n    Latent labels are sampled using chequerboard updating or Swendsen-Wang.\n    Algorithms for the smoothing parameter include pseudolikelihood, path sampling,\n    the exchange algorithm, approximate Bayesian computation (ABC-MCMC and ABC-SMC),\n    and the parametric functional approximate Bayesian (PFAB) algorithm. Refer to\n    Moores, Pettitt & Mengersen (2020) <doi:10.1007/978-3-030-42553-1_6> for an overview\n    and also to <doi:10.1007/s11222-014-9525-6> and <doi:10.1214/18-BA1130> for\n    further details of specific algorithms.  ",
+    "cran_version": "0.7-1",
+    "published": "2026-04-29",
+    "downloads": 792,
+    "revdeps": 0
   },
   {
     "id": 9066,
@@ -3112,7 +3256,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "bfast Breaks for Additive Season and Trend Decomposition of time series into\n    trend, seasonal, and remainder components with methods for detecting and\n    characterizing abrupt changes within the trend and seasonal components. 'BFAST'\n    can be used to analyze different types of satellite image time series and can\n    be applied to other disciplines dealing with seasonal or non-seasonal time\n    series, such as hydrology, climatology, and econometrics. The algorithm can be\n    extended to label detected changes with information on the parameters of the\n    fitted piecewise linear models. 'BFAST' monitoring functionality is described\n    in Verbesselt et al. (2010) <doi:10.1016/j.rse.2009.08.014>. 'BFAST monitor'\n    provides functionality to detect disturbance in near real-time based on 'BFAST'-\n    type models, and is described in Verbesselt et al. (2012) <doi:10.1016/j.rse.2012.02.022>.\n    'BFAST Lite' approach is a flexible approach that handles missing data\n    without interpolation, and will be described in an upcoming paper.\n    Furthermore, different models can now be used to fit the\n    time series data and detect structural changes (breaks).  "
+    "search_text": "bfast Breaks for Additive Season and Trend Decomposition of time series into\n    trend, seasonal, and remainder components with methods for detecting and\n    characterizing abrupt changes within the trend and seasonal components. 'BFAST'\n    can be used to analyze different types of satellite image time series and can\n    be applied to other disciplines dealing with seasonal or non-seasonal time\n    series, such as hydrology, climatology, and econometrics. The algorithm can be\n    extended to label detected changes with information on the parameters of the\n    fitted piecewise linear models. 'BFAST' monitoring functionality is described\n    in Verbesselt et al. (2010) <doi:10.1016/j.rse.2009.08.014>. 'BFAST monitor'\n    provides functionality to detect disturbance in near real-time based on 'BFAST'-\n    type models, and is described in Verbesselt et al. (2012) <doi:10.1016/j.rse.2012.02.022>.\n    'BFAST Lite' approach is a flexible approach that handles missing data\n    without interpolation, and will be described in an upcoming paper.\n    Furthermore, different models can now be used to fit the\n    time series data and detect structural changes (breaks).  ",
+    "cran_version": "1.7.2",
+    "published": "2026-04-01",
+    "downloads": 1355,
+    "revdeps": 1
   },
   {
     "id": 9445,
@@ -3150,7 +3298,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "cbioportalR Browse and Query Clinical and Genomic Data from cBioPortal Provides R users with direct access to genomic and clinical data from the 'cBioPortal' web resource via user-friendly\n    functions that wrap 'cBioPortal's' existing API endpoints <https://www.cbioportal.org/api/swagger-ui/index.html>. Users can browse and query genomic data on mutations,\n    copy number alterations and fusions, as well as data on tumor mutational burden ('TMB'),\n    microsatellite instability status ('MSI'), 'FACETS' and select clinical data points (depending on the study). \n    See <https://www.cbioportal.org/> and Gao et al., (2013) <doi:10.1126/scisignal.2004088> for more information on the cBioPortal web resource.  "
+    "search_text": "cbioportalR Browse and Query Clinical and Genomic Data from cBioPortal Provides R users with direct access to genomic and clinical data from the 'cBioPortal' web resource via user-friendly\n    functions that wrap 'cBioPortal's' existing API endpoints <https://www.cbioportal.org/api/swagger-ui/index.html>. Users can browse and query genomic data on mutations,\n    copy number alterations and fusions, as well as data on tumor mutational burden ('TMB'),\n    microsatellite instability status ('MSI'), 'FACETS' and select clinical data points (depending on the study). \n    See <https://www.cbioportal.org/> and Gao et al., (2013) <doi:10.1126/scisignal.2004088> for more information on the cBioPortal web resource.  ",
+    "cran_version": "1.1.1",
+    "published": "2024-11-20",
+    "downloads": 787,
+    "revdeps": 0
   },
   {
     "id": 9772,
@@ -3169,7 +3321,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ceramic Download Online Imagery Tiles Download imagery tiles to a standard cache and load the data into raster objects. \n Facilities for 'AWS' terrain <https://registry.opendata.aws/terrain-tiles/> terrain and 'Mapbox' \n <https://www.mapbox.com/> servers are provided.   "
+    "search_text": "ceramic Download Online Imagery Tiles Download imagery tiles to a standard cache and load the data into raster objects. \n Facilities for 'AWS' terrain <https://registry.opendata.aws/terrain-tiles/> terrain and 'Mapbox' \n <https://www.mapbox.com/> servers are provided.   ",
+    "cran_version": "0.9.5",
+    "published": "2024-02-27",
+    "downloads": 649,
+    "revdeps": 0
   },
   {
     "id": 10087,
@@ -3188,7 +3344,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "cmsaf A Toolbox for CM SAF NetCDF Data The Satellite Application Facility on Climate Monitoring (CM SAF) \n    is a ground segment of the European Organization for the Exploitation of \n    Meteorological Satellites (EUMETSAT) and one of EUMETSATs Satellite Application \n    Facilities. The CM SAF contributes to the sustainable monitoring of the climate \n    system by providing essential climate variables related to the energy and water \n    cycle of the atmosphere (<https://www.cmsaf.eu>). It is a joint cooperation of eight \n    National Meteorological and Hydrological Services.\n    The 'cmsaf' R-package includes a 'shiny' based interface for an easy application of \n    the 'cmsafops' and 'cmsafvis' packages - the CM SAF R Toolbox. The Toolbox offers an \n    easy way to prepare, manipulate, analyse and visualize CM SAF NetCDF formatted data. \n    Other CF conform NetCDF data with time, longitude and latitude dimension should be \n    applicable, but there is no guarantee for an error-free application.\n    CM SAF climate data records are provided for free via (<https://wui.cmsaf.eu/safira>).\n    Detailed information and test data are provided on the CM SAF webpage \n    (<http://www.cmsaf.eu/R_toolbox>).  "
+    "search_text": "cmsaf A Toolbox for CM SAF NetCDF Data The Satellite Application Facility on Climate Monitoring (CM SAF) \n    is a ground segment of the European Organization for the Exploitation of \n    Meteorological Satellites (EUMETSAT) and one of EUMETSATs Satellite Application \n    Facilities. The CM SAF contributes to the sustainable monitoring of the climate \n    system by providing essential climate variables related to the energy and water \n    cycle of the atmosphere (<https://www.cmsaf.eu>). It is a joint cooperation of eight \n    National Meteorological and Hydrological Services.\n    The 'cmsaf' R-package includes a 'shiny' based interface for an easy application of \n    the 'cmsafops' and 'cmsafvis' packages - the CM SAF R Toolbox. The Toolbox offers an \n    easy way to prepare, manipulate, analyse and visualize CM SAF NetCDF formatted data. \n    Other CF conform NetCDF data with time, longitude and latitude dimension should be \n    applicable, but there is no guarantee for an error-free application.\n    CM SAF climate data records are provided for free via (<https://wui.cmsaf.eu/safira>).\n    Detailed information and test data are provided on the CM SAF webpage \n    (<http://www.cmsaf.eu/R_toolbox>).  ",
+    "cran_version": "3.6.0",
+    "published": "2025-10-20",
+    "downloads": 955,
+    "revdeps": 0
   },
   {
     "id": 10088,
@@ -3207,7 +3367,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "cmsafops Tools for CM SAF NetCDF Data The Satellite Application Facility on Climate Monitoring (CM SAF) \n    is a ground segment of the European Organization for the Exploitation of \n    Meteorological Satellites (EUMETSAT) and one of EUMETSATs Satellite Application \n    Facilities. The CM SAF contributes to the sustainable monitoring of the climate \n    system by providing essential climate variables related to the energy and water \n    cycle of the atmosphere (<https://www.cmsaf.eu>). It is a joint cooperation of eight \n    National Meteorological and Hydrological Services.\n    The 'cmsafops' R-package provides a collection of R-operators for the analysis and \n    manipulation of CM SAF NetCDF formatted data. Other CF conform NetCDF data with time, \n\tlongitude and latitude dimension should be applicable, but there is no guarantee for \n\tan error-free application.\n    CM SAF climate data records are provided for free via (<https://wui.cmsaf.eu/safira>).\n    Detailed information and test data are provided on the CM SAF webpage \n    (<http://www.cmsaf.eu/R_toolbox>).  "
+    "search_text": "cmsafops Tools for CM SAF NetCDF Data The Satellite Application Facility on Climate Monitoring (CM SAF) \n    is a ground segment of the European Organization for the Exploitation of \n    Meteorological Satellites (EUMETSAT) and one of EUMETSATs Satellite Application \n    Facilities. The CM SAF contributes to the sustainable monitoring of the climate \n    system by providing essential climate variables related to the energy and water \n    cycle of the atmosphere (<https://www.cmsaf.eu>). It is a joint cooperation of eight \n    National Meteorological and Hydrological Services.\n    The 'cmsafops' R-package provides a collection of R-operators for the analysis and \n    manipulation of CM SAF NetCDF formatted data. Other CF conform NetCDF data with time, \n\tlongitude and latitude dimension should be applicable, but there is no guarantee for \n\tan error-free application.\n    CM SAF climate data records are provided for free via (<https://wui.cmsaf.eu/safira>).\n    Detailed information and test data are provided on the CM SAF webpage \n    (<http://www.cmsaf.eu/R_toolbox>).  ",
+    "cran_version": "1.4.3",
+    "published": "2025-10-27",
+    "downloads": 831,
+    "revdeps": 2
   },
   {
     "id": 10089,
@@ -3226,7 +3390,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "cmsafvis Tools to Visualize CM SAF NetCDF Data The Satellite Application Facility on Climate Monitoring (CM SAF) \n    is a ground segment of the European Organization for the Exploitation of \n    Meteorological Satellites (EUMETSAT) and one of EUMETSATs Satellite Application \n    Facilities. The CM SAF contributes to the sustainable monitoring of the climate \n    system by providing essential climate variables related to the energy and water \n    cycle of the atmosphere (<https://www.cmsaf.eu>). It is a joint cooperation of eight \n    National Meteorological and Hydrological Services.\n    The 'cmsafvis' R-package provides a collection of R-operators for the analysis and\n    visualization of CM SAF NetCDF data.\n\tCM SAF climate data records are provided for free via (<https://wui.cmsaf.eu/safira>).\n    Detailed information and test data are provided on the CM SAF webpage \n    (<http://www.cmsaf.eu/R_toolbox>).  "
+    "search_text": "cmsafvis Tools to Visualize CM SAF NetCDF Data The Satellite Application Facility on Climate Monitoring (CM SAF) \n    is a ground segment of the European Organization for the Exploitation of \n    Meteorological Satellites (EUMETSAT) and one of EUMETSATs Satellite Application \n    Facilities. The CM SAF contributes to the sustainable monitoring of the climate \n    system by providing essential climate variables related to the energy and water \n    cycle of the atmosphere (<https://www.cmsaf.eu>). It is a joint cooperation of eight \n    National Meteorological and Hydrological Services.\n    The 'cmsafvis' R-package provides a collection of R-operators for the analysis and\n    visualization of CM SAF NetCDF data.\n\tCM SAF climate data records are provided for free via (<https://wui.cmsaf.eu/safira>).\n    Detailed information and test data are provided on the CM SAF webpage \n    (<http://www.cmsaf.eu/R_toolbox>).  ",
+    "cran_version": "1.3.0",
+    "published": "2025-10-21",
+    "downloads": 816,
+    "revdeps": 1
   },
   {
     "id": 10794,
@@ -3245,7 +3413,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "damAOI Create an 'Area of Interest' Around a Constructed Dam for\nComparative Impact Evaluations Define a spatial 'Area of Interest' (AOI) around a constructed dam using hydrology data.\n  Dams have environmental and social impacts, both positive and negative.\n  Current analyses of dams have no consistent way to specify at what spatial extent we should evaluate these impacts.\n  'damAOI' implements methods to adjust reservoir polygons to match satellite-observed surface water areas, plot upstream and downstream rivers using elevation data and accumulated river flow, and draw buffers clipped by river basins around reservoirs and relevant rivers. \n  This helps to consistently determine the areas which could be impacted by dam construction, facilitating comparative analysis and informed infrastructure investments.  "
+    "search_text": "damAOI Create an 'Area of Interest' Around a Constructed Dam for\nComparative Impact Evaluations Define a spatial 'Area of Interest' (AOI) around a constructed dam using hydrology data.\n  Dams have environmental and social impacts, both positive and negative.\n  Current analyses of dams have no consistent way to specify at what spatial extent we should evaluate these impacts.\n  'damAOI' implements methods to adjust reservoir polygons to match satellite-observed surface water areas, plot upstream and downstream rivers using elevation data and accumulated river flow, and draw buffers clipped by river basins around reservoirs and relevant rivers. \n  This helps to consistently determine the areas which could be impacted by dam construction, facilitating comparative analysis and informed infrastructure investments.  ",
+    "cran_version": "0.1",
+    "published": "2024-07-12",
+    "downloads": 520,
+    "revdeps": 0
   },
   {
     "id": 11535,
@@ -3264,7 +3436,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "earthdatalogin NASA 'EarthData' Access Utilities Providing easy, portable access to NASA 'EarthData' products\n  through the use of bearer tokens. Much of NASA's public data catalogs hosted\n  and maintained by its 12 Distributed Active Archive Centers ('DAACs') are\n  now made available on the Amazon Web Services 'S3' storage.  However, \n  accessing this data through the standard 'S3' API is restricted to only to \n  compute resources running inside 'us-west-2' Data Center in Portland, Oregon,\n  which allows NASA to avoid being charged data egress rates. This package\n  provides public access to the data from any networked device by using the \n  'EarthData' login application programming interface (API),\n  <https://www.earthdata.nasa.gov/data/earthdata-login>,\n  providing convenient authentication and access to cloud-hosted NASA 'EarthData'\n  products. This makes access to a wide range of earth observation data from \n  any location straight forward and compatible with R packages that are \n  widely used with cloud native earth observation data (such as 'terra',\n  'sf', etc.)  "
+    "search_text": "earthdatalogin NASA 'EarthData' Access Utilities Providing easy, portable access to NASA 'EarthData' products\n  through the use of bearer tokens. Much of NASA's public data catalogs hosted\n  and maintained by its 12 Distributed Active Archive Centers ('DAACs') are\n  now made available on the Amazon Web Services 'S3' storage.  However, \n  accessing this data through the standard 'S3' API is restricted to only to \n  compute resources running inside 'us-west-2' Data Center in Portland, Oregon,\n  which allows NASA to avoid being charged data egress rates. This package\n  provides public access to the data from any networked device by using the \n  'EarthData' login application programming interface (API),\n  <https://www.earthdata.nasa.gov/data/earthdata-login>,\n  providing convenient authentication and access to cloud-hosted NASA 'EarthData'\n  products. This makes access to a wide range of earth observation data from \n  any location straight forward and compatible with R packages that are \n  widely used with cloud native earth observation data (such as 'terra',\n  'sf', etc.)  ",
+    "cran_version": "0.0.6",
+    "published": "2026-11-18",
+    "downloads": 837,
+    "revdeps": 0
   },
   {
     "id": 11537,
@@ -3283,7 +3459,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "earthtones Derive a Color Palette from a Particular Location on Earth Downloads a satellite image via ESRI and maptiles (these are\n    originally from a variety of aerial photography sources), \n    translates the image into a perceptually uniform color space,\n    runs one of a few different clustering algorithms on the colors in the image \n    searching for a user-supplied number of colors,\n    and returns the resulting color palette.    "
+    "search_text": "earthtones Derive a Color Palette from a Particular Location on Earth Downloads a satellite image via ESRI and maptiles (these are\n    originally from a variety of aerial photography sources), \n    translates the image into a perceptually uniform color space,\n    runs one of a few different clustering algorithms on the colors in the image \n    searching for a user-supplied number of colors,\n    and returns the resulting color palette.    ",
+    "cran_version": "0.2.0",
+    "published": "2025-03-31",
+    "downloads": 515,
+    "revdeps": 0
   },
   {
     "id": 11610,
@@ -3302,7 +3482,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ecochange Integrating Ecosystem Remote Sensing Products to Derive EBV\nIndicators Essential Biodiversity Variables (EBV) are state variables with dimensions on time, space, and biological organization that document biodiversity change. Freely available ecosystem remote sensing products (ERSP) are downloaded and integrated with data for national or regional domains to derive indicators for EBV in the class ecosystem structure (Pereira et al., 2013) <doi:10.1126/science.1229931>, including horizontal ecosystem extents, fragmentation, and information-theory indices. To process ERSP, users must provide a polygon or geographic administrative data map. Downloadable ERSP include Global Surface Water (Peckel et al., 2016) <doi:10.1038/nature20584>, Forest Change (Hansen et al., 2013) <doi:10.1126/science.1244693>, and Continuous Tree Cover data (Sexton et al., 2013) <doi:10.1080/17538947.2013.786146>.   "
+    "search_text": "ecochange Integrating Ecosystem Remote Sensing Products to Derive EBV\nIndicators Essential Biodiversity Variables (EBV) are state variables with dimensions on time, space, and biological organization that document biodiversity change. Freely available ecosystem remote sensing products (ERSP) are downloaded and integrated with data for national or regional domains to derive indicators for EBV in the class ecosystem structure (Pereira et al., 2013) <doi:10.1126/science.1229931>, including horizontal ecosystem extents, fragmentation, and information-theory indices. To process ERSP, users must provide a polygon or geographic administrative data map. Downloadable ERSP include Global Surface Water (Peckel et al., 2016) <doi:10.1038/nature20584>, Forest Change (Hansen et al., 2013) <doi:10.1126/science.1244693>, and Continuous Tree Cover data (Sexton et al., 2013) <doi:10.1080/17538947.2013.786146>.   ",
+    "cran_version": "2.9.3.3",
+    "published": "2025-04-05",
+    "downloads": 592,
+    "revdeps": 0
   },
   {
     "id": 11931,
@@ -3321,7 +3505,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "espadon Easy Study of Patient DICOM Data in Oncology Exploitation, processing and 2D-3D visualization of DICOM-RT files (structures, dosimetry, imagery) for medical physics and clinical research, in a patient-oriented perspective.  "
+    "search_text": "espadon Easy Study of Patient DICOM Data in Oncology Exploitation, processing and 2D-3D visualization of DICOM-RT files (structures, dosimetry, imagery) for medical physics and clinical research, in a patient-oriented perspective.  ",
+    "cran_version": "1.11.5",
+    "published": "2026-05-08",
+    "downloads": 738,
+    "revdeps": 0
   },
   {
     "id": 11972,
@@ -3340,7 +3528,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "eva3dm Evaluation of 3D Meteorological and Air Quality Models Provides tools for post-process, evaluate and visualize results from 3d Meteorological and Air Quality models against point observations (i.e. surface stations) and grid (i.e. satellite) observations.  "
+    "search_text": "eva3dm Evaluation of 3D Meteorological and Air Quality Models Provides tools for post-process, evaluate and visualize results from 3d Meteorological and Air Quality models against point observations (i.e. surface stations) and grid (i.e. satellite) observations.  ",
+    "cran_version": "1.20",
+    "published": "2026-04-22",
+    "downloads": 566,
+    "revdeps": 0
   },
   {
     "id": 12347,
@@ -3378,7 +3570,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "forestinventory Design-Based Global and Small-Area Estimations for Multiphase\nForest Inventories Extensive global and small-area estimation procedures for multiphase\n    forest inventories under the design-based Monte-Carlo approach are provided.\n    The implementation has been published in the Journal of Statistical Software (<doi:10.18637/jss.v097.i04>) \n    and includes estimators for simple and cluster sampling\n    published by Daniel Mandallaz in 2007 (<doi:10.1201/9781584889779>),\n    2013 (<doi:10.1139/cjfr-2012-0381>, <doi:10.1139/cjfr-2013-0181>,\n    <doi:10.1139/cjfr-2013-0449>, <doi:10.3929/ethz-a-009990020>)\n    and 2016 (<doi:10.3929/ethz-a-010579388>). It provides point estimates,\n    their external- and design-based variances and confidence intervals, as well as a\n    set of functions to analyze and visualize the produced estimates.\n    The procedures have also been optimized for the use of remote sensing data\n    as auxiliary information, as demonstrated in 2018 by Hill et al. (<doi:10.3390/rs10071052>).  "
+    "search_text": "forestinventory Design-Based Global and Small-Area Estimations for Multiphase\nForest Inventories Extensive global and small-area estimation procedures for multiphase\n    forest inventories under the design-based Monte-Carlo approach are provided.\n    The implementation has been published in the Journal of Statistical Software (<doi:10.18637/jss.v097.i04>) \n    and includes estimators for simple and cluster sampling\n    published by Daniel Mandallaz in 2007 (<doi:10.1201/9781584889779>),\n    2013 (<doi:10.1139/cjfr-2012-0381>, <doi:10.1139/cjfr-2013-0181>,\n    <doi:10.1139/cjfr-2013-0449>, <doi:10.3929/ethz-a-009990020>)\n    and 2016 (<doi:10.3929/ethz-a-010579388>). It provides point estimates,\n    their external- and design-based variances and confidence intervals, as well as a\n    set of functions to analyze and visualize the produced estimates.\n    The procedures have also been optimized for the use of remote sensing data\n    as auxiliary information, as demonstrated in 2018 by Hill et al. (<doi:10.3390/rs10071052>).  ",
+    "cran_version": "1.0.0",
+    "published": "2021-01-08",
+    "downloads": 599,
+    "revdeps": 0
   },
   {
     "id": 12851,
@@ -3397,7 +3593,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "galisats Configuration of Jupiter's Four Largest Satellites Calculate, plot and animate the configuration of Jupiter's four\n    largest satellites (known as Galilean satellites) for a given date and time\n    (UTC - Coordinated Universal Time).\n    The galsat() function returns numerical values of the satellites\u2019 positions.\n    x \u2013 the apparent rectangular coordinate of the satellite with respect to the\n    center of Jupiter\u2019s disk in the equatorial plane in the units of Jupiter\u2019s\n    equatorial radius; X is positive toward the west,\n    y \u2013 the apparent rectangular coordinate of the satellite with respect to the\n    center of Jupiter\u2019s disk from the equatorial plane in the units of Jupiter\u2019s\n    equatorial radius; Y is positive toward the north.\n    For more details see Meeus (1988, ISBN 0-943396-22-0) \"Astronomical Formulae\n    for Calculators\".\n    The galsat_animate() function creates an animation of the Galilean\n    satellites' positions. You provide the starting time, duration, the time\n    step between frames, and the pause between frames.\n    The function delta_t() returns the value of delta-T in units of seconds.  "
+    "search_text": "galisats Configuration of Jupiter's Four Largest Satellites Calculate, plot and animate the configuration of Jupiter's four\n    largest satellites (known as Galilean satellites) for a given date and time\n    (UTC - Coordinated Universal Time).\n    The galsat() function returns numerical values of the satellites\u2019 positions.\n    x \u2013 the apparent rectangular coordinate of the satellite with respect to the\n    center of Jupiter\u2019s disk in the equatorial plane in the units of Jupiter\u2019s\n    equatorial radius; X is positive toward the west,\n    y \u2013 the apparent rectangular coordinate of the satellite with respect to the\n    center of Jupiter\u2019s disk from the equatorial plane in the units of Jupiter\u2019s\n    equatorial radius; Y is positive toward the north.\n    For more details see Meeus (1988, ISBN 0-943396-22-0) \"Astronomical Formulae\n    for Calculators\".\n    The galsat_animate() function creates an animation of the Galilean\n    satellites' positions. You provide the starting time, duration, the time\n    step between frames, and the pause between frames.\n    The function delta_t() returns the value of delta-T in units of seconds.  ",
+    "cran_version": "2.2.0",
+    "published": "2025-09-27",
+    "downloads": 373,
+    "revdeps": 0
   },
   {
     "id": 12945,
@@ -3416,7 +3616,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "gdalcubes Earth Observation Data Cubes from Satellite Image Collections Processing collections of Earth observation images as on-demand multispectral, multitemporal raster data cubes. Users\n    define cubes by spatiotemporal extent, resolution, and spatial reference system and let 'gdalcubes' automatically apply cropping, reprojection, and \n    resampling using the 'Geospatial Data Abstraction Library' ('GDAL'). Implemented functions on data cubes include reduction over space and time, \n    applying arithmetic expressions on pixel band values, moving window aggregates over time, filtering by space, time, bands, and predicates on pixel values, \n    exporting data cubes as 'netCDF' or 'GeoTIFF' files, plotting, and extraction from spatial and or spatiotemporal features.  \n    All computational parts are implemented in C++, linking to the 'GDAL', 'netCDF', 'CURL', and 'SQLite' libraries. \n    See Appel and Pebesma (2019) <doi:10.3390/data4030092> for further details.  "
+    "search_text": "gdalcubes Earth Observation Data Cubes from Satellite Image Collections Processing collections of Earth observation images as on-demand multispectral, multitemporal raster data cubes. Users\n    define cubes by spatiotemporal extent, resolution, and spatial reference system and let 'gdalcubes' automatically apply cropping, reprojection, and \n    resampling using the 'Geospatial Data Abstraction Library' ('GDAL'). Implemented functions on data cubes include reduction over space and time, \n    applying arithmetic expressions on pixel band values, moving window aggregates over time, filtering by space, time, bands, and predicates on pixel values, \n    exporting data cubes as 'netCDF' or 'GeoTIFF' files, plotting, and extraction from spatial and or spatiotemporal features.  \n    All computational parts are implemented in C++, linking to the 'GDAL', 'netCDF', 'CURL', and 'SQLite' libraries. \n    See Appel and Pebesma (2019) <doi:10.3390/data4030092> for further details.  ",
+    "cran_version": "0.7.6",
+    "published": "2026-10-30",
+    "downloads": 1346,
+    "revdeps": 0
   },
   {
     "id": 13008,
@@ -3435,7 +3639,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "genepop Population Genetic Data Analysis Using Genepop Makes the Genepop software available in R. This software implements a mixture of traditional population genetic methods and some more focused developments: it computes exact tests for Hardy-Weinberg equilibrium, for population differentiation and for genotypic disequilibrium among pairs of loci; it computes estimates of F-statistics, null allele frequencies, allele size-based statistics for microsatellites, etc.; and it performs analyses of isolation by distance from pairwise comparisons of individuals or population samples.   "
+    "search_text": "genepop Population Genetic Data Analysis Using Genepop Makes the Genepop software available in R. This software implements a mixture of traditional population genetic methods and some more focused developments: it computes exact tests for Hardy-Weinberg equilibrium, for population differentiation and for genotypic disequilibrium among pairs of loci; it computes estimates of F-statistics, null allele frequencies, allele size-based statistics for microsatellites, etc.; and it performs analyses of isolation by distance from pairwise comparisons of individuals or population samples.   ",
+    "cran_version": "1.2.17",
+    "published": "2026-07-08",
+    "downloads": 1170,
+    "revdeps": 0
   },
   {
     "id": 13049,
@@ -3454,7 +3662,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "geoTS Methods for Handling and Analyzing Time Series of Satellite\nImages Provides functions and methods for: splitting large raster objects\n             into smaller chunks, transferring images from a binary format into raster \n             layers, transferring raster layers into an 'RData' file, calculating the \n             maximum gap (amount of consecutive missing values) of a numeric vector, \n             and fitting harmonic regression models to periodic time series. The homoscedastic\n             harmonic regression model is based on G. Roerink, M. Menenti and W. Verhoef (2000) <doi:10.1080/014311600209814>.  "
+    "search_text": "geoTS Methods for Handling and Analyzing Time Series of Satellite\nImages Provides functions and methods for: splitting large raster objects\n             into smaller chunks, transferring images from a binary format into raster \n             layers, transferring raster layers into an 'RData' file, calculating the \n             maximum gap (amount of consecutive missing values) of a numeric vector, \n             and fitting harmonic regression models to periodic time series. The homoscedastic\n             harmonic regression model is based on G. Roerink, M. Menenti and W. Verhoef (2000) <doi:10.1080/014311600209814>.  ",
+    "cran_version": "0.1.10",
+    "published": "2025-08-28",
+    "downloads": 532,
+    "revdeps": 1
   },
   {
     "id": 13054,
@@ -3473,7 +3685,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "geocmeans Implementing Methods for Spatial Fuzzy Unsupervised\nClassification Provides functions to apply spatial fuzzy unsupervised classification, visualize and interpret results. This method is well suited when the user wants to analyze data with a fuzzy clustering algorithm and to account for the spatial dimension of the dataset. In addition, indexes for estimating the spatial consistency and classification quality are proposed.\n    The methods were originally proposed in the field of brain imagery (seed Cai and al. 2007 <doi:10.1016/j.patcog.2006.07.011> and Zaho and al. 2013 <doi:10.1016/j.dsp.2012.09.016>) and recently applied in geography (see Gelb and Apparicio <doi:10.4000/cybergeo.36414>).  "
+    "search_text": "geocmeans Implementing Methods for Spatial Fuzzy Unsupervised\nClassification Provides functions to apply spatial fuzzy unsupervised classification, visualize and interpret results. This method is well suited when the user wants to analyze data with a fuzzy clustering algorithm and to account for the spatial dimension of the dataset. In addition, indexes for estimating the spatial consistency and classification quality are proposed.\n    The methods were originally proposed in the field of brain imagery (seed Cai and al. 2007 <doi:10.1016/j.patcog.2006.07.011> and Zaho and al. 2013 <doi:10.1016/j.dsp.2012.09.016>) and recently applied in geography (see Gelb and Apparicio <doi:10.4000/cybergeo.36414>).  ",
+    "cran_version": "0.3.4",
+    "published": "2023-09-12",
+    "downloads": 710,
+    "revdeps": 0
   },
   {
     "id": 13495,
@@ -3492,7 +3708,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "gmwmx Estimate Functional and Stochastic Parameters of Linear Models\nwith Correlated Residuals Implements the Generalized Method of Wavelet Moments with Exogenous Inputs estimator (GMWMX) presented in Cucci, D. A., Voirol, L., Kermarrec, G., Montillet, J. P., and Guerrier, S. (2023) <doi:10.1007/s00190-023-01702-8>.\n             The GMWMX estimator allows to estimate functional and stochastic parameters of linear models with correlated residuals. \n             The 'gmwmx' package provides functions to estimate, compare and analyze models, utilities to load and work with Global Navigation Satellite System (GNSS) data as well as methods to compare results with the Maximum Likelihood Estimator (MLE) implemented in Hector.  "
+    "search_text": "gmwmx Estimate Functional and Stochastic Parameters of Linear Models\nwith Correlated Residuals Implements the Generalized Method of Wavelet Moments with Exogenous Inputs estimator (GMWMX) presented in Cucci, D. A., Voirol, L., Kermarrec, G., Montillet, J. P., and Guerrier, S. (2023) <doi:10.1007/s00190-023-01702-8>.\n             The GMWMX estimator allows to estimate functional and stochastic parameters of linear models with correlated residuals. \n             The 'gmwmx' package provides functions to estimate, compare and analyze models, utilities to load and work with Global Navigation Satellite System (GNSS) data as well as methods to compare results with the Maximum Likelihood Estimator (MLE) implemented in Hector.  ",
+    "cran_version": "1.0.3",
+    "published": "2023-03-20",
+    "downloads": 568,
+    "revdeps": 0
   },
   {
     "id": 13496,
@@ -3511,7 +3731,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "gmwmx2 Estimate Functional and Stochastic Parameters of Linear Models\nwith Correlated Residuals and Missing Data Implements the Generalized Method of Wavelet Moments with Exogenous Inputs estimator (GMWMX) presented in Voirol, L., Xu, H., Zhang, Y., Insolia, L., Molinari, R. and Guerrier, S. (2024) <doi:10.48550/arXiv.2409.05160>.\n             The GMWMX estimator allows to estimate functional and stochastic parameters of linear models with correlated residuals in presence of missing data.\n             The 'gmwmx2' package provides functions to load and plot Global Navigation Satellite System (GNSS) data from the Nevada Geodetic Laboratory and functions to estimate linear model model with correlated residuals in presence of missing data.  "
+    "search_text": "gmwmx2 Estimate Functional and Stochastic Parameters of Linear Models\nwith Correlated Residuals and Missing Data Implements the Generalized Method of Wavelet Moments with Exogenous Inputs estimator (GMWMX) presented in Voirol, L., Xu, H., Zhang, Y., Insolia, L., Molinari, R. and Guerrier, S. (2024) <doi:10.48550/arXiv.2409.05160>.\n             The GMWMX estimator allows to estimate functional and stochastic parameters of linear models with correlated residuals in presence of missing data.\n             The 'gmwmx2' package provides functions to load and plot Global Navigation Satellite System (GNSS) data from the Nevada Geodetic Laboratory and functions to estimate linear model model with correlated residuals in presence of missing data.  ",
+    "cran_version": "0.0.6",
+    "published": "2026-10-04",
+    "downloads": 541,
+    "revdeps": 0
   },
   {
     "id": 13629,
@@ -3530,7 +3754,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "greenSD Access and Analyze Global GreenSpace Spatial Data Access and analyze multi-band greenspace seasonality data cubes \n  (available for 1,028 major global cities), global Normalized Difference \n  Vegetation Index / land cover data from the European Space Agency \n  WorldCover 10m Dataset, and Sentinel-2-l2a images. Users can download data \n  using bounding boxes, city names, and filter by year or seasonal time window. \n  The package also supports calculating human exposure to greenspace using a \n  population-weighted greenspace exposure model introduced by \n  Chen et al. (2022) <doi:10.1038/s41467-022-32258-4> based on Global Human \n  Settlement Layer population data, and calculating a set of greenspace \n  morphology metrics at patch and landscape levels.  "
+    "search_text": "greenSD Access and Analyze Global GreenSpace Spatial Data Access and analyze multi-band greenspace seasonality data cubes \n  (available for 1,028 major global cities), global Normalized Difference \n  Vegetation Index / land cover data from the European Space Agency \n  WorldCover 10m Dataset, and Sentinel-2-l2a images. Users can download data \n  using bounding boxes, city names, and filter by year or seasonal time window. \n  The package also supports calculating human exposure to greenspace using a \n  population-weighted greenspace exposure model introduced by \n  Chen et al. (2022) <doi:10.1038/s41467-022-32258-4> based on Global Human \n  Settlement Layer population data, and calculating a set of greenspace \n  morphology metrics at patch and landscape levels.  ",
+    "cran_version": "0.2.2",
+    "published": "2026-08-23",
+    "downloads": 455,
+    "revdeps": 0
   },
   {
     "id": 14023,
@@ -3549,7 +3777,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "hockeystick Download and Visualize Essential Climate Change Data Provides easy access to essential climate change datasets to non-climate experts. Users can download the latest raw data from authoritative sources and view it via pre-defined 'ggplot2' charts. Datasets include atmospheric CO2, methane, emissions, instrumental and proxy temperature records, sea levels, Arctic/Antarctic sea-ice, Hurricanes, and Paleoclimate data. Sources include: NOAA Mauna Loa Laboratory <https://gml.noaa.gov/ccgg/trends/data.html>, Global Carbon Project <https://www.globalcarbonproject.org/carbonbudget/>, NASA GISTEMP <https://data.giss.nasa.gov/gistemp/>, National Snow and Sea Ice Data Center <https://nsidc.org/home>, CSIRO <https://research.csiro.au/slrwavescoast/sea-level/measurements-and-data/sea-level-data/>, NOAA Laboratory for Satellite Altimetry <https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/> and HURDAT Atlantic Hurricane Database <https://www.aoml.noaa.gov/hrd/hurdat/Data_Storm.html>, Vostok Paleo carbon dioxide and temperature data: <doi:10.3334/CDIAC/ATG.009>.  "
+    "search_text": "hockeystick Download and Visualize Essential Climate Change Data Provides easy access to essential climate change datasets to non-climate experts. Users can download the latest raw data from authoritative sources and view it via pre-defined 'ggplot2' charts. Datasets include atmospheric CO2, methane, emissions, instrumental and proxy temperature records, sea levels, Arctic/Antarctic sea-ice, Hurricanes, and Paleoclimate data. Sources include: NOAA Mauna Loa Laboratory <https://gml.noaa.gov/ccgg/trends/data.html>, Global Carbon Project <https://www.globalcarbonproject.org/carbonbudget/>, NASA GISTEMP <https://data.giss.nasa.gov/gistemp/>, National Snow and Sea Ice Data Center <https://nsidc.org/home>, CSIRO <https://research.csiro.au/slrwavescoast/sea-level/measurements-and-data/sea-level-data/>, NOAA Laboratory for Satellite Altimetry <https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/> and HURDAT Atlantic Hurricane Database <https://www.aoml.noaa.gov/hrd/hurdat/Data_Storm.html>, Vostok Paleo carbon dioxide and temperature data: <doi:10.3334/CDIAC/ATG.009>.  ",
+    "cran_version": "1.0.0",
+    "published": "2026-08-28",
+    "downloads": 755,
+    "revdeps": 0
   },
   {
     "id": 14331,
@@ -3568,7 +3800,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "imageRy Modify and Share Images Tools for manipulating, visualizing, and exporting raster images in R.\n Designed as an educational resource for students learning the basics of remote sensing,\n the package provides user-friendly functions to apply color ramps, export RGB composites,\n and create multi-frame visualizations. Built on top of the 'terra' and 'ggplot2' packages.\n See <https://github.com/ducciorocchini/imageRy> for more details and examples.  "
+    "search_text": "imageRy Modify and Share Images Tools for manipulating, visualizing, and exporting raster images in R.\n Designed as an educational resource for students learning the basics of remote sensing,\n the package provides user-friendly functions to apply color ramps, export RGB composites,\n and create multi-frame visualizations. Built on top of the 'terra' and 'ggplot2' packages.\n See <https://github.com/ducciorocchini/imageRy> for more details and examples.  ",
+    "cran_version": "0.4.0",
+    "published": "2026-03-08",
+    "downloads": 592,
+    "revdeps": 0
   },
   {
     "id": 14387,
@@ -3587,7 +3823,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "inbreedR Analysing Inbreeding Based on Genetic Markers A framework for analysing inbreeding and heterozygosity-fitness\n    correlations (HFCs) based on microsatellite and SNP markers.  "
+    "search_text": "inbreedR Analysing Inbreeding Based on Genetic Markers A framework for analysing inbreeding and heterozygosity-fitness\n    correlations (HFCs) based on microsatellite and SNP markers.  ",
+    "cran_version": "0.3.3",
+    "published": "2022-02-02",
+    "downloads": 610,
+    "revdeps": 0
   },
   {
     "id": 14634,
@@ -3606,7 +3846,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "itcSegment Individual Tree Crowns Segmentation Three methods for Individual Tree Crowns (ITCs) delineation on remote sensing data: one is based on LiDAR data in x,y,z format and one on imagery data in raster format.  "
+    "search_text": "itcSegment Individual Tree Crowns Segmentation Three methods for Individual Tree Crowns (ITCs) delineation on remote sensing data: one is based on LiDAR data in x,y,z format and one on imagery data in raster format.  ",
+    "cran_version": "1.0",
+    "published": "2023-08-22",
+    "downloads": 578,
+    "revdeps": 0
   },
   {
     "id": 15004,
@@ -3644,7 +3888,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "landsat Radiometric and Topographic Correction of Satellite Imagery Processing of Landsat or other multispectral satellite imagery. Includes relative normalization, image-based radiometric correction, and topographic correction options. The original package description was published as Goslee (2011) <doi:10.18637/jss.v043.i04>, and details of the topographic corrections in Goslee (2012) <doi:10.14358/PERS.78.9.973>.  "
+    "search_text": "landsat Radiometric and Topographic Correction of Satellite Imagery Processing of Landsat or other multispectral satellite imagery. Includes relative normalization, image-based radiometric correction, and topographic correction options. The original package description was published as Goslee (2011) <doi:10.18637/jss.v043.i04>, and details of the topographic corrections in Goslee (2012) <doi:10.14358/PERS.78.9.973>.  ",
+    "cran_version": "1.1.2",
+    "published": "2023-08-24",
+    "downloads": 1598,
+    "revdeps": 0
   },
   {
     "id": 15643,
@@ -3663,7 +3911,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "maskRangeR Mask Species Geographic Ranges Mask ranges based on expert \n    knowledge or remote sensing layers. These tools can \n    be combined to quantitatively and reproducibly \n    generate a new map or to update an existing map.\n    Methods include expert opinion and data-driven \n    tools to generate thresholds for binary masks.  "
+    "search_text": "maskRangeR Mask Species Geographic Ranges Mask ranges based on expert \n    knowledge or remote sensing layers. These tools can \n    be combined to quantitatively and reproducibly \n    generate a new map or to update an existing map.\n    Methods include expert opinion and data-driven \n    tools to generate thresholds for binary masks.  ",
+    "cran_version": "1.1",
+    "published": "2022-05-11",
+    "downloads": 525,
+    "revdeps": 0
   },
   {
     "id": 16306,
@@ -3682,7 +3934,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "mod09nrt Extraction of Bands from MODIS Surface Reflectance Product MOD09\nNRT Package for processing downloaded MODIS Surface reflectance\n    Product HDF files. Specifically, MOD09 surface reflectance product files, and\n    the associated MOD03 geolocation files (for MODIS-TERRA). The package will be\n    most effective if the user installs MRTSwath (MODIS Reprojection Tool for swath\n    products; <https://lpdaac.usgs.gov/tools/modis_reprojection_tool_swath>, and\n    adds the directory with the MRTSwath executable to the default R PATH by editing\n    ~/.Rprofile.  "
+    "search_text": "mod09nrt Extraction of Bands from MODIS Surface Reflectance Product MOD09\nNRT Package for processing downloaded MODIS Surface reflectance\n    Product HDF files. Specifically, MOD09 surface reflectance product files, and\n    the associated MOD03 geolocation files (for MODIS-TERRA). The package will be\n    most effective if the user installs MRTSwath (MODIS Reprojection Tool for swath\n    products; <https://lpdaac.usgs.gov/tools/modis_reprojection_tool_swath>, and\n    adds the directory with the MRTSwath executable to the default R PATH by editing\n    ~/.Rprofile.  ",
+    "cran_version": "0.14",
+    "published": "2016-07-24",
+    "downloads": 463,
+    "revdeps": 0
   },
   {
     "id": 16338,
@@ -3701,7 +3957,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "modisfast Fast and Efficient Access to MODIS Earth Observation Data Programmatic interface to several NASA Earth Observation 'OPeNDAP' servers (Open-source Project for a Network Data Access Protocol) (<https://www.opendap.org/>). Allows for easy downloads of MODIS subsets, as well as other Earth Observation datacubes, in a time-saving and efficient way : by sampling it at the very downloading phase (spatially, temporally and dimensionally).  "
+    "search_text": "modisfast Fast and Efficient Access to MODIS Earth Observation Data Programmatic interface to several NASA Earth Observation 'OPeNDAP' servers (Open-source Project for a Network Data Access Protocol) (<https://www.opendap.org/>). Allows for easy downloads of MODIS subsets, as well as other Earth Observation datacubes, in a time-saving and efficient way : by sampling it at the very downloading phase (spatially, temporally and dimensionally).  ",
+    "cran_version": "2.0.1",
+    "published": "2026-10-04",
+    "downloads": 630,
+    "revdeps": 0
   },
   {
     "id": 16424,
@@ -3720,7 +3980,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "movegroup Visualizing and Quantifying Space Use Data for Groups of Animals Offers an easy and automated way to scale up individual-level space use analysis to \n    that of groups. Contains a function from the 'move' package to calculate a dynamic Brownian \n    bridge movement model from movement data for individual animals, as well as functions to \n    visualize and quantify space use for individuals aggregated in groups. Originally written with \n    passive acoustic telemetry in mind, this package also provides functionality to account for\n    unbalanced acoustic receiver array designs, and satellite tag data.  "
+    "search_text": "movegroup Visualizing and Quantifying Space Use Data for Groups of Animals Offers an easy and automated way to scale up individual-level space use analysis to \n    that of groups. Contains a function from the 'move' package to calculate a dynamic Brownian \n    bridge movement model from movement data for individual animals, as well as functions to \n    visualize and quantify space use for individuals aggregated in groups. Originally written with \n    passive acoustic telemetry in mind, this package also provides functionality to account for\n    unbalanced acoustic receiver array designs, and satellite tag data.  ",
+    "cran_version": "2026.07.01",
+    "published": "2026-07-02",
+    "downloads": 576,
+    "revdeps": 0
   },
   {
     "id": 16735,
@@ -3739,7 +4003,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "nasadata Interface to Various NASA API's Provides functions to access NASA's Earth Imagery and Assets API\n    and the Earth Observatory Natural Event Tracker (EONET) webservice.  "
+    "search_text": "nasadata Interface to Various NASA API's Provides functions to access NASA's Earth Imagery and Assets API\n    and the Earth Observatory Natural Event Tracker (EONET) webservice.  ",
+    "cran_version": "0.9.0",
+    "published": "2016-05-07",
+    "downloads": 464,
+    "revdeps": 0
   },
   {
     "id": 17098,
@@ -3758,7 +4026,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "npphen Vegetation Phenological Cycle and Anomaly Detection using Remote\nSensing Data Calculates phenological cycle and anomalies using a non-parametric\n    approach applied to time series of vegetation indices derived from remote sensing data \n    or field measurements. The package implements basic and high-level functions for \n    manipulating vector data (numerical series) and raster data (satellite derived products).\n    Processing of very large raster files is supported. For more information, please check \n    the following paper:\n    Ch\u00e1vez et al. (2023) <doi:10.3390/rs15010073>.  "
+    "search_text": "npphen Vegetation Phenological Cycle and Anomaly Detection using Remote\nSensing Data Calculates phenological cycle and anomalies using a non-parametric\n    approach applied to time series of vegetation indices derived from remote sensing data \n    or field measurements. The package implements basic and high-level functions for \n    manipulating vector data (numerical series) and raster data (satellite derived products).\n    Processing of very large raster files is supported. For more information, please check \n    the following paper:\n    Ch\u00e1vez et al. (2023) <doi:10.3390/rs15010073>.  ",
+    "cran_version": "2.0.1",
+    "published": "2025-04-11",
+    "downloads": 590,
+    "revdeps": 0
   },
   {
     "id": 17182,
@@ -3777,7 +4049,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "oceanmap A Plotting Toolbox for 2D Oceanographic Data Plotting toolbox for 2D oceanographic data (satellite data, sea surface temperature, chlorophyll, ocean fronts & bathymetry). Recognized classes and formats include netcdf, Raster, '.nc' and '.gz' files.  "
+    "search_text": "oceanmap A Plotting Toolbox for 2D Oceanographic Data Plotting toolbox for 2D oceanographic data (satellite data, sea surface temperature, chlorophyll, ocean fronts & bathymetry). Recognized classes and formats include netcdf, Raster, '.nc' and '.gz' files.  ",
+    "cran_version": "0.1.7",
+    "published": "2025-09-29",
+    "downloads": 614,
+    "revdeps": 1
   },
   {
     "id": 17505,
@@ -3796,7 +4072,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "pacu Precision Agriculture Computational Utilities Support for a variety of commonly used precision agriculture operations. Includes functions to download and process raw satellite images from Sentinel-2 <https://documentation.dataspace.copernicus.eu/APIs/OData.html>. Includes functions that download vegetation index statistics for a given period of time, without the need to download the raw images <https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Statistical.html>. There are also functions to download and visualize weather data in a historical context. Lastly, the package also contains functions to process yield monitor data. These functions can build polygons around recorded data points, evaluate the overlap between polygons, clean yield data, and smooth yield maps.  "
+    "search_text": "pacu Precision Agriculture Computational Utilities Support for a variety of commonly used precision agriculture operations. Includes functions to download and process raw satellite images from Sentinel-2 <https://documentation.dataspace.copernicus.eu/APIs/OData.html>. Includes functions that download vegetation index statistics for a given period of time, without the need to download the raw images <https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Statistical.html>. There are also functions to download and visualize weather data in a historical context. Lastly, the package also contains functions to process yield monitor data. These functions can build polygons around recorded data points, evaluate the overlap between polygons, clean yield data, and smooth yield maps.  ",
+    "cran_version": "0.1.74",
+    "published": "2025-11-19",
+    "downloads": 475,
+    "revdeps": 0
   },
   {
     "id": 17562,
@@ -3815,7 +4095,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "pannotator Visualisation and Annotation of 360 Degree Imagery Provides a customisable R 'shiny' app for immersively\n    visualising, mapping and annotating panospheric (360 degree) imagery.\n    The flexible interface allows annotation of any geocoded images using\n    up to 4 user specified dropdown menus. The app uses 'leaflet' to\n    render maps that display the geo-locations of images and panellum\n    <https://pannellum.org/>, a lightweight panorama viewer for the web,\n    to render images in virtual 360 degree viewing mode. Key functions\n    include the ability to draw on & export parts of 360 images for\n    downstream applications. Users can also draw polygons and points on\n    map imagery related to the panoramic images and export them for\n    further analysis. Downstream applications include using annotations to\n    train Artificial Intelligence/Machine Learning (AI/ML) models and\n    geospatial modelling and analysis of camera based survey data.  "
+    "search_text": "pannotator Visualisation and Annotation of 360 Degree Imagery Provides a customisable R 'shiny' app for immersively\n    visualising, mapping and annotating panospheric (360 degree) imagery.\n    The flexible interface allows annotation of any geocoded images using\n    up to 4 user specified dropdown menus. The app uses 'leaflet' to\n    render maps that display the geo-locations of images and panellum\n    <https://pannellum.org/>, a lightweight panorama viewer for the web,\n    to render images in virtual 360 degree viewing mode. Key functions\n    include the ability to draw on & export parts of 360 images for\n    downstream applications. Users can also draw polygons and points on\n    map imagery related to the panoramic images and export them for\n    further analysis. Downstream applications include using annotations to\n    train Artificial Intelligence/Machine Learning (AI/ML) models and\n    geospatial modelling and analysis of camera based survey data.  ",
+    "cran_version": "1.1.0",
+    "published": "2026-05-26",
+    "downloads": 589,
+    "revdeps": 0
   },
   {
     "id": 17750,
@@ -3834,7 +4118,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "pedmut Mutation Models for Pedigree Likelihood Computations A collection of functions for modelling mutations in\n    pedigrees with marker data, as used e.g. in likelihood computations\n    with microsatellite data. Implemented models include equal,\n    proportional and stepwise models, as well as random models for\n    experimental work, and custom models allowing the user to apply any\n    valid mutation matrix. Allele lumping is done following the\n    lumpability criteria of Kemeny and Snell (1976), ISBN:0387901922.  "
+    "search_text": "pedmut Mutation Models for Pedigree Likelihood Computations A collection of functions for modelling mutations in\n    pedigrees with marker data, as used e.g. in likelihood computations\n    with microsatellite data. Implemented models include equal,\n    proportional and stepwise models, as well as random models for\n    experimental work, and custom models allowing the user to apply any\n    valid mutation matrix. Allele lumping is done following the\n    lumpability criteria of Kemeny and Snell (1976), ISBN:0387901922.  ",
+    "cran_version": "0.9.1",
+    "published": "2026-05-17",
+    "downloads": 1037,
+    "revdeps": 7
   },
   {
     "id": 17758,
@@ -3853,7 +4141,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "pegas Population and Evolutionary Genetics Analysis System Functions for reading, writing, plotting, analysing, and manipulating allelic and haplotypic data, including from VCF files, and for the analysis of population nucleotide sequences and micro-satellites including coalescent analyses, linkage disequilibrium, population structure (Fst, Amova) and equilibrium (HWE), haplotype networks, minimum spanning tree and network, and median-joining networks.  "
+    "search_text": "pegas Population and Evolutionary Genetics Analysis System Functions for reading, writing, plotting, analysing, and manipulating allelic and haplotypic data, including from VCF files, and for the analysis of population nucleotide sequences and micro-satellites including coalescent analyses, linkage disequilibrium, population structure (Fst, Amova) and equilibrium (HWE), haplotype networks, minimum spanning tree and network, and median-joining networks.  ",
+    "cran_version": "1.4",
+    "published": "2025-12-08",
+    "downloads": 8951,
+    "revdeps": 9
   },
   {
     "id": 17867,
@@ -3872,7 +4164,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "phenex Auxiliary Functions for Phenological Data Analysis Provides some easy-to-use functions for \n\tspatial analyses of (plant-) phenological data \n\tsets and satellite observations of vegetation.  "
+    "search_text": "phenex Auxiliary Functions for Phenological Data Analysis Provides some easy-to-use functions for \n\tspatial analyses of (plant-) phenological data \n\tsets and satellite observations of vegetation.  ",
+    "cran_version": "1.4-5",
+    "published": "2017-05-29",
+    "downloads": 499,
+    "revdeps": 1
   },
   {
     "id": 17874,
@@ -3891,7 +4187,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "phenomap Projecting Satellite-Derived Phenology in Space This takes in a series of multi-layer raster files and returns a phenology projection raster, following methodologies described in John (2016) <https://etda.libraries.psu.edu/catalog/13521clj5135>.  "
+    "search_text": "phenomap Projecting Satellite-Derived Phenology in Space This takes in a series of multi-layer raster files and returns a phenology projection raster, following methodologies described in John (2016) <https://etda.libraries.psu.edu/catalog/13521clj5135>.  ",
+    "cran_version": "2.0.1",
+    "published": "2023-10-12",
+    "downloads": 496,
+    "revdeps": 0
   },
   {
     "id": 18022,
@@ -3910,7 +4210,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "pliman Tools for Plant Image Analysis Tools for both single and batch image manipulation and\n    analysis (Olivoto, 2022 <doi:10.1111/2041-210X.13803>) and\n    phytopathometry (Olivoto et al., 2022 <doi:10.1007/S40858-021-00487-5>).\n    The tools can be used for the quantification of leaf area, object\n    counting, extraction of image indexes, shape measurement, object\n    landmark identification, and Elliptical Fourier Analysis of object\n    outlines (Claude (2008) <doi:10.1007/978-0-387-77789-4>). The package\n    also provides a comprehensive pipeline for generating shapefiles with\n    complex layouts and supports high-throughput phenotyping of RGB,\n    multispectral, and hyperspectral orthomosaics. This functionality\n    facilitates field phenotyping using UAV- or satellite-based imagery.  "
+    "search_text": "pliman Tools for Plant Image Analysis Tools for both single and batch image manipulation and\n    analysis (Olivoto, 2022 <doi:10.1111/2041-210X.13803>) and\n    phytopathometry (Olivoto et al., 2022 <doi:10.1007/S40858-021-00487-5>).\n    The tools can be used for the quantification of leaf area, object\n    counting, extraction of image indexes, shape measurement, object\n    landmark identification, and Elliptical Fourier Analysis of object\n    outlines (Claude (2008) <doi:10.1007/978-0-387-77789-4>). The package\n    also provides a comprehensive pipeline for generating shapefiles with\n    complex layouts and supports high-throughput phenotyping of RGB,\n    multispectral, and hyperspectral orthomosaics. This functionality\n    facilitates field phenotyping using UAV- or satellite-based imagery.  ",
+    "cran_version": "3.1.1",
+    "published": "2025-08-23",
+    "downloads": 1243,
+    "revdeps": 0
   },
   {
     "id": 18162,
@@ -3929,7 +4233,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "polysat Tools for Polyploid Microsatellite Analysis A collection of tools to handle microsatellite data of\n any ploidy (and samples of mixed ploidy) where allele copy number is not\n known in partially heterozygous genotypes.  It can import and export data in\n ABI 'GeneMapper', 'Structure', 'ATetra', 'Tetrasat'/'Tetra', 'GenoDive', 'SPAGeDi',\n 'POPDIST', 'STRand', and binary presence/absence formats.  It can calculate\n pairwise distances between individuals using a stepwise mutation model or\n infinite alleles model, with or without taking ploidies and allele frequencies\n into account.  These distances can be used for the calculation of clonal\n diversity statistics or used for further analysis in R.  Allelic diversity\n statistics and Polymorphic Information Content are also available.  polysat can \n assist the user in estimating the ploidy of samples, and it can estimate allele \n frequencies in populations, calculate pairwise or global differentiation statistics \n based on those frequencies, and export allele frequencies to 'SPAGeDi' and 'adegenet'.  \n Functions are also included for assigning alleles to isoloci in cases where one pair \n of microsatellite primers amplifies alleles from two or more independently\n segregating isoloci.  polysat is described by Clark and Jasieniuk (2011)\n <doi:10.1111/j.1755-0998.2011.02985.x> and Clark and Schreier (2017)\n <doi:10.1111/1755-0998.12639>.  "
+    "search_text": "polysat Tools for Polyploid Microsatellite Analysis A collection of tools to handle microsatellite data of\n any ploidy (and samples of mixed ploidy) where allele copy number is not\n known in partially heterozygous genotypes.  It can import and export data in\n ABI 'GeneMapper', 'Structure', 'ATetra', 'Tetrasat'/'Tetra', 'GenoDive', 'SPAGeDi',\n 'POPDIST', 'STRand', and binary presence/absence formats.  It can calculate\n pairwise distances between individuals using a stepwise mutation model or\n infinite alleles model, with or without taking ploidies and allele frequencies\n into account.  These distances can be used for the calculation of clonal\n diversity statistics or used for further analysis in R.  Allelic diversity\n statistics and Polymorphic Information Content are also available.  polysat can \n assist the user in estimating the ploidy of samples, and it can estimate allele \n frequencies in populations, calculate pairwise or global differentiation statistics \n based on those frequencies, and export allele frequencies to 'SPAGeDi' and 'adegenet'.  \n Functions are also included for assigning alleles to isoloci in cases where one pair \n of microsatellite primers amplifies alleles from two or more independently\n segregating isoloci.  polysat is described by Clark and Jasieniuk (2011)\n <doi:10.1111/j.1755-0998.2011.02985.x> and Clark and Schreier (2017)\n <doi:10.1111/1755-0998.12639>.  ",
+    "cran_version": "1.7-7",
+    "published": "2022-08-23",
+    "downloads": 3381,
+    "revdeps": 1
   },
   {
     "id": 18389,
@@ -3948,7 +4256,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "proccalibrad Extraction of Bands from MODIS Calibrated Radiances MOD02 NRT Package for processing downloaded MODIS Calibrated radiances\n    Product HDF files. Specifically, MOD02 calibrated radiance product files, and\n    the associated MOD03 geolocation files (for MODIS-TERRA). The package will be\n    most effective if the user installs MRTSwath (MODIS Reprojection Tool for swath\n    products; <https://lpdaac.usgs.gov/tools/modis_reprojection_tool_swath>, and\n    adds the directory with the MRTSwath executable to the default R PATH by editing\n    ~/.Rprofile.  "
+    "search_text": "proccalibrad Extraction of Bands from MODIS Calibrated Radiances MOD02 NRT Package for processing downloaded MODIS Calibrated radiances\n    Product HDF files. Specifically, MOD02 calibrated radiance product files, and\n    the associated MOD03 geolocation files (for MODIS-TERRA). The package will be\n    most effective if the user installs MRTSwath (MODIS Reprojection Tool for swath\n    products; <https://lpdaac.usgs.gov/tools/modis_reprojection_tool_swath>, and\n    adds the directory with the MRTSwath executable to the default R PATH by editing\n    ~/.Rprofile.  ",
+    "cran_version": "0.14",
+    "published": "2016-07-31",
+    "downloads": 436,
+    "revdeps": 0
   },
   {
     "id": 19460,
@@ -3967,7 +4279,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "rgeedim Search, Composite, and Download 'Google Earth Engine' Imagery\nwith the 'Python' Module 'geedim' Search, composite, and download 'Google Earth Engine' imagery with 'reticulate' bindings for the 'Python' module 'geedim' by Dugal Harris. Read the 'geedim' documentation here: <https://geedim.readthedocs.io/>.\n    Wrapper functions are provided to make it more convenient to use 'geedim' to download images larger than the 'Google Earth Engine' size limit <https://developers.google.com/earth-engine/apidocs/ee-image-getdownloadurl>.\n    By default the \"High Volume\" API endpoint <https://developers.google.com/earth-engine/cloud/highvolume> is used to download data and this URL can be customized during initialization of the package.  "
+    "search_text": "rgeedim Search, Composite, and Download 'Google Earth Engine' Imagery\nwith the 'Python' Module 'geedim' Search, composite, and download 'Google Earth Engine' imagery with 'reticulate' bindings for the 'Python' module 'geedim' by Dugal Harris. Read the 'geedim' documentation here: <https://geedim.readthedocs.io/>.\n    Wrapper functions are provided to make it more convenient to use 'geedim' to download images larger than the 'Google Earth Engine' size limit <https://developers.google.com/earth-engine/apidocs/ee-image-getdownloadurl>.\n    By default the \"High Volume\" API endpoint <https://developers.google.com/earth-engine/cloud/highvolume> is used to download data and this URL can be customized during initialization of the package.  ",
+    "cran_version": "0.4.0",
+    "published": "2026-02-02",
+    "downloads": 547,
+    "revdeps": 0
   },
   {
     "id": 19568,
@@ -3986,7 +4302,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "rlas Read and Write 'las' and 'laz' Binary File Formats Used for\nRemote Sensing Data Read and write 'las' and 'laz' binary file formats. The LAS file format is a public file format for the interchange of 3-dimensional point cloud data between data users. The LAS specifications are approved by the American Society for Photogrammetry and Remote Sensing <https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-format-exchange-activities>. The LAZ file format is an open and lossless compression scheme for binary LAS format versions 1.0 to 1.4 <https://laszip.org/>.  "
+    "search_text": "rlas Read and Write 'las' and 'laz' Binary File Formats Used for\nRemote Sensing Data Read and write 'las' and 'laz' binary file formats. The LAS file format is a public file format for the interchange of 3-dimensional point cloud data between data users. The LAS specifications are approved by the American Society for Photogrammetry and Remote Sensing <https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-format-exchange-activities>. The LAZ file format is an open and lossless compression scheme for binary LAS format versions 1.0 to 1.4 <https://laszip.org/>.  ",
+    "cran_version": "1.10.1",
+    "published": "2026-11-28",
+    "downloads": 4782,
+    "revdeps": 1
   },
   {
     "id": 19927,
@@ -4005,7 +4325,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "rts Raster Time Series Analysis This framework aims to provide classes and methods for manipulating and processing of raster time series data (e.g. a time series of satellite images).  "
+    "search_text": "rts Raster Time Series Analysis This framework aims to provide classes and methods for manipulating and processing of raster time series data (e.g. a time series of satellite images).  ",
+    "cran_version": "1.1-14",
+    "published": "2023-10-01",
+    "downloads": 717,
+    "revdeps": 1
   },
   {
     "id": 19984,
@@ -4024,7 +4348,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "rwunderground R Interface to Weather Underground API Tools for getting historical weather information and forecasts \n    from wunderground.com. Historical weather and forecast data includes, but \n    is not limited to, temperature, humidity, windchill, wind speed, dew point, \n    heat index. Additionally, the weather underground weather API also includes \n    information on sunrise/sunset, tidal conditions, satellite/webcam imagery, \n    weather alerts, hurricane alerts and historical high/low temperatures.  "
+    "search_text": "rwunderground R Interface to Weather Underground API Tools for getting historical weather information and forecasts \n    from wunderground.com. Historical weather and forecast data includes, but \n    is not limited to, temperature, humidity, windchill, wind speed, dew point, \n    heat index. Additionally, the weather underground weather API also includes \n    information on sunrise/sunset, tidal conditions, satellite/webcam imagery, \n    weather alerts, hurricane alerts and historical high/low temperatures.  ",
+    "cran_version": "0.1.8",
+    "published": "2018-05-01",
+    "downloads": 492,
+    "revdeps": 0
   },
   {
     "id": 20042,
@@ -4043,7 +4371,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "saeTrafo Transformations for Unit-Level Small Area Models The aim of this package is to offer new methodology for unit-level \n    small area models under transformations and limited population auxiliary \n    information. In addition to this new methodology, the widely used nested \n    error regression model without transformations (see \"An Error-Components \n    Model for Prediction of County Crop Areas Using Survey and Satellite Data\" \n    by Battese, Harter and Fuller (1988) <doi:10.1080/01621459.1988.10478561>) \n    and its well-known uncertainty estimate (see \"The estimation of the mean \n    squared error of small-area estimators\" by Prasad and Rao (1990) \n    <doi:10.1080/01621459.1995.10476570>) are provided. In this package, the \n    log transformation and the data-driven log-shift transformation are \n    provided. If a transformation is selected, an appropriate method is chosen \n    depending on the respective input of the population data: Individual \n    population data (see \"Empirical best prediction under a nested error model \n    with log transformation\" by Molina and Mart\u00edn (2018) \n    <doi:10.1214/17-aos1608>) but also aggregated population data (see \n    \"Estimating regional income indicators under transformations and access to \n    limited population auxiliary information\" by W\u00fcrz, Schmid and Tzavidis \n    <unpublished>) can be entered. Especially under limited data access, new \n    methodologies are provided in saeTrafo. Several options are available to \n    assess the used model and to judge, present and export its results. For a \n    detailed description of the package and the methods used see the \n    corresponding vignette.  "
+    "search_text": "saeTrafo Transformations for Unit-Level Small Area Models The aim of this package is to offer new methodology for unit-level \n    small area models under transformations and limited population auxiliary \n    information. In addition to this new methodology, the widely used nested \n    error regression model without transformations (see \"An Error-Components \n    Model for Prediction of County Crop Areas Using Survey and Satellite Data\" \n    by Battese, Harter and Fuller (1988) <doi:10.1080/01621459.1988.10478561>) \n    and its well-known uncertainty estimate (see \"The estimation of the mean \n    squared error of small-area estimators\" by Prasad and Rao (1990) \n    <doi:10.1080/01621459.1995.10476570>) are provided. In this package, the \n    log transformation and the data-driven log-shift transformation are \n    provided. If a transformation is selected, an appropriate method is chosen \n    depending on the respective input of the population data: Individual \n    population data (see \"Empirical best prediction under a nested error model \n    with log transformation\" by Molina and Mart\u00edn (2018) \n    <doi:10.1214/17-aos1608>) but also aggregated population data (see \n    \"Estimating regional income indicators under transformations and access to \n    limited population auxiliary information\" by W\u00fcrz, Schmid and Tzavidis \n    <unpublished>) can be entered. Especially under limited data access, new \n    methodologies are provided in saeTrafo. Several options are available to \n    assess the used model and to judge, present and export its results. For a \n    detailed description of the package and the methods used see the \n    corresponding vignette.  ",
+    "cran_version": "1.0.6",
+    "published": "2025-09-10",
+    "downloads": 590,
+    "revdeps": 0
   },
   {
     "id": 20126,
@@ -4062,7 +4394,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "satellite Handling and Manipulating Remote Sensing Data Herein, we provide a broad variety of functions which are useful\n    for handling, manipulating, and visualizing satellite-based remote sensing \n    data. These operations range from mere data import and layer handling (eg \n    subsetting), over Raster* typical data wrangling (eg crop, extend), to more \n    sophisticated (pre-)processing tasks typically applied to satellite imagery \n    (eg atmospheric and topographic correction). This functionality is \n    complemented by a full access to the satellite layers' metadata at any \n    stage and the documentation of performed actions in a separate log file. \n    Currently available sensors include Landsat 4-5 (TM), 7 (ETM+), and 8 \n    (OLI/TIRS Combined), and additional compatibility is ensured for the Landsat \n    Global Land Survey data set.   "
+    "search_text": "satellite Handling and Manipulating Remote Sensing Data Herein, we provide a broad variety of functions which are useful\n    for handling, manipulating, and visualizing satellite-based remote sensing \n    data. These operations range from mere data import and layer handling (eg \n    subsetting), over Raster* typical data wrangling (eg crop, extend), to more \n    sophisticated (pre-)processing tasks typically applied to satellite imagery \n    (eg atmospheric and topographic correction). This functionality is \n    complemented by a full access to the satellite layers' metadata at any \n    stage and the documentation of performed actions in a separate log file. \n    Currently available sensors include Landsat 4-5 (TM), 7 (ETM+), and 8 \n    (OLI/TIRS Combined), and additional compatibility is ensured for the Landsat \n    Global Land Survey data set.   ",
+    "cran_version": "1.0.6",
+    "published": "2025-08-21",
+    "downloads": 17404,
+    "revdeps": 1
   },
   {
     "id": 20127,
@@ -4081,7 +4417,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "satin Visualisation and Analysis of Ocean Data Derived from Satellites With 'satin' functions, visualisation, data extraction and further analysis like producing climatologies from several images, and anomalies of satellite derived ocean data can be easily done.  Reading functions can import a user defined geographical extent of data stored in netCDF files.  Currently supported ocean data sources include NASA's Oceancolor web page <https://oceancolor.gsfc.nasa.gov/>, sensors VIIRS-SNPP; MODIS-Terra; MODIS-Aqua; and SeaWiFS.  Available variables from this source includes chlorophyll concentration, sea surface temperature (SST), and several others.  Data sources specific for SST that can be imported too includes Pathfinder AVHRR <https://www.ncei.noaa.gov/products/avhrr-pathfinder-sst> and GHRSST <https://www.ghrsst.org/>.  In addition, ocean productivity data produced by Oregon State University can also be handled previous conversion from HDF4 to HDF5 format.  Many other ocean variables can be processed by importing netCDF data files from two European Union's Copernicus Marine Service databases <https://marine.copernicus.eu/>, namely Global Ocean Physical Reanalysis and Global Ocean Biogeochemistry Hindcast.  "
+    "search_text": "satin Visualisation and Analysis of Ocean Data Derived from Satellites With 'satin' functions, visualisation, data extraction and further analysis like producing climatologies from several images, and anomalies of satellite derived ocean data can be easily done.  Reading functions can import a user defined geographical extent of data stored in netCDF files.  Currently supported ocean data sources include NASA's Oceancolor web page <https://oceancolor.gsfc.nasa.gov/>, sensors VIIRS-SNPP; MODIS-Terra; MODIS-Aqua; and SeaWiFS.  Available variables from this source includes chlorophyll concentration, sea surface temperature (SST), and several others.  Data sources specific for SST that can be imported too includes Pathfinder AVHRR <https://www.ncei.noaa.gov/products/avhrr-pathfinder-sst> and GHRSST <https://www.ghrsst.org/>.  In addition, ocean productivity data produced by Oregon State University can also be handled previous conversion from HDF4 to HDF5 format.  Many other ocean variables can be processed by importing netCDF data files from two European Union's Copernicus Marine Service databases <https://marine.copernicus.eu/>, namely Global Ocean Physical Reanalysis and Global Ocean Biogeochemistry Hindcast.  ",
+    "cran_version": "1.2.0",
+    "published": "2025-09-30",
+    "downloads": 507,
+    "revdeps": 0
   },
   {
     "id": 20128,
@@ -4100,7 +4440,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "satres Grouping Satellite Bands by Spectral and Spatial Resolution Given raster files directly downloaded from various websites,\n    it generates a raster structure where it merges them if they are tiles\n    of the same scene and classifies them according to their spectral and\n    spatial resolution for easy access by name.  "
+    "search_text": "satres Grouping Satellite Bands by Spectral and Spatial Resolution Given raster files directly downloaded from various websites,\n    it generates a raster structure where it merges them if they are tiles\n    of the same scene and classifies them according to their spectral and\n    spatial resolution for easy access by name.  ",
+    "cran_version": "1.1.1",
+    "published": "2024-01-09",
+    "downloads": 453,
+    "revdeps": 0
   },
   {
     "id": 20421,
@@ -4138,7 +4482,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "sgsR Structurally Guided Sampling Structurally guided sampling (SGS) approaches for airborne laser scanning (ALS; LIDAR). Primary functions provide means \n    to generate data-driven stratifications & methods for allocating samples. Intermediate functions for calculating and extracting important information \n    about input covariates and samples are also included. Processing outcomes are intended to help forest and environmental management\n    practitioners better optimize field sample placement as well as assess and augment existing sample networks in the context of data\n    distributions and conditions. ALS data is the primary intended use case, however any rasterized remote sensing data can be used, \n    enabling data-driven stratifications and sampling approaches.  "
+    "search_text": "sgsR Structurally Guided Sampling Structurally guided sampling (SGS) approaches for airborne laser scanning (ALS; LIDAR). Primary functions provide means \n    to generate data-driven stratifications & methods for allocating samples. Intermediate functions for calculating and extracting important information \n    about input covariates and samples are also included. Processing outcomes are intended to help forest and environmental management\n    practitioners better optimize field sample placement as well as assess and augment existing sample networks in the context of data\n    distributions and conditions. ALS data is the primary intended use case, however any rasterized remote sensing data can be used, \n    enabling data-driven stratifications and sampling approaches.  ",
+    "cran_version": "1.5.0",
+    "published": "2025-06-18",
+    "downloads": 680,
+    "revdeps": 0
   },
   {
     "id": 21003,
@@ -4157,7 +4505,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "sooty Data Source Catalogues Online for Southern Ocean Ecosystem\nResearch Obtains lists of files of remote sensing collections for Southern Ocean surface \n properties. Commonly used data sources of sea surface temperature, sea ice concentration, and \n altimetry products such as sea surface height and sea surface currents are cached in object storage\n on the Pawsey Supercomputing Research Centre facility. Patterns of working to retrieve data from these object storage\n catalogues are described. The catalogues include complete collections of datasets Reynolds et al. (2008) \n \"NOAA Optimum Interpolation Sea Surface Temperature (OISST) Analysis, Version 2.1\" <doi:10.7289/V5SQ8XB5>, \n Spreen et al. (2008) \"Artist Advanced Microwave Scanning Radiometer for Earth Observing System (AMSR-E) \n sea ice concentration\" <doi:10.1029/2005JC003384>. In future releases helpers will be added to identify \n particular data collections and target specific dates for earth observation data for reading, as well as \n helpers to retrieve data set citation and provenance details.  This work was supported by resources provided \n by the Pawsey Supercomputing Research Centre with funding from the Australian Government and the Government of \n Western Australia.  This software was developed by the Integrated Digital East Antarctica program of the Australian\n Antarctic Division.   "
+    "search_text": "sooty Data Source Catalogues Online for Southern Ocean Ecosystem\nResearch Obtains lists of files of remote sensing collections for Southern Ocean surface \n properties. Commonly used data sources of sea surface temperature, sea ice concentration, and \n altimetry products such as sea surface height and sea surface currents are cached in object storage\n on the Pawsey Supercomputing Research Centre facility. Patterns of working to retrieve data from these object storage\n catalogues are described. The catalogues include complete collections of datasets Reynolds et al. (2008) \n \"NOAA Optimum Interpolation Sea Surface Temperature (OISST) Analysis, Version 2.1\" <doi:10.7289/V5SQ8XB5>, \n Spreen et al. (2008) \"Artist Advanced Microwave Scanning Radiometer for Earth Observing System (AMSR-E) \n sea ice concentration\" <doi:10.1029/2005JC003384>. In future releases helpers will be added to identify \n particular data collections and target specific dates for earth observation data for reading, as well as \n helpers to retrieve data set citation and provenance details.  This work was supported by resources provided \n by the Pawsey Supercomputing Research Centre with funding from the Australian Government and the Government of \n Western Australia.  This software was developed by the Integrated Digital East Antarctica program of the Australian\n Antarctic Division.   ",
+    "cran_version": "0.6.1",
+    "published": "2026-03-10",
+    "downloads": 538,
+    "revdeps": 0
   },
   {
     "id": 21168,
@@ -4176,7 +4528,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "spectator Interface to the 'Spectator Earth' API Provides interface to the 'Spectator Earth' API <https://api.spectator.earth/>, \n    mainly for obtaining the acquisition plans and satellite overpasses for Sentinel-1, \n    Sentinel-2, Landsat-8 and Landsat-9 satellites. Current position and trajectory can \n    also be obtained for a much larger set of satellites. It is also possible to search \n    the archive for available images over the area of interest for a given (past) period, \n    get the URL links to download the whole image tiles, or alternatively to download the \n    image for just the area of interest based on selected spectral bands.  "
+    "search_text": "spectator Interface to the 'Spectator Earth' API Provides interface to the 'Spectator Earth' API <https://api.spectator.earth/>, \n    mainly for obtaining the acquisition plans and satellite overpasses for Sentinel-1, \n    Sentinel-2, Landsat-8 and Landsat-9 satellites. Current position and trajectory can \n    also be obtained for a much larger set of satellites. It is also possible to search \n    the archive for available images over the area of interest for a given (past) period, \n    get the URL links to download the whole image tiles, or alternatively to download the \n    image for just the area of interest based on selected spectral bands.  ",
+    "cran_version": "0.2.0",
+    "published": "2023-07-05",
+    "downloads": 508,
+    "revdeps": 0
   },
   {
     "id": 21174,
@@ -4195,7 +4551,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "spectralR Obtain and Visualize Spectral Reflectance Data for Earth Surface\nPolygons Tools for obtaining, processing, and visualizing spectral reflectance data for the user-defined land or water surface classes for visual exploring in which wavelength the classes differ. Input should be a shapefile with polygons of surface classes (it might be different habitat types, crops, vegetation, etc.). The Sentinel-2 L2A satellite mission optical bands pixel data are obtained through the Google Earth Engine service (<https://earthengine.google.com/>) and used as a source of spectral data.  "
+    "search_text": "spectralR Obtain and Visualize Spectral Reflectance Data for Earth Surface\nPolygons Tools for obtaining, processing, and visualizing spectral reflectance data for the user-defined land or water surface classes for visual exploring in which wavelength the classes differ. Input should be a shapefile with polygons of surface classes (it might be different habitat types, crops, vegetation, etc.). The Sentinel-2 L2A satellite mission optical bands pixel data are obtained through the Google Earth Engine service (<https://earthengine.google.com/>) and used as a source of spectral data.  ",
+    "cran_version": "0.1.4",
+    "published": "2025-10-14",
+    "downloads": 511,
+    "revdeps": 0
   },
   {
     "id": 21256,
@@ -4214,7 +4574,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "spotoroo Spatiotemporal Clustering of Satellite Hot Spot Data An algorithm to cluster satellite hot spot data spatially and temporally.  "
+    "search_text": "spotoroo Spatiotemporal Clustering of Satellite Hot Spot Data An algorithm to cluster satellite hot spot data spatially and temporally.  ",
+    "cran_version": "0.1.5",
+    "published": "2024-11-19",
+    "downloads": 636,
+    "revdeps": 0
   },
   {
     "id": 21346,
@@ -4233,7 +4597,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "sta Seasonal Trend Analysis for Time Series Imagery in R Efficiently estimate shape parameters of periodic time series \n    imagery with which  a statistical seasonal trend analysis (STA) is subsequently performed. \n    STA output can be exported in conventional raster formats. \n    Methods to visualize STA output are also implemented as well as the calculation \n    of additional basic statistics. STA is based on (R. Eastman, F. Sangermano, \n    B. Ghimire, H. Zhu, H. Chen, N. Neeti, Y. Cai, E. Machado and S. Crema, 2009) <doi:10.1080/01431160902755338>.  "
+    "search_text": "sta Seasonal Trend Analysis for Time Series Imagery in R Efficiently estimate shape parameters of periodic time series \n    imagery with which  a statistical seasonal trend analysis (STA) is subsequently performed. \n    STA output can be exported in conventional raster formats. \n    Methods to visualize STA output are also implemented as well as the calculation \n    of additional basic statistics. STA is based on (R. Eastman, F. Sangermano, \n    B. Ghimire, H. Zhu, H. Chen, N. Neeti, Y. Cai, E. Machado and S. Crema, 2009) <doi:10.1080/01431160902755338>.  ",
+    "cran_version": "0.1.7",
+    "published": "2022-05-30",
+    "downloads": 467,
+    "revdeps": 0
   },
   {
     "id": 21463,
@@ -4252,7 +4620,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "stfit Spatio-Temporal Functional Imputation Tool A general spatiotemporal satellite image imputation method based on sparse functional data analytic techniques. The imputation method applies and extends the Functional Principal Analysis by Conditional Estimation (PACE). The underlying idea for the proposed procedure is to impute a missing pixel by borrowing information from temporally and spatially contiguous pixels based on the best linear unbiased prediction.    "
+    "search_text": "stfit Spatio-Temporal Functional Imputation Tool A general spatiotemporal satellite image imputation method based on sparse functional data analytic techniques. The imputation method applies and extends the Functional Principal Analysis by Conditional Estimation (PACE). The underlying idea for the proposed procedure is to impute a missing pixel by borrowing information from temporally and spatially contiguous pixels based on the best linear unbiased prediction.    ",
+    "cran_version": "0.99.9",
+    "published": "2022-10-18",
+    "downloads": 521,
+    "revdeps": 0
   },
   {
     "id": 21532,
@@ -4271,7 +4643,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "streetscape Collect and Investigate Street Views for Urban Science A collection of functions to search and download street view imagery \n             ('Mapilary' <https://www.mapillary.com/developer/api-documentation>) and \n             to extract, quantify, and visualize visual features. Moreover, there are \n             functions provided to generate Qualtrics survey in TXT format using \n             the collection of street views for various research purposes.   "
+    "search_text": "streetscape Collect and Investigate Street Views for Urban Science A collection of functions to search and download street view imagery \n             ('Mapilary' <https://www.mapillary.com/developer/api-documentation>) and \n             to extract, quantify, and visualize visual features. Moreover, there are \n             functions provided to generate Qualtrics survey in TXT format using \n             the collection of street views for various research purposes.   ",
+    "cran_version": "1.0.5",
+    "published": "2025-01-21",
+    "downloads": 466,
+    "revdeps": 0
   },
   {
     "id": 21823,
@@ -4290,7 +4666,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "tabularMLC Tabular Maximum Likelihood Classifier \n  The maximum likelihood classifier (MLC) is one of the most common classifiers used for \n  remote sensing imagery. \n  This package uses 'RcppArmadillo' to provide a fast implementation of the MLC to train \n  and predict over tabular data (data.frame).\n  The algorithms were based on Mather (1985) <doi:10.1080/01431168508948456> method.  "
+    "search_text": "tabularMLC Tabular Maximum Likelihood Classifier \n  The maximum likelihood classifier (MLC) is one of the most common classifiers used for \n  remote sensing imagery. \n  This package uses 'RcppArmadillo' to provide a fast implementation of the MLC to train \n  and predict over tabular data (data.frame).\n  The algorithms were based on Mather (1985) <doi:10.1080/01431168508948456> method.  ",
+    "cran_version": "0.0.4",
+    "published": "2025-09-22",
+    "downloads": 491,
+    "revdeps": 0
   },
   {
     "id": 22144,
@@ -4309,7 +4689,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "tigers Integration of Geography, Environment, and Remote Sensing Handling and manipulation polygons, coordinates, and other geographical objects. The tools include: polygon areas, barycentric and trilinear coordinates (Hormann and Floater, 2006, <doi:10.1145/1183287.1183295>), convex hull for polygons (Graham and Yao, 1983, <doi:10.1016/0196-6774(83)90013-5>), polygon triangulation (Toussaint, 1991, <doi:10.1007/BF01905693>), great circle and geodesic distances, Hausdorff distance, and reduced major axis.  "
+    "search_text": "tigers Integration of Geography, Environment, and Remote Sensing Handling and manipulation polygons, coordinates, and other geographical objects. The tools include: polygon areas, barycentric and trilinear coordinates (Hormann and Floater, 2006, <doi:10.1145/1183287.1183295>), convex hull for polygons (Graham and Yao, 1983, <doi:10.1016/0196-6774(83)90013-5>), polygon triangulation (Toussaint, 1991, <doi:10.1007/BF01905693>), great circle and geodesic distances, Hausdorff distance, and reduced major axis.  ",
+    "cran_version": "0.1-3",
+    "published": "2024-01-31",
+    "downloads": 421,
+    "revdeps": 0
   },
   {
     "id": 22413,
@@ -4328,7 +4712,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "tripEstimation Metropolis Sampler and Supporting Functions for Estimating\nAnimal Movement from Archival Tags and Satellite Fixes Data handling and estimation functions for animal movement\n    estimation from archival or satellite tags. Helper functions are included\n    for making image summaries binned by time interval from Markov Chain Monte Carlo\n    simulations.   "
+    "search_text": "tripEstimation Metropolis Sampler and Supporting Functions for Estimating\nAnimal Movement from Archival Tags and Satellite Fixes Data handling and estimation functions for animal movement\n    estimation from archival or satellite tags. Helper functions are included\n    for making image summaries binned by time interval from Markov Chain Monte Carlo\n    simulations.   ",
+    "cran_version": "0.0-46",
+    "published": "2023-04-21",
+    "downloads": 670,
+    "revdeps": 0
   },
   {
     "id": 22539,
@@ -4347,7 +4735,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "twdtw Time-Weighted Dynamic Time Warping Implements Time-Weighted Dynamic Time Warping (TWDTW), \n    a measure for quantifying time series similarity. The TWDTW algorithm, \n    described in Maus et al. (2016) <doi:10.1109/JSTARS.2016.2517118> and \n    Maus et al. (2019) <doi:10.18637/jss.v088.i05>, is applicable to multi-dimensional \n    time series of various resolutions. It is particularly suitable for comparing \n    time series with seasonality for environmental and ecological data analysis, \n    covering domains such as remote sensing imagery, climate data, hydrology, \n    and animal movement. The 'twdtw' package offers a user-friendly 'R' interface, \n    efficient 'Fortran' routines for TWDTW calculations, flexible time weighting \n    definitions, as well as utilities for time series preprocessing and visualization.  "
+    "search_text": "twdtw Time-Weighted Dynamic Time Warping Implements Time-Weighted Dynamic Time Warping (TWDTW), \n    a measure for quantifying time series similarity. The TWDTW algorithm, \n    described in Maus et al. (2016) <doi:10.1109/JSTARS.2016.2517118> and \n    Maus et al. (2019) <doi:10.18637/jss.v088.i05>, is applicable to multi-dimensional \n    time series of various resolutions. It is particularly suitable for comparing \n    time series with seasonality for environmental and ecological data analysis, \n    covering domains such as remote sensing imagery, climate data, hydrology, \n    and animal movement. The 'twdtw' package offers a user-friendly 'R' interface, \n    efficient 'Fortran' routines for TWDTW calculations, flexible time weighting \n    definitions, as well as utilities for time series preprocessing and visualization.  ",
+    "cran_version": "1.1-0",
+    "published": "2026-11-20",
+    "downloads": 762,
+    "revdeps": 1
   },
   {
     "id": 22760,
@@ -4366,7 +4758,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "varSel Sequential Forward Floating Selection using Jeffries-Matusita\nDistance Feature selection using Sequential Forward Floating feature Selection and Jeffries-Matusita distance. It returns a suboptimal set of features to use for image classification. Reference: Dalponte, M., Oerka, H.O., Gobakken, T., Gianelle, D. & Naesset, E. (2013). Tree Species Classification in Boreal Forests With Hyperspectral Data. IEEE Transactions on Geoscience and Remote Sensing, 51, 2632-2645, <DOI:10.1109/TGRS.2012.2216272>.  "
+    "search_text": "varSel Sequential Forward Floating Selection using Jeffries-Matusita\nDistance Feature selection using Sequential Forward Floating feature Selection and Jeffries-Matusita distance. It returns a suboptimal set of features to use for image classification. Reference: Dalponte, M., Oerka, H.O., Gobakken, T., Gianelle, D. & Naesset, E. (2013). Tree Species Classification in Boreal Forests With Hyperspectral Data. IEEE Transactions on Geoscience and Remote Sensing, 51, 2632-2645, <DOI:10.1109/TGRS.2012.2216272>.  ",
+    "cran_version": "0.2",
+    "published": "2021-01-07",
+    "downloads": 430,
+    "revdeps": 0
   },
   {
     "id": 22809,
@@ -4385,7 +4781,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "vegIndexCalc Vegetation Indices (VIs) Calculation for Remote Sensing Analysis It provides a comprehensive toolkit for calculating a suite of common vegetation indices (VIs) derived from remote sensing imagery. VIs are essential tools used to quantify vegetation characteristics, such as biomass, leaf area index (LAI) and photosynthetic activity, which are essential parameters in various ecological, agricultural, and environmental studies. Applications of this package include biomass estimation, crop monitoring, forest management, land use and land cover change analysis and climate change studies. For method details see, Deb,D.,Deb,S.,Chakraborty,D.,Singh,J.P.,Singh,A.K.,Dutta,P.and Choudhury,A.(2020)<doi:10.1080/10106049.2020.1756461>. Utilizing this R package, users can effectively extract and analyze critical information from remote sensing imagery, enhancing their comprehension of vegetation dynamics and their importance in global ecosystems. The package includes the function vegetation_indices().  "
+    "search_text": "vegIndexCalc Vegetation Indices (VIs) Calculation for Remote Sensing Analysis It provides a comprehensive toolkit for calculating a suite of common vegetation indices (VIs) derived from remote sensing imagery. VIs are essential tools used to quantify vegetation characteristics, such as biomass, leaf area index (LAI) and photosynthetic activity, which are essential parameters in various ecological, agricultural, and environmental studies. Applications of this package include biomass estimation, crop monitoring, forest management, land use and land cover change analysis and climate change studies. For method details see, Deb,D.,Deb,S.,Chakraborty,D.,Singh,J.P.,Singh,A.K.,Dutta,P.and Choudhury,A.(2020)<doi:10.1080/10106049.2020.1756461>. Utilizing this R package, users can effectively extract and analyze critical information from remote sensing imagery, enhancing their comprehension of vegetation dynamics and their importance in global ecosystems. The package includes the function vegetation_indices().  ",
+    "cran_version": "0.1.0",
+    "published": "2025-01-08",
+    "downloads": 347,
+    "revdeps": 0
   },
   {
     "id": 22875,
@@ -4404,7 +4804,11 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "visa Vegetation Imaging Spectroscopy Analyzer Provides easy-to-use tools for data analysis and visualization for hyperspectral remote sensing (also known as imaging spectroscopy), with \n    a particular focus on vegetation hyperspectral data analysis. It consists of a set of functions, ranging from the organization of hyperspectral data \n    in the proper data structure for spectral feature selection, calculation of vegetation index, multivariate analysis, as well as to the visualization \n    of spectra and results of analysis in the 'ggplot2' style.  "
+    "search_text": "visa Vegetation Imaging Spectroscopy Analyzer Provides easy-to-use tools for data analysis and visualization for hyperspectral remote sensing (also known as imaging spectroscopy), with \n    a particular focus on vegetation hyperspectral data analysis. It consists of a set of functions, ranging from the organization of hyperspectral data \n    in the proper data structure for spectral feature selection, calculation of vegetation index, multivariate analysis, as well as to the visualization \n    of spectra and results of analysis in the 'ggplot2' style.  ",
+    "cran_version": "1.0.0",
+    "published": "2025-03-19",
+    "downloads": 483,
+    "revdeps": 0
   },
   {
     "id": 22998,
@@ -4442,6 +4846,10 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "whitebox 'WhiteboxTools' R Frontend An R frontend for the 'WhiteboxTools' library, which is an advanced geospatial data analysis platform developed by Prof. John Lindsay at the University of Guelph's Geomorphometry and Hydrogeomatics Research Group. 'WhiteboxTools' can be used to perform common geographical information systems (GIS) analysis operations, such as cost-distance analysis, distance buffering, and raster reclassification. Remote sensing and image processing tasks include image enhancement (e.g. panchromatic sharpening, contrast adjustments), image mosaicing, numerous filtering operations, simple classification (k-means), and common image transformations. 'WhiteboxTools' also contains advanced tooling for spatial hydrological analysis (e.g. flow-accumulation, watershed delineation, stream network analysis, sink removal), terrain analysis (e.g. common terrain indices such as slope, curvatures, wetness index, hillshading; hypsometric analysis; multi-scale topographic position analysis), and LiDAR data processing. Suggested citation: Lindsay (2016) <doi:10.1016/j.cageo.2016.07.003>.  "
+    "search_text": "whitebox 'WhiteboxTools' R Frontend An R frontend for the 'WhiteboxTools' library, which is an advanced geospatial data analysis platform developed by Prof. John Lindsay at the University of Guelph's Geomorphometry and Hydrogeomatics Research Group. 'WhiteboxTools' can be used to perform common geographical information systems (GIS) analysis operations, such as cost-distance analysis, distance buffering, and raster reclassification. Remote sensing and image processing tasks include image enhancement (e.g. panchromatic sharpening, contrast adjustments), image mosaicing, numerous filtering operations, simple classification (k-means), and common image transformations. 'WhiteboxTools' also contains advanced tooling for spatial hydrological analysis (e.g. flow-accumulation, watershed delineation, stream network analysis, sink removal), terrain analysis (e.g. common terrain indices such as slope, curvatures, wetness index, hillshading; hypsometric analysis; multi-scale topographic position analysis), and LiDAR data processing. Suggested citation: Lindsay (2016) <doi:10.1016/j.cageo.2016.07.003>.  ",
+    "cran_version": "2.4.3",
+    "published": "2025-10-20",
+    "downloads": 2146,
+    "revdeps": 0
   }
 ]

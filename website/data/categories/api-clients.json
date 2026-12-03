@@ -300,7 +300,11 @@
     "stars": 985,
     "primary_category": "tidyverse",
     "source_universe": "r-lib",
-    "search_text": "httr Tools for Working with URLs and HTTP Useful tools for working with HTTP organised by HTTP verbs\n(GET(), POST(), etc). Configuration functions make it easy to\ncontrol additional request components (authenticate(),\nadd_headers() and so on). accept accept_json accept_xml add_headers authenticate BROWSE build_url cache_info config content content_type content_type_json content_type_xml cookies curl_docs DELETE GET get_callback guess_media handle handle_find handle_reset has_content HEAD headers hmac_sha1 http_condition http_date http_error http_status http_type httr_dr httr_options init_oauth1.0 init_oauth2.0 insensitive message_for_status modify_url oauth_app oauth_callback oauth_endpoint oauth_endpoints oauth_exchanger oauth_header oauth_listener oauth_service_token oauth_signature oauth1.0_token oauth2.0_access_token oauth2.0_authorize_url oauth2.0_token parse_http_date parse_media parse_url parsed_content PATCH POST progress PUT rerequest reset_config RETRY revoke_all set_callback set_config set_cookies sha1_hash sign_oauth1.0 sign_oauth2.0 status_code stop_for_status text_content timeout Token Token1.0 Token2.0 TokenServiceAccount upload_file url_ok url_success use_proxy user_agent VERB verbose warn_for_status with_config with_verbose write_disk write_function write_memory write_stream api curl http"
+    "search_text": "httr Tools for Working with URLs and HTTP Useful tools for working with HTTP organised by HTTP verbs\n(GET(), POST(), etc). Configuration functions make it easy to\ncontrol additional request components (authenticate(),\nadd_headers() and so on). accept accept_json accept_xml add_headers authenticate BROWSE build_url cache_info config content content_type content_type_json content_type_xml cookies curl_docs DELETE GET get_callback guess_media handle handle_find handle_reset has_content HEAD headers hmac_sha1 http_condition http_date http_error http_status http_type httr_dr httr_options init_oauth1.0 init_oauth2.0 insensitive message_for_status modify_url oauth_app oauth_callback oauth_endpoint oauth_endpoints oauth_exchanger oauth_header oauth_listener oauth_service_token oauth_signature oauth1.0_token oauth2.0_access_token oauth2.0_authorize_url oauth2.0_token parse_http_date parse_media parse_url parsed_content PATCH POST progress PUT rerequest reset_config RETRY revoke_all set_callback set_config set_cookies sha1_hash sign_oauth1.0 sign_oauth2.0 status_code stop_for_status text_content timeout Token Token1.0 Token2.0 TokenServiceAccount upload_file url_ok url_success use_proxy user_agent VERB verbose warn_for_status with_config with_verbose write_disk write_function write_memory write_stream api curl http",
+    "cran_version": "1.4.9",
+    "published": "2026-09-01",
+    "downloads": 807560,
+    "revdeps": 1125
   },
   {
     "id": 991,
@@ -651,7 +655,11 @@
     "stars": 1436,
     "primary_category": "visualization",
     "source_universe": "rstudio",
-    "search_text": "plumber An API Generator for R Gives the ability to automatically generate and serve an\nHTTP API from R functions using the annotations in the R\ndocumentation around your functions. %>% addSerializer as_attachment available_apis do_configure_https do_deploy_api do_forward do_provision do_remove_api do_remove_forward endpoint_serializer forward get_character_set get_option_or_env getCharacterSet include_file include_html include_md include_rmd is_plumber options_plumber parser_arrow_ipc_stream parser_csv parser_excel parser_feather parser_form parser_geojson parser_json parser_multi parser_none parser_octet parser_parquet parser_rds parser_read_file parser_text parser_tsv parser_yaml plumb plumb_api plumber Plumber PlumberEndpoint PlumberStatic pr pr_cookie pr_delete pr_filter pr_get pr_handle pr_head pr_hook pr_hooks pr_mount pr_post pr_put pr_run pr_set_404 pr_set_api_spec pr_set_debug pr_set_docs pr_set_docs_callback pr_set_error pr_set_parsers pr_set_serializer pr_static random_cookie_key register_docs register_parser register_serializer registered_docs registered_parsers registered_serializers serializer_agg_jpeg serializer_agg_png serializer_agg_tiff serializer_arrow_ipc_stream serializer_bmp serializer_cat serializer_content_type serializer_csv serializer_device serializer_excel serializer_feather serializer_format serializer_geojson serializer_headers serializer_html serializer_htmlwidget serializer_jpeg serializer_json serializer_octet serializer_parquet serializer_pdf serializer_png serializer_print serializer_rds serializer_svg serializer_svglite serializer_text serializer_tiff serializer_tsv serializer_unboxed_json serializer_write_file serializer_yaml session_cookie sessionCookie validate_api_spec api api-server plumber"
+    "search_text": "plumber An API Generator for R Gives the ability to automatically generate and serve an\nHTTP API from R functions using the annotations in the R\ndocumentation around your functions. %>% addSerializer as_attachment available_apis do_configure_https do_deploy_api do_forward do_provision do_remove_api do_remove_forward endpoint_serializer forward get_character_set get_option_or_env getCharacterSet include_file include_html include_md include_rmd is_plumber options_plumber parser_arrow_ipc_stream parser_csv parser_excel parser_feather parser_form parser_geojson parser_json parser_multi parser_none parser_octet parser_parquet parser_rds parser_read_file parser_text parser_tsv parser_yaml plumb plumb_api plumber Plumber PlumberEndpoint PlumberStatic pr pr_cookie pr_delete pr_filter pr_get pr_handle pr_head pr_hook pr_hooks pr_mount pr_post pr_put pr_run pr_set_404 pr_set_api_spec pr_set_debug pr_set_docs pr_set_docs_callback pr_set_error pr_set_parsers pr_set_serializer pr_static random_cookie_key register_docs register_parser register_serializer registered_docs registered_parsers registered_serializers serializer_agg_jpeg serializer_agg_png serializer_agg_tiff serializer_arrow_ipc_stream serializer_bmp serializer_cat serializer_content_type serializer_csv serializer_device serializer_excel serializer_feather serializer_format serializer_geojson serializer_headers serializer_html serializer_htmlwidget serializer_jpeg serializer_json serializer_octet serializer_parquet serializer_pdf serializer_png serializer_print serializer_rds serializer_svg serializer_svglite serializer_text serializer_tiff serializer_tsv serializer_unboxed_json serializer_write_file serializer_yaml session_cookie sessionCookie validate_api_spec api api-server plumber",
+    "cran_version": "1.3.3",
+    "published": "2026-01-28",
+    "downloads": 59293,
+    "revdeps": 4
   },
   {
     "id": 428,
@@ -768,7 +776,11 @@
     "stars": 107,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "crul HTTP Client A simple HTTP client, with tools for making HTTP requests,\nand mocking HTTP requests. The package is built on R6, and\ntakes inspiration from Ruby's 'faraday' gem\n(<https://rubygems.org/gems/faraday>). The package name is a\nplay on curl, the widely used command line tool for HTTP, and\nthis package is built on top of the R package 'curl', an\ninterface to 'libcurl' (<https://curl.se/libcurl/>). Async AsyncQueue AsyncVaried auth crul_settings curl_verbose handle HttpClient HttpRequest HttpResponse mock ok Paginator proxy set_auth set_headers set_opts set_proxy set_verbose upload url_build url_parse http https api web-services curl download libcurl async mocking caching"
+    "search_text": "crul HTTP Client A simple HTTP client, with tools for making HTTP requests,\nand mocking HTTP requests. The package is built on R6, and\ntakes inspiration from Ruby's 'faraday' gem\n(<https://rubygems.org/gems/faraday>). The package name is a\nplay on curl, the widely used command line tool for HTTP, and\nthis package is built on top of the R package 'curl', an\ninterface to 'libcurl' (<https://curl.se/libcurl/>). Async AsyncQueue AsyncVaried auth crul_settings curl_verbose handle HttpClient HttpRequest HttpResponse mock ok Paginator proxy set_auth set_headers set_opts set_proxy set_verbose upload url_build url_parse http https api web-services curl download libcurl async mocking caching",
+    "cran_version": "1.6.0",
+    "published": "2025-07-23",
+    "downloads": 22451,
+    "revdeps": 40
   },
   {
     "id": 1103,
@@ -1206,7 +1218,11 @@
     "stars": 171,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "rgbif Interface to the Global Biodiversity Information Facility API A programmatic interface to the Web Service methods\nprovided by the Global Biodiversity Information Facility (GBIF;\n<https://www.gbif.org/developer/summary>). GBIF is a database\nof species occurrence records from sources all over the globe.\nrgbif includes functions for searching for taxonomic names,\nretrieving information on data providers, getting species\noccurrence records, getting counts of occurrence records, and\nusing the GBIF tile map service to make rasters summarizing\nhuge amounts of data. %>% as.download blanktheme check_wkt collection_export collection_search count_facet dataset dataset_comment dataset_constituents dataset_contact dataset_doi dataset_duplicate dataset_endpoint dataset_export dataset_get dataset_gridded dataset_identifier dataset_machinetag dataset_metrics dataset_networks dataset_noendpoint dataset_process dataset_search dataset_suggest dataset_tag datasets derived_dataset derived_dataset_prep DownReq elevation enumeration enumeration_country gbif_bbox2wkt gbif_citation gbif_geocode gbif_issues gbif_issues_lookup gbif_names gbif_oai_get_records gbif_oai_identify gbif_oai_list_identifiers gbif_oai_list_metadataformats gbif_oai_list_records gbif_oai_list_sets gbif_photos gbif_wkt2bbox GbifQueue installation_comment installation_contact installation_dataset installation_endpoint installation_identifier installation_machinetag installation_search installation_tag installations institution_export institution_search lit_count lit_export lit_search map_fetch mvt_fetch name_backbone name_backbone_checklist name_backbone_verbose name_issues name_lookup name_parse name_suggest name_usage network network_constituents networks nodes occ_count occ_count_basis_of_record occ_count_country occ_count_pub_country occ_count_year occ_data occ_download occ_download_cached occ_download_cancel occ_download_cancel_staged occ_download_dataset_activity occ_download_datasets occ_download_describe occ_download_doi occ_download_get occ_download_import occ_download_list occ_download_meta occ_download_prep occ_download_queue occ_download_sql occ_download_sql_prep occ_download_sql_validate occ_download_wait occ_facet occ_get occ_get_verbatim occ_issues occ_metadata occ_search occ_spellcheck organizations parsenames pred pred_and pred_default pred_gt pred_gte pred_in pred_isnull pred_like pred_lt pred_lte pred_not pred_notnull pred_or pred_within rgb_country_codes suggestfields taxrank wkt_parse gbif specimens api web-services occurrences species taxonomy biodiversity data lifewatch oscibio spocc"
+    "search_text": "rgbif Interface to the Global Biodiversity Information Facility API A programmatic interface to the Web Service methods\nprovided by the Global Biodiversity Information Facility (GBIF;\n<https://www.gbif.org/developer/summary>). GBIF is a database\nof species occurrence records from sources all over the globe.\nrgbif includes functions for searching for taxonomic names,\nretrieving information on data providers, getting species\noccurrence records, getting counts of occurrence records, and\nusing the GBIF tile map service to make rasters summarizing\nhuge amounts of data. %>% as.download blanktheme check_wkt collection_export collection_search count_facet dataset dataset_comment dataset_constituents dataset_contact dataset_doi dataset_duplicate dataset_endpoint dataset_export dataset_get dataset_gridded dataset_identifier dataset_machinetag dataset_metrics dataset_networks dataset_noendpoint dataset_process dataset_search dataset_suggest dataset_tag datasets derived_dataset derived_dataset_prep DownReq elevation enumeration enumeration_country gbif_bbox2wkt gbif_citation gbif_geocode gbif_issues gbif_issues_lookup gbif_names gbif_oai_get_records gbif_oai_identify gbif_oai_list_identifiers gbif_oai_list_metadataformats gbif_oai_list_records gbif_oai_list_sets gbif_photos gbif_wkt2bbox GbifQueue installation_comment installation_contact installation_dataset installation_endpoint installation_identifier installation_machinetag installation_search installation_tag installations institution_export institution_search lit_count lit_export lit_search map_fetch mvt_fetch name_backbone name_backbone_checklist name_backbone_verbose name_issues name_lookup name_parse name_suggest name_usage network network_constituents networks nodes occ_count occ_count_basis_of_record occ_count_country occ_count_pub_country occ_count_year occ_data occ_download occ_download_cached occ_download_cancel occ_download_cancel_staged occ_download_dataset_activity occ_download_datasets occ_download_describe occ_download_doi occ_download_get occ_download_import occ_download_list occ_download_meta occ_download_prep occ_download_queue occ_download_sql occ_download_sql_prep occ_download_sql_validate occ_download_wait occ_facet occ_get occ_get_verbatim occ_issues occ_metadata occ_search occ_spellcheck organizations parsenames pred pred_and pred_default pred_gt pred_gte pred_in pred_isnull pred_like pred_lt pred_lte pred_not pred_notnull pred_or pred_within rgb_country_codes suggestfields taxrank wkt_parse gbif specimens api web-services occurrences species taxonomy biodiversity data lifewatch oscibio spocc",
+    "cran_version": "3.9.0",
+    "published": "2026-10-05",
+    "downloads": 11124,
+    "revdeps": 12
   },
   {
     "id": 1306,
@@ -1836,7 +1852,11 @@
     "stars": 293,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "taxize Taxonomic Information from Around the Web Interacts with a suite of web application programming\ninterfaces (API) for taxonomic tasks, such as getting database\nspecific taxonomic identifiers, verifying species names,\ngetting taxonomic hierarchies, fetching downstream and upstream\ntaxonomic names, getting taxonomic synonyms, converting\nscientific to common names and vice versa, and more. Some of\nthe services supported include 'NCBI E-utilities'\n(<https://www.ncbi.nlm.nih.gov/books/NBK25501/>), 'Encyclopedia\nof Life' (<https://eol.org/docs/what-is-eol/data-services>),\n'Global Biodiversity Information Facility'\n(<https://techdocs.gbif.org/en/openapi/>), and many more. Links\nto the API documentation for other supported services are\navailable in the documentation for their respective functions\nin this package. apg_lookup apgFamilies apgOrders as.boldid as.colid as.eolid as.gbifid as.iucn as.natservid as.nbnid as.pow as.tolid as.tpsid as.tsn as.ubioid as.uid as.wiki as.wormsid bold_children bold_downstream bold_ping bold_search children class2tree classification col_children col_classification col_downstream col_ping col_search comm2sci downstream eol_dataobjects eol_hierarchy eol_invasive eol_pages eol_ping eol_search eubon eubon_capabilities eubon_children eubon_hierarchy eubon_search fg_all_updated_names fg_author_search fg_deprecated_names fg_epithet_search fg_name_by_key fg_name_full_by_lsid fg_name_search fg_ping gbif_downstream gbif_name_usage gbif_parse gbif_ping genbank2uid get_boldid get_boldid_ get_colid get_colid_ get_eolid get_eolid_ get_gbifid get_gbifid_ get_genes get_genes_avail get_ids get_ids_ get_iucn get_natservid get_natservid_ get_nbnid get_nbnid_ get_pow get_pow_ get_seqs get_tolid get_tolid_ get_tpsid get_tpsid_ get_tsn get_tsn_ get_ubioid get_ubioid_ get_uid get_uid_ get_wiki get_wiki_ get_wormsid get_wormsid_ getkey gisd_isinvasive gna_data_sources gna_parse gna_search gna_verifier gni_details gni_parse gni_seach gnr_datasources gnr_resolve id2name ion iplant_resolve ipni_ping ipni_search itis_acceptname itis_downstream itis_getrecord itis_hierarchy itis_kingdomnames itis_lsid itis_name itis_native itis_ping itis_refs itis_taxrank itis_terms iucn_getname iucn_id iucn_status iucn_summary lowest_common names_list nbn_classification nbn_ping nbn_search nbn_synonyms ncbi_children ncbi_downstream ncbi_get_taxon_summary ncbi_getbyid ncbi_getbyname ncbi_ping ncbi_search phylomatic_format phylomatic_tree plantminer pow_lookup pow_search pow_synonyms rankagg resolve sci2comm scrapenames status_codes synonyms synonyms_df tax_agg tax_name tax_rank taxize_capwords taxize_cite taxize_ldfast taxize_options taxon_clear taxon_last tnrs tnrs_sources tol_resolve tp_acceptednames tp_accnames tp_classification tp_dist tp_namedistributions tp_namereferences tp_refs tp_search tp_summary tp_synonyms tpl_families tpl_get tpl_search tropicos_ping ubio_classification ubio_classification_search ubio_id ubio_ping ubio_search ubio_synonyms upstream use_entrez use_eol use_iucn use_tropicos vascan_ping vascan_search worms_downstream taxonomy biology nomenclature json api web api-client identifiers species names api-wrapper biodiversity darwincore data taxize"
+    "search_text": "taxize Taxonomic Information from Around the Web Interacts with a suite of web application programming\ninterfaces (API) for taxonomic tasks, such as getting database\nspecific taxonomic identifiers, verifying species names,\ngetting taxonomic hierarchies, fetching downstream and upstream\ntaxonomic names, getting taxonomic synonyms, converting\nscientific to common names and vice versa, and more. Some of\nthe services supported include 'NCBI E-utilities'\n(<https://www.ncbi.nlm.nih.gov/books/NBK25501/>), 'Encyclopedia\nof Life' (<https://eol.org/docs/what-is-eol/data-services>),\n'Global Biodiversity Information Facility'\n(<https://techdocs.gbif.org/en/openapi/>), and many more. Links\nto the API documentation for other supported services are\navailable in the documentation for their respective functions\nin this package. apg_lookup apgFamilies apgOrders as.boldid as.colid as.eolid as.gbifid as.iucn as.natservid as.nbnid as.pow as.tolid as.tpsid as.tsn as.ubioid as.uid as.wiki as.wormsid bold_children bold_downstream bold_ping bold_search children class2tree classification col_children col_classification col_downstream col_ping col_search comm2sci downstream eol_dataobjects eol_hierarchy eol_invasive eol_pages eol_ping eol_search eubon eubon_capabilities eubon_children eubon_hierarchy eubon_search fg_all_updated_names fg_author_search fg_deprecated_names fg_epithet_search fg_name_by_key fg_name_full_by_lsid fg_name_search fg_ping gbif_downstream gbif_name_usage gbif_parse gbif_ping genbank2uid get_boldid get_boldid_ get_colid get_colid_ get_eolid get_eolid_ get_gbifid get_gbifid_ get_genes get_genes_avail get_ids get_ids_ get_iucn get_natservid get_natservid_ get_nbnid get_nbnid_ get_pow get_pow_ get_seqs get_tolid get_tolid_ get_tpsid get_tpsid_ get_tsn get_tsn_ get_ubioid get_ubioid_ get_uid get_uid_ get_wiki get_wiki_ get_wormsid get_wormsid_ getkey gisd_isinvasive gna_data_sources gna_parse gna_search gna_verifier gni_details gni_parse gni_seach gnr_datasources gnr_resolve id2name ion iplant_resolve ipni_ping ipni_search itis_acceptname itis_downstream itis_getrecord itis_hierarchy itis_kingdomnames itis_lsid itis_name itis_native itis_ping itis_refs itis_taxrank itis_terms iucn_getname iucn_id iucn_status iucn_summary lowest_common names_list nbn_classification nbn_ping nbn_search nbn_synonyms ncbi_children ncbi_downstream ncbi_get_taxon_summary ncbi_getbyid ncbi_getbyname ncbi_ping ncbi_search phylomatic_format phylomatic_tree plantminer pow_lookup pow_search pow_synonyms rankagg resolve sci2comm scrapenames status_codes synonyms synonyms_df tax_agg tax_name tax_rank taxize_capwords taxize_cite taxize_ldfast taxize_options taxon_clear taxon_last tnrs tnrs_sources tol_resolve tp_acceptednames tp_accnames tp_classification tp_dist tp_namedistributions tp_namereferences tp_refs tp_search tp_summary tp_synonyms tpl_families tpl_get tpl_search tropicos_ping ubio_classification ubio_classification_search ubio_id ubio_ping ubio_search ubio_synonyms upstream use_entrez use_eol use_iucn use_tropicos vascan_ping vascan_search worms_downstream taxonomy biology nomenclature json api web api-client identifiers species names api-wrapper biodiversity darwincore data taxize",
+    "cran_version": "0.10.1",
+    "published": "2026-02-14",
+    "downloads": 5178,
+    "revdeps": 5
   },
   {
     "id": 1143,
@@ -2160,7 +2180,11 @@
     "stars": 61,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "rredlist 'IUCN' Red List Client 'IUCN' Red List (<https://api.iucnredlist.org/>) client.\nThe 'IUCN' Red List is a global list of threatened and\nendangered species. Functions cover all of the Red List 'API'\nroutes. An 'API' key is required. rl_actions rl_actions_ rl_api_version rl_assessment rl_assessment_ rl_assessment_extract rl_assessment_list rl_categories rl_categories_ rl_citation rl_class rl_class_ rl_common_names rl_common_names_ rl_comp_groups rl_comp_groups_ rl_countries rl_countries_ rl_extinct rl_extinct_ rl_extinct_wild rl_extinct_wild_ rl_family rl_family_ rl_faos rl_faos_ rl_green rl_green_ rl_growth_forms rl_growth_forms_ rl_habitats rl_habitats_ rl_history rl_history_ rl_kingdom rl_kingdom_ rl_measures rl_measures_ rl_narrative rl_narrative_ rl_occ_country rl_occ_country_ rl_order rl_order_ rl_phylum rl_phylum_ rl_pop_trends rl_pop_trends_ rl_realms rl_realms_ rl_regions rl_regions_ rl_research rl_research_ rl_scopes rl_scopes_ rl_search rl_search_ rl_sis rl_sis_ rl_sis_latest rl_sp rl_sp_ rl_sp_category rl_sp_category_ rl_sp_citation rl_sp_citation_ rl_sp_count rl_sp_count_ rl_sp_country rl_sp_country_ rl_species rl_species_ rl_species_latest rl_stresses rl_stresses_ rl_synonyms rl_synonyms_ rl_systems rl_systems_ rl_threats rl_threats_ rl_use_and_trade rl_use_and_trade_ rl_use_iucn rl_version scale_color_iucn scale_colour_iucn scale_discrete_iucn scale_fill_iucn iucn biodiversity api web-services traits habitat species conservation api-wrapper iucn-red-list taxize"
+    "search_text": "rredlist 'IUCN' Red List Client 'IUCN' Red List (<https://api.iucnredlist.org/>) client.\nThe 'IUCN' Red List is a global list of threatened and\nendangered species. Functions cover all of the Red List 'API'\nroutes. An 'API' key is required. rl_actions rl_actions_ rl_api_version rl_assessment rl_assessment_ rl_assessment_extract rl_assessment_list rl_categories rl_categories_ rl_citation rl_class rl_class_ rl_common_names rl_common_names_ rl_comp_groups rl_comp_groups_ rl_countries rl_countries_ rl_extinct rl_extinct_ rl_extinct_wild rl_extinct_wild_ rl_family rl_family_ rl_faos rl_faos_ rl_green rl_green_ rl_growth_forms rl_growth_forms_ rl_habitats rl_habitats_ rl_history rl_history_ rl_kingdom rl_kingdom_ rl_measures rl_measures_ rl_narrative rl_narrative_ rl_occ_country rl_occ_country_ rl_order rl_order_ rl_phylum rl_phylum_ rl_pop_trends rl_pop_trends_ rl_realms rl_realms_ rl_regions rl_regions_ rl_research rl_research_ rl_scopes rl_scopes_ rl_search rl_search_ rl_sis rl_sis_ rl_sis_latest rl_sp rl_sp_ rl_sp_category rl_sp_category_ rl_sp_citation rl_sp_citation_ rl_sp_count rl_sp_count_ rl_sp_country rl_sp_country_ rl_species rl_species_ rl_species_latest rl_stresses rl_stresses_ rl_synonyms rl_synonyms_ rl_systems rl_systems_ rl_threats rl_threats_ rl_use_and_trade rl_use_and_trade_ rl_use_iucn rl_version scale_color_iucn scale_colour_iucn scale_discrete_iucn scale_fill_iucn iucn biodiversity api web-services traits habitat species conservation api-wrapper iucn-red-list taxize",
+    "cran_version": "1.1.1",
+    "published": "2025-09-04",
+    "downloads": 4589,
+    "revdeps": 2
   },
   {
     "id": 1062,
@@ -2334,7 +2358,11 @@
     "stars": 178,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "rcrossref Client for Various 'CrossRef' 'APIs' Client for various 'CrossRef' 'APIs', including 'metadata'\nsearch with their old and newer search 'APIs', get 'citations'\nin various formats (including 'bibtex', 'citeproc-json',\n'rdf-xml', etc.), convert 'DOIs' to 'PMIDs', and 'vice versa',\nget citations for 'DOIs', and get links to full text of\narticles when available. as.tdmurl cr_abstract cr_agency cr_citation cr_citation_count cr_cn cr_ft_links cr_ft_pdf cr_ft_plain cr_ft_text cr_ft_xml cr_funders cr_funders_ cr_fundref cr_journals cr_journals_ cr_licenses cr_licenses_ cr_members cr_members_ cr_prefixes cr_prefixes_ cr_r cr_search cr_search_free cr_types cr_types_ cr_works cr_works_ crosscite doi2pmid extract_xpdf filter_details filter_names get_styles id_converter pmid2doi text-ming literature pdf xml publications citations full-text tdm crossref api api-wrapper crossref-api doi metadata"
+    "search_text": "rcrossref Client for Various 'CrossRef' 'APIs' Client for various 'CrossRef' 'APIs', including 'metadata'\nsearch with their old and newer search 'APIs', get 'citations'\nin various formats (including 'bibtex', 'citeproc-json',\n'rdf-xml', etc.), convert 'DOIs' to 'PMIDs', and 'vice versa',\nget citations for 'DOIs', and get links to full text of\narticles when available. as.tdmurl cr_abstract cr_agency cr_citation cr_citation_count cr_cn cr_ft_links cr_ft_pdf cr_ft_plain cr_ft_text cr_ft_xml cr_funders cr_funders_ cr_fundref cr_journals cr_journals_ cr_licenses cr_licenses_ cr_members cr_members_ cr_prefixes cr_prefixes_ cr_r cr_search cr_search_free cr_types cr_types_ cr_works cr_works_ crosscite doi2pmid extract_xpdf filter_details filter_names get_styles id_converter pmid2doi text-ming literature pdf xml publications citations full-text tdm crossref api api-wrapper crossref-api doi metadata",
+    "cran_version": "1.2.1",
+    "published": "2025-08-20",
+    "downloads": 2172,
+    "revdeps": 1
   },
   {
     "id": 1413,
@@ -2487,7 +2515,11 @@
     "stars": 93,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "vcr Record 'HTTP' Calls to Disk Record test suite 'HTTP' requests and replays them during\nfuture runs. A port of the Ruby gem of the same name\n(<https://github.com/vcr/vcr/>). Works by recording real 'HTTP'\nrequests/responses on disk in 'cassettes', and then replaying\nmatching responses on subsequent requests. Cassette cassette_path cassettes check_cassette_names current_cassette current_cassette_recording current_cassette_replaying eject_cassette insert_cassette insert_example_cassette is_recording is_replaying local_cassette local_vcr_configure local_vcr_configure_log setup_knitr skip_if_vcr_off turn_off turn_on turned_off turned_on use_cassette use_vcr vcr_config_defaults vcr_configuration vcr_configure vcr_configure_log vcr_configure_reset vcr_last_request vcr_last_response vcr_test_path http https api web-services curl mock mocking http-mocking testing testing-tools tdd unit-testing vcr"
+    "search_text": "vcr Record 'HTTP' Calls to Disk Record test suite 'HTTP' requests and replays them during\nfuture runs. A port of the Ruby gem of the same name\n(<https://github.com/vcr/vcr/>). Works by recording real 'HTTP'\nrequests/responses on disk in 'cassettes', and then replaying\nmatching responses on subsequent requests. Cassette cassette_path cassettes check_cassette_names current_cassette current_cassette_recording current_cassette_replaying eject_cassette insert_cassette insert_example_cassette is_recording is_replaying local_cassette local_vcr_configure local_vcr_configure_log setup_knitr skip_if_vcr_off turn_off turn_on turned_off turned_on use_cassette use_vcr vcr_config_defaults vcr_configuration vcr_configure vcr_configure_log vcr_configure_reset vcr_last_request vcr_last_response vcr_test_path http https api web-services curl mock mocking http-mocking testing testing-tools tdd unit-testing vcr",
+    "cran_version": "2.1.0",
+    "published": "2025-12-05",
+    "downloads": 4198,
+    "revdeps": 0
   },
   {
     "id": 1262,
@@ -2628,7 +2660,11 @@
     "stars": 123,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "spocc Interface to Species Occurrence Data Sources A programmatic interface to many species occurrence data\nsources, including Global Biodiversity Information Facility\n('GBIF'), 'iNaturalist', 'eBird', Integrated Digitized\n'Biocollections' ('iDigBio'), 'VertNet', Ocean 'Biogeographic'\nInformation System ('OBIS'), and Atlas of Living Australia\n('ALA'). Includes functionality for retrieving species\noccurrence data, and combining those data. as.ala as.ecoengine as.gbif as.idigbio as.inat as.obis as.vertnet bbox2wkt fixnames inspect obis_search occ occ_names occ_names_options occ_options occ2df spocc_capwords wkt_vis wkt2bbox specimens api web-services occurrences species taxonomy gbif inat vertnet ebird idigbio obis ala antweb bison data ecoengine inaturalist occurrence species-occurrence spocc"
+    "search_text": "spocc Interface to Species Occurrence Data Sources A programmatic interface to many species occurrence data\nsources, including Global Biodiversity Information Facility\n('GBIF'), 'iNaturalist', 'eBird', Integrated Digitized\n'Biocollections' ('iDigBio'), 'VertNet', Ocean 'Biogeographic'\nInformation System ('OBIS'), and Atlas of Living Australia\n('ALA'). Includes functionality for retrieving species\noccurrence data, and combining those data. as.ala as.ecoengine as.gbif as.idigbio as.inat as.obis as.vertnet bbox2wkt fixnames inspect obis_search occ occ_names occ_names_options occ_options occ2df spocc_capwords wkt_vis wkt2bbox specimens api web-services occurrences species taxonomy gbif inat vertnet ebird idigbio obis ala antweb bison data ecoengine inaturalist occurrence species-occurrence spocc",
+    "cran_version": "1.2.4",
+    "published": "2025-12-06",
+    "downloads": 5074,
+    "revdeps": 4
   },
   {
     "id": 1091,
@@ -2754,7 +2790,11 @@
     "stars": 41,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "rerddap General Purpose Client for 'ERDDAP\u2122' Servers General purpose R client for 'ERDDAP\u2122' servers. Includes\nfunctions to search for 'datasets', get summary information on\n'datasets', and fetch 'datasets', in either 'csv' or 'netCDF'\nformat. 'ERDDAP\u2122' information:\n<https://upwell.pfeg.noaa.gov/erddap/information.html>. as.info browse cache_delete cache_delete_all cache_details cache_info cache_list cache_setup convert_time convert_units disk ed_datasets ed_search ed_search_adv eurl fipscounty global_search griddap info key_words memory servers tabledap version earth science climate precipitation temperature storm buoy noaa api-client erddap noaa-data"
+    "search_text": "rerddap General Purpose Client for 'ERDDAP\u2122' Servers General purpose R client for 'ERDDAP\u2122' servers. Includes\nfunctions to search for 'datasets', get summary information on\n'datasets', and fetch 'datasets', in either 'csv' or 'netCDF'\nformat. 'ERDDAP\u2122' information:\n<https://upwell.pfeg.noaa.gov/erddap/information.html>. as.info browse cache_delete cache_delete_all cache_details cache_info cache_list cache_setup convert_time convert_units disk ed_datasets ed_search ed_search_adv eurl fipscounty global_search griddap info key_words memory servers tabledap version earth science climate precipitation temperature storm buoy noaa api-client erddap noaa-data",
+    "cran_version": "1.3.1",
+    "published": "2026-10-14",
+    "downloads": 1510,
+    "revdeps": 4
   },
   {
     "id": 1041,
@@ -2838,7 +2878,11 @@
     "stars": 226,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "qualtRics Download 'Qualtrics' Survey Data Provides functions to access survey results directly into\nR using the 'Qualtrics' API. 'Qualtrics'\n<https://www.qualtrics.com/about/> is an online survey and data\ncollection software platform. See <https://api.qualtrics.com/>\nfor more information about the 'Qualtrics' API.  This package\nis community-maintained and is not officially supported by\n'Qualtrics'. all_mailinglists all_surveys column_map extract_colmap fetch_description fetch_distribution_history fetch_distributions fetch_id fetch_mailinglist fetch_survey generate_url list_distribution_links metadata qualtrics_api_credentials read_survey survey_questions api qualtrics qualtrics-api survey survey-data"
+    "search_text": "qualtRics Download 'Qualtrics' Survey Data Provides functions to access survey results directly into\nR using the 'Qualtrics' API. 'Qualtrics'\n<https://www.qualtrics.com/about/> is an online survey and data\ncollection software platform. See <https://api.qualtrics.com/>\nfor more information about the 'Qualtrics' API.  This package\nis community-maintained and is not officially supported by\n'Qualtrics'. all_mailinglists all_surveys column_map extract_colmap fetch_description fetch_distribution_history fetch_distributions fetch_id fetch_mailinglist fetch_survey generate_url list_distribution_links metadata qualtrics_api_credentials read_survey survey_questions api qualtrics qualtrics-api survey survey-data",
+    "cran_version": "3.3.0",
+    "published": "2026-06-25",
+    "downloads": 2843,
+    "revdeps": 1
   },
   {
     "id": 1450,
@@ -3024,7 +3068,11 @@
     "stars": 28,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "worrms World Register of Marine Species (WoRMS) Client Client for World Register of Marine Species\n(<https://www.marinespecies.org/>). Includes functions for each\nof the API methods, including searching for names by name, date\nand common names, searching using external identifiers,\nfetching synonyms, as well as fetching taxonomic children and\ntaxonomic classification. wm_attr_aphia wm_attr_aphia_ wm_attr_category wm_attr_category_ wm_attr_data wm_attr_data_ wm_attr_def wm_attr_def_ wm_children wm_children_ wm_classification wm_classification_ wm_common_id wm_common_id_ wm_distribution wm_distribution_ wm_external wm_external_ wm_id2name wm_id2name_ wm_name2id wm_name2id_ wm_ranks_id wm_ranks_name wm_record wm_record_ wm_record_by_external wm_record_by_external_ wm_records_common wm_records_common_ wm_records_date wm_records_name wm_records_names wm_records_rank wm_records_taxamatch wm_sources wm_sources_ wm_synonyms wm_synonyms_ biology science marine api web api-client worms species api-wrapper biological-data fish jerico-relevant marine-biology marine-species taxize taxonomy"
+    "search_text": "worrms World Register of Marine Species (WoRMS) Client Client for World Register of Marine Species\n(<https://www.marinespecies.org/>). Includes functions for each\nof the API methods, including searching for names by name, date\nand common names, searching using external identifiers,\nfetching synonyms, as well as fetching taxonomic children and\ntaxonomic classification. wm_attr_aphia wm_attr_aphia_ wm_attr_category wm_attr_category_ wm_attr_data wm_attr_data_ wm_attr_def wm_attr_def_ wm_children wm_children_ wm_classification wm_classification_ wm_common_id wm_common_id_ wm_distribution wm_distribution_ wm_external wm_external_ wm_id2name wm_id2name_ wm_name2id wm_name2id_ wm_ranks_id wm_ranks_name wm_record wm_record_ wm_record_by_external wm_record_by_external_ wm_records_common wm_records_common_ wm_records_date wm_records_name wm_records_names wm_records_rank wm_records_taxamatch wm_sources wm_sources_ wm_synonyms wm_synonyms_ biology science marine api web api-client worms species api-wrapper biological-data fish jerico-relevant marine-biology marine-species taxize taxonomy",
+    "cran_version": "0.4.3",
+    "published": "2023-06-20",
+    "downloads": 4395,
+    "revdeps": 4
   },
   {
     "id": 367,
@@ -3597,7 +3645,11 @@
     "stars": 101,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "ckanr Client for the Comprehensive Knowledge Archive Network ('CKAN')\nAPI Client for 'CKAN' API (<https://ckan.org/>). Includes\ninterface to 'CKAN' 'APIs' for search, list, show for packages,\norganizations, and resources. In addition, provides an\ninterface to the 'datastore' API. %>% activity_create activity_data_show activity_diff activity_show am_following_user api_token_create api_token_list api_token_revoke as.ckan_group as.ckan_organization as.ckan_package as.ckan_related as.ckan_resource as.ckan_resource_view as.ckan_tag as.ckan_user as.ckan_vocabulary changes ckan_action ckan_fetch ckan_info ckan_version ckanr_settings ckanr_setup config_option_list config_option_show config_option_update dashboard_activity_list dashboard_count dashboard_mark_activities_old dashboard_new_activities_count dataset_am_following dataset_follow dataset_followee_count dataset_followee_list dataset_follower_count dataset_follower_list dataset_purge dataset_unfollow ds_create ds_create_dataset ds_search ds_search_sql follow_user followee_count followee_list get_default_key get_default_url get_test_behaviour get_test_did get_test_gid get_test_key get_test_oid get_test_rid get_test_url group_activity_list group_am_following group_create group_delete group_follow group_followee_count group_followee_list group_follower_count group_follower_list group_list group_list_authz group_member_create group_member_delete group_patch group_show group_unfollow group_update help_show is.ckan_group is.ckan_organization is.ckan_package is.ckan_related is.ckan_resource is.ckan_resource_view is.ckan_tag is.ckan_user is.ckan_vocabulary job_cancel job_clear job_list job_show license_list member_create member_delete member_list member_roles_list organization_activity_list organization_create organization_delete organization_list organization_list_for_user organization_member_create organization_member_delete organization_purge organization_show package_activity_list package_collaborator_create package_collaborator_delete package_collaborator_list package_collaborator_list_for_user package_create package_create_default_resource_views package_delete package_list package_list_current package_owner_org_update package_patch package_relationship_create package_relationship_delete package_relationship_update package_relationships_list package_resource_reorder package_revise package_revision_list package_search package_show package_update ping recently_changed_packages_activity_list related_create related_delete related_list related_show resource_create resource_create_default_resource_views resource_delete resource_patch resource_search resource_show resource_update resource_view_clear resource_view_create resource_view_delete resource_view_list resource_view_reorder resource_view_show resource_view_update revision_list send_email_notifications servers src_ckan status_show tag_autocomplete tag_create tag_list tag_search tag_show task_status_delete task_status_show task_status_update task_status_update_many term_translation_show term_translation_update term_translation_update_many unfollow_user user_activity_list user_create user_delete user_followee_count user_followee_list user_follower_count user_follower_list user_invite user_list user_show vocabulary_create vocabulary_delete vocabulary_list vocabulary_show vocabulary_update database open-data ckan api data dataset api-wrapper ckan-api"
+    "search_text": "ckanr Client for the Comprehensive Knowledge Archive Network ('CKAN')\nAPI Client for 'CKAN' API (<https://ckan.org/>). Includes\ninterface to 'CKAN' 'APIs' for search, list, show for packages,\norganizations, and resources. In addition, provides an\ninterface to the 'datastore' API. %>% activity_create activity_data_show activity_diff activity_show am_following_user api_token_create api_token_list api_token_revoke as.ckan_group as.ckan_organization as.ckan_package as.ckan_related as.ckan_resource as.ckan_resource_view as.ckan_tag as.ckan_user as.ckan_vocabulary changes ckan_action ckan_fetch ckan_info ckan_version ckanr_settings ckanr_setup config_option_list config_option_show config_option_update dashboard_activity_list dashboard_count dashboard_mark_activities_old dashboard_new_activities_count dataset_am_following dataset_follow dataset_followee_count dataset_followee_list dataset_follower_count dataset_follower_list dataset_purge dataset_unfollow ds_create ds_create_dataset ds_search ds_search_sql follow_user followee_count followee_list get_default_key get_default_url get_test_behaviour get_test_did get_test_gid get_test_key get_test_oid get_test_rid get_test_url group_activity_list group_am_following group_create group_delete group_follow group_followee_count group_followee_list group_follower_count group_follower_list group_list group_list_authz group_member_create group_member_delete group_patch group_show group_unfollow group_update help_show is.ckan_group is.ckan_organization is.ckan_package is.ckan_related is.ckan_resource is.ckan_resource_view is.ckan_tag is.ckan_user is.ckan_vocabulary job_cancel job_clear job_list job_show license_list member_create member_delete member_list member_roles_list organization_activity_list organization_create organization_delete organization_list organization_list_for_user organization_member_create organization_member_delete organization_purge organization_show package_activity_list package_collaborator_create package_collaborator_delete package_collaborator_list package_collaborator_list_for_user package_create package_create_default_resource_views package_delete package_list package_list_current package_owner_org_update package_patch package_relationship_create package_relationship_delete package_relationship_update package_relationships_list package_resource_reorder package_revise package_revision_list package_search package_show package_update ping recently_changed_packages_activity_list related_create related_delete related_list related_show resource_create resource_create_default_resource_views resource_delete resource_patch resource_search resource_show resource_update resource_view_clear resource_view_create resource_view_delete resource_view_list resource_view_reorder resource_view_show resource_view_update revision_list send_email_notifications servers src_ckan status_show tag_autocomplete tag_create tag_list tag_search tag_show task_status_delete task_status_show task_status_update task_status_update_many term_translation_show term_translation_update term_translation_update_many unfollow_user user_activity_list user_create user_delete user_followee_count user_followee_list user_follower_count user_follower_list user_invite user_list user_show vocabulary_create vocabulary_delete vocabulary_list vocabulary_show vocabulary_update database open-data ckan api data dataset api-wrapper ckan-api",
+    "cran_version": "0.7.0",
+    "published": "2023-03-17",
+    "downloads": 857,
+    "revdeps": 2
   },
   {
     "id": 635,
@@ -3651,7 +3703,11 @@
     "stars": 149,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "ghql General Purpose 'GraphQL' Client A 'GraphQL' client, with an R6 interface for initializing\na connection to a 'GraphQL' instance, and methods for\nconstructing queries, including fragments and parameterized\nqueries. Queries are checked with the 'libgraphqlparser' C++\nparser via the 'graphql' package. Fragment GraphqlClient Query http api web-services curl data graphql graphql-api graphql-client"
+    "search_text": "ghql General Purpose 'GraphQL' Client A 'GraphQL' client, with an R6 interface for initializing\na connection to a 'GraphQL' instance, and methods for\nconstructing queries, including fragments and parameterized\nqueries. Queries are checked with the 'libgraphqlparser' C++\nparser via the 'graphql' package. Fragment GraphqlClient Query http api web-services curl data graphql graphql-api graphql-client",
+    "cran_version": "0.1.3",
+    "published": "2026-11-23",
+    "downloads": 1142,
+    "revdeps": 3
   },
   {
     "id": 210,
@@ -3786,7 +3842,11 @@
     "stars": 111,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "UCSCXenaTools Download and Explore Datasets from UCSC Xena Data Hubs Download and explore datasets from UCSC Xena data hubs,\nwhich are a collection of UCSC-hosted public databases such as\nTCGA, ICGC, TARGET, GTEx, CCLE, and others.  Databases are\nnormalized so they can be combined, linked, filtered, explored\nand downloaded. .XenaHub %>% availTCGA cohorts datasets downloadTCGA fetch fetch_dataset_identifiers fetch_dataset_samples fetch_dense_values fetch_sparse_values getTCGAdata has_probeMap hosts samples showTCGA to_snake xena_default_hosts XenaBrowse XenaDataUpdate XenaDownload XenaFilter XenaGenerate XenaHub XenaPrepare XenaQuery XenaQueryProbeMap XenaScan api-client bioinformatics ccle downloader icgc tcga toil treehouse ucsc ucsc-xena"
+    "search_text": "UCSCXenaTools Download and Explore Datasets from UCSC Xena Data Hubs Download and explore datasets from UCSC Xena data hubs,\nwhich are a collection of UCSC-hosted public databases such as\nTCGA, ICGC, TARGET, GTEx, CCLE, and others.  Databases are\nnormalized so they can be combined, linked, filtered, explored\nand downloaded. .XenaHub %>% availTCGA cohorts datasets downloadTCGA fetch fetch_dataset_identifiers fetch_dataset_samples fetch_dense_values fetch_sparse_values getTCGAdata has_probeMap hosts samples showTCGA to_snake xena_default_hosts XenaBrowse XenaDataUpdate XenaDownload XenaFilter XenaGenerate XenaHub XenaPrepare XenaQuery XenaQueryProbeMap XenaScan api-client bioinformatics ccle downloader icgc tcga toil treehouse ucsc ucsc-xena",
+    "cran_version": "1.7.0",
+    "published": "2026-02-06",
+    "downloads": 1928,
+    "revdeps": 1
   },
   {
     "id": 391,
@@ -3864,7 +3924,11 @@
     "stars": 77,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "comtradr Interface with the United Nations Comtrade API Interface with and extract data from the United Nations\n'Comtrade' API <https://comtradeplus.un.org/>. 'Comtrade'\nprovides country level shipping data for a variety of\ncommodities, these functions allow for easy API query and data\nreturned as a tidy data frame. ct_commodity_db_type ct_commodity_lookup ct_country_lookup ct_get_bulk ct_get_data ct_get_ref_table ct_get_remaining_hourly_queries ct_get_reset_time ct_migrate_cache ct_register_token ct_search ct_update_databases ct_use_pretty_cols get_primary_comtrade_key set_primary_comtrade_key api comtrade peer-reviewed supply-chain"
+    "search_text": "comtradr Interface with the United Nations Comtrade API Interface with and extract data from the United Nations\n'Comtrade' API <https://comtradeplus.un.org/>. 'Comtrade'\nprovides country level shipping data for a variety of\ncommodities, these functions allow for easy API query and data\nreturned as a tidy data frame. ct_commodity_db_type ct_commodity_lookup ct_country_lookup ct_get_bulk ct_get_data ct_get_ref_table ct_get_remaining_hourly_queries ct_get_reset_time ct_migrate_cache ct_register_token ct_search ct_update_databases ct_use_pretty_cols get_primary_comtrade_key set_primary_comtrade_key api comtrade peer-reviewed supply-chain",
+    "cran_version": "1.0.6",
+    "published": "2026-07-30",
+    "downloads": 993,
+    "revdeps": 0
   },
   {
     "id": 1442,
@@ -3960,7 +4024,11 @@
     "stars": 21,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "wikitaxa Taxonomic Information from 'Wikipedia' 'Taxonomic' information from 'Wikipedia', 'Wikicommons',\n'Wikispecies', and 'Wikidata'. Functions included for getting\ntaxonomic information from each of the sources just listed, as\nwell performing taxonomic search. wt_data wt_data_id wt_wiki_page wt_wiki_page_parse wt_wiki_url_build wt_wiki_url_parse wt_wikicommons wt_wikicommons_parse wt_wikicommons_search wt_wikipedia wt_wikipedia_parse wt_wikipedia_search wt_wikispecies wt_wikispecies_parse wt_wikispecies_search taxonomy species api web-services wikipedia vernacular wikispecies wikicommons taxize wikipedia-api"
+    "search_text": "wikitaxa Taxonomic Information from 'Wikipedia' 'Taxonomic' information from 'Wikipedia', 'Wikicommons',\n'Wikispecies', and 'Wikidata'. Functions included for getting\ntaxonomic information from each of the sources just listed, as\nwell performing taxonomic search. wt_data wt_data_id wt_wiki_page wt_wiki_page_parse wt_wiki_url_build wt_wiki_url_parse wt_wikicommons wt_wikicommons_parse wt_wikicommons_search wt_wikipedia wt_wikipedia_parse wt_wikipedia_search wt_wikispecies wt_wikispecies_parse wt_wikispecies_search taxonomy species api web-services wikipedia vernacular wikispecies wikicommons taxize wikipedia-api",
+    "cran_version": "0.5.0",
+    "published": "2026-02-13",
+    "downloads": 4194,
+    "revdeps": 1
   },
   {
     "id": 1170,
@@ -4065,7 +4133,11 @@
     "stars": 7,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "rvertnet Search 'Vertnet', a 'Database' of Vertebrate Specimen Records Retrieve, map and summarize data from the 'VertNet.org'\narchives (<https://vertnet.org/>).  Functions allow searching\nby many parameters, including 'taxonomic' names, places, and\ndates. In addition, there is an interface for conducting\nspatially delimited searches, and another for requesting large\n'datasets' via email. bigsearch dump_init dump_links dump_tbl searchbyterm spatialsearch traitsearch vert_id vertavailablemaps vertlocations vertmap vertoccurrence vertoccurrencecount vertproviders vertsearch vertsummary verttaxa species occurrences biodiversity maps vertnet mammals mammalia specimens api-wrapper specimen spocc"
+    "search_text": "rvertnet Search 'Vertnet', a 'Database' of Vertebrate Specimen Records Retrieve, map and summarize data from the 'VertNet.org'\narchives (<https://vertnet.org/>).  Functions allow searching\nby many parameters, including 'taxonomic' names, places, and\ndates. In addition, there is an interface for conducting\nspatially delimited searches, and another for requesting large\n'datasets' via email. bigsearch dump_init dump_links dump_tbl searchbyterm spatialsearch traitsearch vert_id vertavailablemaps vertlocations vertmap vertoccurrence vertoccurrencecount vertproviders vertsearch vertsummary verttaxa species occurrences biodiversity maps vertnet mammals mammalia specimens api-wrapper specimen spocc",
+    "cran_version": "0.8.4",
+    "published": "2024-02-15",
+    "downloads": 4100,
+    "revdeps": 1
   },
   {
     "id": 1436,
@@ -4260,7 +4332,11 @@
     "stars": 50,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "webmockr Stubbing and Setting Expectations on 'HTTP' Requests Stubbing and setting expectations on 'HTTP' requests.\nIncludes tools for stubbing 'HTTP' requests, including expected\nrequest conditions and response conditions. Match on 'HTTP'\nmethod, query parameters, request body, headers and more. Can\nbe used for unit tests or outside of a testing context. %>% build_crul_response build_httr_response build_httr2_request build_httr2_response CrulAdapter disable enable enabled excluding httr_mock httr2_mock Httr2Adapter HttrAdapter including last_request last_stub mock_file pluck_body remove_request_stub request_registry request_registry_clear request_registry_filter RequestSignature Response stub_body_diff stub_registry stub_registry_clear stub_request to_raise to_return to_return_ to_timeout webmockr_allow_net_connect webmockr_configuration webmockr_configure webmockr_configure_reset webmockr_crul_fetch webmockr_disable webmockr_disable_net_connect webmockr_enable webmockr_net_connect_allowed webmockr_reset wi_th wi_th_ http https api web-services curl mock mocking fakeweb http-mocking testing testing-tools tdd http-mock"
+    "search_text": "webmockr Stubbing and Setting Expectations on 'HTTP' Requests Stubbing and setting expectations on 'HTTP' requests.\nIncludes tools for stubbing 'HTTP' requests, including expected\nrequest conditions and response conditions. Match on 'HTTP'\nmethod, query parameters, request body, headers and more. Can\nbe used for unit tests or outside of a testing context. %>% build_crul_response build_httr_response build_httr2_request build_httr2_response CrulAdapter disable enable enabled excluding httr_mock httr2_mock Httr2Adapter HttrAdapter including last_request last_stub mock_file pluck_body remove_request_stub request_registry request_registry_clear request_registry_filter RequestSignature Response stub_body_diff stub_registry stub_registry_clear stub_request to_raise to_return to_return_ to_timeout webmockr_allow_net_connect webmockr_configuration webmockr_configure webmockr_configure_reset webmockr_crul_fetch webmockr_disable webmockr_disable_net_connect webmockr_enable webmockr_net_connect_allowed webmockr_reset wi_th wi_th_ http https api web-services curl mock mocking fakeweb http-mocking testing testing-tools tdd http-mock",
+    "cran_version": "2.2.0",
+    "published": "2025-07-21",
+    "downloads": 2898,
+    "revdeps": 0
   },
   {
     "id": 1373,
@@ -4401,7 +4477,11 @@
     "stars": 41,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "traits Species Trait Data from Around the Web Species trait data from many sources, including sequence\ndata from 'NCBI' (<https://www.ncbi.nlm.nih.gov/>), plant\ntraits from 'BETYdb', and data from 'EOL Traitbank' and\n'Birdlife International'. betydb_citation betydb_experiment betydb_query betydb_record betydb_search betydb_site betydb_specie betydb_trait birdlife_habitat birdlife_threats coral_locations coral_methodologies coral_resources coral_species coral_taxa coral_traits eol_invasive_ fe_native g_invasive is_native leda ncbi_byid ncbi_byname ncbi_searcher taxa_search tr_ernest tr_usda tr_zanne traitbank traits_cache traits api web-services species taxonomy biodiversity ecology environmental-data species-traits api-client"
+    "search_text": "traits Species Trait Data from Around the Web Species trait data from many sources, including sequence\ndata from 'NCBI' (<https://www.ncbi.nlm.nih.gov/>), plant\ntraits from 'BETYdb', and data from 'EOL Traitbank' and\n'Birdlife International'. betydb_citation betydb_experiment betydb_query betydb_record betydb_search betydb_site betydb_specie betydb_trait birdlife_habitat birdlife_threats coral_locations coral_methodologies coral_resources coral_species coral_taxa coral_traits eol_invasive_ fe_native g_invasive is_native leda ncbi_byid ncbi_byname ncbi_searcher taxa_search tr_ernest tr_usda tr_zanne traitbank traits_cache traits api web-services species taxonomy biodiversity ecology environmental-data species-traits api-client",
+    "cran_version": "0.6.0",
+    "published": "2026-04-10",
+    "downloads": 716,
+    "revdeps": 0
   },
   {
     "id": 574,
@@ -4707,7 +4787,11 @@
     "stars": 16,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "ritis Integrated Taxonomic Information System Client An interface to the Integrated Taxonomic Information\nSystem ('ITIS') (<https://www.itis.gov>). Includes functions to\nwork with the 'ITIS' REST API methods\n(<https://www.itis.gov/ws_description.html>), as well as the\n'Solr' web service\n(<https://www.itis.gov/solr_documentation.html>). accepted_names any_match_count comment_detail common_names core_metadata coverage credibility_rating credibility_ratings currency date_data description experts full_record geographic_divisions geographic_values global_species_completeness hierarchy_down hierarchy_full hierarchy_up itis_facet itis_group itis_highlight itis_search jurisdiction_origin_values jurisdiction_values jurisdictional_origin kingdom_name kingdom_names last_change_date lsid2tsn other_sources parent_tsn publications rank_name rank_names record review_year scientific_name search_any_match_paged search_anymatch search_common search_scientific synonym_names taxon_authorship terms tsn_by_vernacular_language tsn2lsid unacceptability_reason usage vernacular_languages taxonomy biology nomenclature json api web api-client identifiers species names api-wrapper itis taxize"
+    "search_text": "ritis Integrated Taxonomic Information System Client An interface to the Integrated Taxonomic Information\nSystem ('ITIS') (<https://www.itis.gov>). Includes functions to\nwork with the 'ITIS' REST API methods\n(<https://www.itis.gov/ws_description.html>), as well as the\n'Solr' web service\n(<https://www.itis.gov/solr_documentation.html>). accepted_names any_match_count comment_detail common_names core_metadata coverage credibility_rating credibility_ratings currency date_data description experts full_record geographic_divisions geographic_values global_species_completeness hierarchy_down hierarchy_full hierarchy_up itis_facet itis_group itis_highlight itis_search jurisdiction_origin_values jurisdiction_values jurisdictional_origin kingdom_name kingdom_names last_change_date lsid2tsn other_sources parent_tsn publications rank_name rank_names record review_year scientific_name search_any_match_paged search_anymatch search_common search_scientific synonym_names taxon_authorship terms tsn_by_vernacular_language tsn2lsid unacceptability_reason usage vernacular_languages taxonomy biology nomenclature json api web api-client identifiers species names api-wrapper itis taxize",
+    "cran_version": "1.0.0",
+    "published": "2021-02-02",
+    "downloads": 4125,
+    "revdeps": 1
   },
   {
     "id": 1431,
@@ -4860,7 +4944,11 @@
     "stars": 35,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "weatherOz An API Client for Australian Weather and Climate Data Resources Provides automated downloading, parsing and formatting of\nweather data for Australia through API endpoints provided by\nthe Department of Primary Industries and Regional Development\n(DPIRD) of Western Australia and by the Science and Technology\nDivision of the Queensland Government's Department of\nEnvironment and Science (DES). As well as the Bureau of\nMeteorology (BOM) of the Australian government precis and\ncoastal forecasts, and downloading and importing radar and\nsatellite imagery files. DPIRD weather data are accessed\nthrough public APIs provided by DPIRD,\n<https://www.dpird.wa.gov.au/online-tools/apis/>, providing\naccess to weather station data from the DPIRD weather station\nnetwork.  Australia-wide weather data are based on data from\nthe Australian Bureau of Meteorology (BOM) data and accessed\nthrough SILO (Scientific Information for Land Owners) Jeffrey\net al. (2001) <doi:10.1016/S1364-8152(01)00008-1>.  DPIRD data\nare made available under a Creative Commons Attribution 3.0\nLicence (CC BY 3.0 AU) license\n<https://creativecommons.org/licenses/by/3.0/au/deed.en>. SILO\ndata are released under a Creative Commons Attribution 4.0\nInternational licence (CC BY 4.0)\n<https://creativecommons.org/licenses/by/4.0/>. BOM data are\n(c) Australian Government Bureau of Meteorology and released\nunder a Creative Commons (CC) Attribution 3.0 licence or Public\nAccess Licence (PAL) as appropriate, see\n<http://www.bom.gov.au/other/copyright.shtml> for further\ndetails. find_forecast_towns find_nearby_stations find_stations_in get_available_imagery get_available_radar get_coastal_forecast get_data_drill get_data_drill_apsim get_dpird_apsim get_dpird_availability get_dpird_extremes get_dpird_minute get_dpird_summaries get_key get_patched_point get_patched_point_apsim get_precis_forecast get_radar_imagery get_satellite_imagery get_stations_metadata parse_ag_bulletin parse_coastal_forecast parse_precis_forecast plot write_apsim_met dpird bom meteorological-data weather-forecast australia weather weather-data meteorology western-australia australia-bureau-of-meteorology western-australia-agriculture australia-agriculture australia-climate australia-weather api-client climate data rainfall weather-api"
+    "search_text": "weatherOz An API Client for Australian Weather and Climate Data Resources Provides automated downloading, parsing and formatting of\nweather data for Australia through API endpoints provided by\nthe Department of Primary Industries and Regional Development\n(DPIRD) of Western Australia and by the Science and Technology\nDivision of the Queensland Government's Department of\nEnvironment and Science (DES). As well as the Bureau of\nMeteorology (BOM) of the Australian government precis and\ncoastal forecasts, and downloading and importing radar and\nsatellite imagery files. DPIRD weather data are accessed\nthrough public APIs provided by DPIRD,\n<https://www.dpird.wa.gov.au/online-tools/apis/>, providing\naccess to weather station data from the DPIRD weather station\nnetwork.  Australia-wide weather data are based on data from\nthe Australian Bureau of Meteorology (BOM) data and accessed\nthrough SILO (Scientific Information for Land Owners) Jeffrey\net al. (2001) <doi:10.1016/S1364-8152(01)00008-1>.  DPIRD data\nare made available under a Creative Commons Attribution 3.0\nLicence (CC BY 3.0 AU) license\n<https://creativecommons.org/licenses/by/3.0/au/deed.en>. SILO\ndata are released under a Creative Commons Attribution 4.0\nInternational licence (CC BY 4.0)\n<https://creativecommons.org/licenses/by/4.0/>. BOM data are\n(c) Australian Government Bureau of Meteorology and released\nunder a Creative Commons (CC) Attribution 3.0 licence or Public\nAccess Licence (PAL) as appropriate, see\n<http://www.bom.gov.au/other/copyright.shtml> for further\ndetails. find_forecast_towns find_nearby_stations find_stations_in get_available_imagery get_available_radar get_coastal_forecast get_data_drill get_data_drill_apsim get_dpird_apsim get_dpird_availability get_dpird_extremes get_dpird_minute get_dpird_summaries get_key get_patched_point get_patched_point_apsim get_precis_forecast get_radar_imagery get_satellite_imagery get_stations_metadata parse_ag_bulletin parse_coastal_forecast parse_precis_forecast plot write_apsim_met dpird bom meteorological-data weather-forecast australia weather weather-data meteorology western-australia australia-bureau-of-meteorology western-australia-agriculture australia-agriculture australia-climate australia-weather api-client climate data rainfall weather-api",
+    "cran_version": "3.0.1",
+    "published": "2026-09-29",
+    "downloads": 573,
+    "revdeps": 0
   },
   {
     "id": 871,
@@ -4929,7 +5017,11 @@
     "stars": 11,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "natserv 'NatureServe' Interface Interface to 'NatureServe'\n(<https://www.natureserve.org/>). Includes methods to get data,\nimage metadata, search taxonomic names, and make maps. ns_altid ns_ecohier ns_export ns_export_status ns_id ns_search_comb ns_search_eco ns_search_spp taxonomy species api web-services natureserve metadata maps taxize"
+    "search_text": "natserv 'NatureServe' Interface Interface to 'NatureServe'\n(<https://www.natureserve.org/>). Includes methods to get data,\nimage metadata, search taxonomic names, and make maps. ns_altid ns_ecohier ns_export ns_export_status ns_id ns_search_comb ns_search_eco ns_search_spp taxonomy species api web-services natureserve metadata maps taxize",
+    "cran_version": "1.0.0",
+    "published": "2020-05-16",
+    "downloads": 3842,
+    "revdeps": 1
   },
   {
     "id": 924,
@@ -5160,7 +5252,11 @@
     "stars": 26,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "osmapiR 'OpenStreetMap' API Interface to 'OpenStreetMap API' for fetching and saving\ndata from/to the 'OpenStreetMap' database\n(<https://wiki.openstreetmap.org/wiki/API_v0.6>). authenticate_osmapi get_osmapi_url logout_osmapi osm_api_versions osm_bbox_objects osm_capabilities osm_close_changeset osm_close_note osm_comment_changeset_discussion osm_create_changeset osm_create_comment_note osm_create_gpx osm_create_note osm_create_object osm_create_user_block osm_delete_gpx osm_delete_note osm_delete_object osm_details_logged_user osm_diff_upload_changeset osm_download_changeset osm_feed_notes osm_get_changesets osm_get_data_gpx osm_get_gpx_metadata osm_get_notes osm_get_objects osm_get_points_gps osm_get_preferences_user osm_get_user_blocks osm_get_user_details osm_hide_comment_changeset_discussion osm_history_object osm_list_active_user_blocks osm_list_gpxs osm_permissions osm_query_changesets osm_read_bbox_notes osm_redaction_object osm_relations_object osm_reopen_note osm_search_notes osm_set_preferences_user osm_subscribe_changeset_discussion osm_subscribe_note osm_unhide_comment_changeset_discussion osm_unsubscribe_changeset_discussion osm_unsubscribe_note osm_update_changeset osm_update_gpx osm_update_object osm_ways_node osmapi_objects osmchange_create osmchange_delete osmchange_modify set_osmapi_connection set_osmapi_url st_as_sf.osmapi_changesets st_as_sf.osmapi_gps_track st_as_sf.osmapi_gpx st_as_sf.osmapi_map_notes tags_list2wide tags_wide2list open street map openstreetmap osm openstreetmap-api osmapi api"
+    "search_text": "osmapiR 'OpenStreetMap' API Interface to 'OpenStreetMap API' for fetching and saving\ndata from/to the 'OpenStreetMap' database\n(<https://wiki.openstreetmap.org/wiki/API_v0.6>). authenticate_osmapi get_osmapi_url logout_osmapi osm_api_versions osm_bbox_objects osm_capabilities osm_close_changeset osm_close_note osm_comment_changeset_discussion osm_create_changeset osm_create_comment_note osm_create_gpx osm_create_note osm_create_object osm_create_user_block osm_delete_gpx osm_delete_note osm_delete_object osm_details_logged_user osm_diff_upload_changeset osm_download_changeset osm_feed_notes osm_get_changesets osm_get_data_gpx osm_get_gpx_metadata osm_get_notes osm_get_objects osm_get_points_gps osm_get_preferences_user osm_get_user_blocks osm_get_user_details osm_hide_comment_changeset_discussion osm_history_object osm_list_active_user_blocks osm_list_gpxs osm_permissions osm_query_changesets osm_read_bbox_notes osm_redaction_object osm_relations_object osm_reopen_note osm_search_notes osm_set_preferences_user osm_subscribe_changeset_discussion osm_subscribe_note osm_unhide_comment_changeset_discussion osm_unsubscribe_changeset_discussion osm_unsubscribe_note osm_update_changeset osm_update_gpx osm_update_object osm_ways_node osmapi_objects osmchange_create osmchange_delete osmchange_modify set_osmapi_connection set_osmapi_url st_as_sf.osmapi_changesets st_as_sf.osmapi_gps_track st_as_sf.osmapi_gpx st_as_sf.osmapi_map_notes tags_list2wide tags_wide2list open street map openstreetmap osm openstreetmap-api osmapi api",
+    "cran_version": "0.2.6",
+    "published": "2026-09-04",
+    "downloads": 571,
+    "revdeps": 0
   },
   {
     "id": 1370,
@@ -5208,7 +5304,11 @@
     "stars": 79,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "tradestatistics Open Trade Statistics API Wrapper and Utility Program Access 'Open Trade Statistics' API from R to download\ninternational trade data. ots_commodity_code ots_country_code ots_create_tidy_data ots_gdp_deflator_adjustment api-wrapper data-table international-trade jsonlite open-trade-statistics"
+    "search_text": "tradestatistics Open Trade Statistics API Wrapper and Utility Program Access 'Open Trade Statistics' API from R to download\ninternational trade data. ots_commodity_code ots_country_code ots_create_tidy_data ots_gdp_deflator_adjustment api-wrapper data-table international-trade jsonlite open-trade-statistics",
+    "cran_version": "7.1.0",
+    "published": "2026-07-21",
+    "downloads": 575,
+    "revdeps": 0
   },
   {
     "id": 670,
@@ -5406,7 +5506,11 @@
     "stars": 11,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "gtexr Query the GTEx Portal API A convenient R interface to the Genotype-Tissue Expression\n(GTEx) Portal API. The GTEx project is a comprehensive public\nresource for studying tissue-specific gene expression and\nregulation in human tissues. Through systematic analysis of RNA\nsequencing data from 54 non-diseased tissue sites across nearly\n1000 individuals, GTEx provides crucial insights into the\nrelationship between genetic variation and gene expression.\nThis data is accessible through the GTEx Portal API enabling\nprogrammatic access to human gene expression data. For more\ninformation on the API, see\n<https://gtexportal.org/api/v2/redoc>. calculate_expression_quantitative_trait_loci calculate_ieqtls calculate_isqtls calculate_splicing_quantitative_trait_loci download get_annotation get_clustered_median_exon_expression get_clustered_median_gene_expression get_clustered_median_junction_expression get_clustered_median_transcript_expression get_collapsed_gene_model_exon get_dataset_info get_downloads_page_data get_eqtl_genes get_exons get_expression_pca get_file_list get_fine_mapping get_full_get_collapsed_gene_model_exon get_functional_annotation get_gene_expression get_gene_search get_genes get_genomic_features get_gwas_catalog_by_location get_image get_independent_eqtl get_linkage_disequilibrium_by_variant_data get_linkage_disequilibrium_data get_maintenance_message get_median_exon_expression get_median_gene_expression get_median_junction_expression get_median_transcript_expression get_multi_tissue_eqtls get_neighbor_gene get_news_item get_sample_biobank_data get_sample_datasets get_service_info get_significant_single_tissue_eqtls get_significant_single_tissue_eqtls_by_location get_significant_single_tissue_ieqtls get_significant_single_tissue_isqtls get_significant_single_tissue_sqtls get_single_nucleus_gex get_single_nucleus_gex_summary get_sqtl_genes get_subject get_tissue_site_detail get_top_expressed_genes get_transcripts get_variant get_variant_by_location api-wrapper bioinformatics eqtl gtex sqtl"
+    "search_text": "gtexr Query the GTEx Portal API A convenient R interface to the Genotype-Tissue Expression\n(GTEx) Portal API. The GTEx project is a comprehensive public\nresource for studying tissue-specific gene expression and\nregulation in human tissues. Through systematic analysis of RNA\nsequencing data from 54 non-diseased tissue sites across nearly\n1000 individuals, GTEx provides crucial insights into the\nrelationship between genetic variation and gene expression.\nThis data is accessible through the GTEx Portal API enabling\nprogrammatic access to human gene expression data. For more\ninformation on the API, see\n<https://gtexportal.org/api/v2/redoc>. calculate_expression_quantitative_trait_loci calculate_ieqtls calculate_isqtls calculate_splicing_quantitative_trait_loci download get_annotation get_clustered_median_exon_expression get_clustered_median_gene_expression get_clustered_median_junction_expression get_clustered_median_transcript_expression get_collapsed_gene_model_exon get_dataset_info get_downloads_page_data get_eqtl_genes get_exons get_expression_pca get_file_list get_fine_mapping get_full_get_collapsed_gene_model_exon get_functional_annotation get_gene_expression get_gene_search get_genes get_genomic_features get_gwas_catalog_by_location get_image get_independent_eqtl get_linkage_disequilibrium_by_variant_data get_linkage_disequilibrium_data get_maintenance_message get_median_exon_expression get_median_gene_expression get_median_junction_expression get_median_transcript_expression get_multi_tissue_eqtls get_neighbor_gene get_news_item get_sample_biobank_data get_sample_datasets get_service_info get_significant_single_tissue_eqtls get_significant_single_tissue_eqtls_by_location get_significant_single_tissue_ieqtls get_significant_single_tissue_isqtls get_significant_single_tissue_sqtls get_single_nucleus_gex get_single_nucleus_gex_summary get_sqtl_genes get_subject get_tissue_site_detail get_top_expressed_genes get_transcripts get_variant get_variant_by_location api-wrapper bioinformatics eqtl gtex sqtl",
+    "cran_version": "0.2.1",
+    "published": "2025-08-19",
+    "downloads": 581,
+    "revdeps": 1
   },
   {
     "id": 1154,
@@ -5958,7 +6062,11 @@
     "stars": 41,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "PostcodesioR API Wrapper Around 'Postcodes.io' Free UK geocoding using data from Office for National\nStatistics. It is using several functions to get information\nabout post codes, outward codes, reverse geocoding, nearest\npost codes/outward codes, validation, or randomly generate a\npost code. API wrapper around <https://postcodes.io>. bulk_postcode_lookup bulk_reverse_geocoding nearest_outcode nearest_outcode_lonlat nearest_postcode outcode_reverse_geocoding outward_code_lookup place_lookup place_query postcode_autocomplete postcode_lookup postcode_query postcode_validation random_place random_postcode reverse_geocoding scottish_postcode_lookup terminated_postcode api-wrapper geocoder geographic-data peer-reviewed postcode uk"
+    "search_text": "PostcodesioR API Wrapper Around 'Postcodes.io' Free UK geocoding using data from Office for National\nStatistics. It is using several functions to get information\nabout post codes, outward codes, reverse geocoding, nearest\npost codes/outward codes, validation, or randomly generate a\npost code. API wrapper around <https://postcodes.io>. bulk_postcode_lookup bulk_reverse_geocoding nearest_outcode nearest_outcode_lonlat nearest_postcode outcode_reverse_geocoding outward_code_lookup place_lookup place_query postcode_autocomplete postcode_lookup postcode_query postcode_validation random_place random_postcode reverse_geocoding scottish_postcode_lookup terminated_postcode api-wrapper geocoder geographic-data peer-reviewed postcode uk",
+    "cran_version": "0.3.1",
+    "published": "2021-12-01",
+    "downloads": 645,
+    "revdeps": 0
   },
   {
     "id": 1060,
@@ -6015,7 +6123,11 @@
     "stars": 14,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "rcites R Interface to the Species+ Database A programmatic interface to the Species+\n<https://speciesplus.net/> database via the Species+/CITES\nChecklist API <https://api.speciesplus.net/>. forget_token set_token spp_cites_legislation spp_distributions spp_eu_legislation spp_references spp_taxonconcept api-client cites database endangered-species trade"
+    "search_text": "rcites R Interface to the Species+ Database A programmatic interface to the Species+\n<https://speciesplus.net/> database via the Species+/CITES\nChecklist API <https://api.speciesplus.net/>. forget_token set_token spp_cites_legislation spp_distributions spp_eu_legislation spp_references spp_taxonconcept api-client cites database endangered-species trade",
+    "cran_version": "1.3.0",
+    "published": "2023-02-12",
+    "downloads": 549,
+    "revdeps": 0
   },
   {
     "id": 1388,
@@ -6063,7 +6175,11 @@
     "stars": 8,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "trud Query the 'NHS TRUD API' Provides a convenient R interface to the 'National Health\nService NHS Technology Reference Update Distribution (TRUD)\nAPI', allowing users to list available releases for their\nsubscribed items, retrieve metadata, and download release\nfiles. For more information on the API, see\n<https://isd.digital.nhs.uk/trud/users/guest/filters/0/api>. download_item get_item_metadata get_subscribed_metadata trud_items api-wrapper ehr icd nhs snomed-ct"
+    "search_text": "trud Query the 'NHS TRUD API' Provides a convenient R interface to the 'National Health\nService NHS Technology Reference Update Distribution (TRUD)\nAPI', allowing users to list available releases for their\nsubscribed items, retrieve metadata, and download release\nfiles. For more information on the API, see\n<https://isd.digital.nhs.uk/trud/users/guest/filters/0/api>. download_item get_item_metadata get_subscribed_metadata trud_items api-wrapper ehr icd nhs snomed-ct",
+    "cran_version": "0.2.1",
+    "published": "2026-03-16",
+    "downloads": 524,
+    "revdeps": 0
   },
   {
     "id": 307,
@@ -6282,7 +6398,11 @@
     "stars": 36,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "npi Access the U.S. National Provider Identifier Registry API Access the United States National Provider Identifier\nRegistry API <https://npiregistry.cms.hhs.gov/api/>. Obtain and\ntransform administrative data linked to a specific individual\nor organizational healthcare provider, or perform advanced\nsearches based on provider name, location, type of service,\ncredentials, and other attributes exposed by the API. %>% npi_flatten npi_is_valid npi_search npi_summarize api-wrapper health-data healthcare npi-number"
+    "search_text": "npi Access the U.S. National Provider Identifier Registry API Access the United States National Provider Identifier\nRegistry API <https://npiregistry.cms.hhs.gov/api/>. Obtain and\ntransform administrative data linked to a specific individual\nor organizational healthcare provider, or perform advanced\nsearches based on provider name, location, type of service,\ncredentials, and other attributes exposed by the API. %>% npi_flatten npi_is_valid npi_search npi_summarize api-wrapper health-data healthcare npi-number",
+    "cran_version": "0.3.1",
+    "published": "2026-09-06",
+    "downloads": 545,
+    "revdeps": 0
   },
   {
     "id": 365,
@@ -6375,7 +6495,11 @@
     "stars": 12,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "circle R Client Package for Circle CI Tools for interacting with the 'Circle CI' API\n(<https://circleci.com/docs/api/v2/>). Besides executing common\ntasks such as querying build logs and restarting builds, this\npackage also helps setting up permissions to deploy from\nbuilds. browse_circle_token circle create_checkout_key delete_checkout_key delete_env_var edit_circle_config enable_repo get_build_artifacts get_checkout_keys get_circle_user get_env_vars get_jobs get_pipelines get_workflows has_checkout_key list_projects new_build retry_workflow set_env_var use_circle_deploy api-client circle-ci continuous-deployment continuous-integration"
+    "search_text": "circle R Client Package for Circle CI Tools for interacting with the 'Circle CI' API\n(<https://circleci.com/docs/api/v2/>). Besides executing common\ntasks such as querying build logs and restarting builds, this\npackage also helps setting up permissions to deploy from\nbuilds. browse_circle_token circle create_checkout_key delete_checkout_key delete_env_var edit_circle_config enable_repo get_build_artifacts get_checkout_keys get_circle_user get_env_vars get_jobs get_pipelines get_workflows has_checkout_key list_projects new_build retry_workflow set_env_var use_circle_deploy api-client circle-ci continuous-deployment continuous-integration",
+    "cran_version": "0.7.4",
+    "published": "2026-01-22",
+    "downloads": 602,
+    "revdeps": 0
   },
   {
     "id": 1427,
@@ -6552,7 +6676,11 @@
     "stars": 24,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "rdatacite Client for the 'DataCite' API Client for the web service methods provided by 'DataCite'\n(<https://www.datacite.org/>), including functions to interface\nwith their 'RESTful' search API. The API is backed by\n'Elasticsearch', allowing expressive queries, including\nfaceting. dc_activities dc_check dc_client_prefixes dc_clients dc_cn dc_dois dc_events dc_prefixes dc_provider_prefixes dc_providers dc_reports dc_status data scholarly dataset https api web-services api-wrapper datacite identifier metadata oai-pmh solr"
+    "search_text": "rdatacite Client for the 'DataCite' API Client for the web service methods provided by 'DataCite'\n(<https://www.datacite.org/>), including functions to interface\nwith their 'RESTful' search API. The API is backed by\n'Elasticsearch', allowing expressive queries, including\nfaceting. dc_activities dc_check dc_client_prefixes dc_clients dc_cn dc_dois dc_events dc_prefixes dc_provider_prefixes dc_providers dc_reports dc_status data scholarly dataset https api web-services api-wrapper datacite identifier metadata oai-pmh solr",
+    "cran_version": "0.5.4",
+    "published": "2023-02-05",
+    "downloads": 574,
+    "revdeps": 0
   },
   {
     "id": 548,

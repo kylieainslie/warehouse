@@ -104,7 +104,11 @@
       ["openblas"]
     ],
     "score": 13.6994,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.99-7",
+    "published": "2026-02-05",
+    "downloads": 83995,
+    "revdeps": 161
   },
   {
     "id": 27616,
@@ -199,7 +203,11 @@
       ["cpp"]
     ],
     "score": 12.725,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7-20",
+    "published": "2026-09-30",
+    "downloads": 34757,
+    "revdeps": 71
   },
   {
     "id": 20720,
@@ -217,7 +225,11 @@
     ],
     "topics": [],
     "score": 11.8858,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "2016.8-1.1",
+    "published": "2019-06-06",
+    "downloads": 848205,
+    "revdeps": 403
   },
   {
     "id": 10740,
@@ -230,7 +242,11 @@
     "exports": [],
     "topics": [],
     "score": 11.8721,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.0-6",
+    "published": "2026-01-30",
+    "downloads": 324032,
+    "revdeps": 5
   },
   {
     "id": 11828,
@@ -473,7 +489,11 @@
     ],
     "topics": [],
     "score": 11.7793,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-7",
+    "published": "2026-02-20",
+    "downloads": 12038,
+    "revdeps": 80
   },
   {
     "id": 4644,
@@ -503,7 +523,11 @@
     ],
     "topics": [],
     "score": 11.6749,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "0.5-4",
+    "published": "2025-03-26",
+    "downloads": 418048,
+    "revdeps": 10
   },
   {
     "id": 29029,
@@ -546,7 +570,11 @@
     ],
     "topics": [],
     "score": 11.5442,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.8-8",
+    "published": "2026-02-22",
+    "downloads": 554900,
+    "revdeps": 127
   },
   {
     "id": 19352,
@@ -565,7 +593,11 @@
       ["cpp"]
     ],
     "score": 11.5221,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "1.2.8",
+    "published": "2024-08-17",
+    "downloads": 458798,
+    "revdeps": 33
   },
   {
     "id": 23185,
@@ -608,7 +640,11 @@
     ],
     "topics": [],
     "score": 11.5,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "2.0.5",
+    "published": "2024-10-18",
+    "downloads": 10779,
+    "revdeps": 47
   },
   {
     "id": 26793,
@@ -844,7 +880,11 @@
       ["cpp"]
     ],
     "score": 10.6291,
-    "stars": 2
+    "stars": 2,
+    "cran_version": "1.26.1",
+    "published": "2026-07-30",
+    "downloads": 3111,
+    "revdeps": 3
   },
   {
     "id": 26797,
@@ -963,7 +1003,11 @@
       ["cpp"]
     ],
     "score": 10.6232,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "4.5",
+    "published": "2026-02-24",
+    "downloads": 93489,
+    "revdeps": 129
   },
   {
     "id": 6978,
@@ -1112,7 +1156,11 @@
       ["gmp"]
     ],
     "score": 10.4742,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-3",
+    "published": "2026-09-06",
+    "downloads": 30363,
+    "revdeps": 41
   },
   {
     "id": 2991,
@@ -1155,7 +1203,11 @@
     ],
     "topics": [],
     "score": 10.2802,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "2026.8-2",
+    "published": "2026-08-22",
+    "downloads": 171341,
+    "revdeps": 29
   },
   {
     "id": 25524,
@@ -1230,7 +1282,11 @@
     ],
     "topics": [],
     "score": 9.9879,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.8-1",
+    "published": "2024-06-26",
+    "downloads": 100712,
+    "revdeps": 85
   },
   {
     "id": 24532,
@@ -1255,7 +1311,11 @@
     ],
     "topics": [],
     "score": 9.7537,
-    "stars": 43
+    "stars": 43,
+    "cran_version": "3.0.0",
+    "published": "2025-10-09",
+    "downloads": 114631,
+    "revdeps": 2
   },
   {
     "id": 14054,
@@ -1283,7 +1343,11 @@
       ["openblas"]
     ],
     "score": 9.7076,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-1",
+    "published": "2026-08-23",
+    "downloads": 90388,
+    "revdeps": 98
   },
   {
     "id": 5861,
@@ -1328,7 +1392,11 @@
     ],
     "topics": [],
     "score": 9.5983,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.6.2",
+    "published": "2026-09-24",
+    "downloads": 4093,
+    "revdeps": 11
   },
   {
     "id": 26409,
@@ -1347,7 +1415,11 @@
     ],
     "topics": [],
     "score": 9.3959,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "0.7-2",
+    "published": "2024-08-17",
+    "downloads": 28090,
+    "revdeps": 17
   },
   {
     "id": 21899,
@@ -1376,7 +1448,11 @@
       ["search-engine"]
     ],
     "score": 9.2926,
-    "stars": 110
+    "stars": 110,
+    "cran_version": "3.1.5",
+    "published": "2025-04-12",
+    "downloads": 5793,
+    "revdeps": 7
   },
   {
     "id": 12037,
@@ -1393,7 +1469,11 @@
     ],
     "topics": [],
     "score": 9.1659,
-    "stars": 89
+    "stars": 89,
+    "cran_version": "2.1.1",
+    "published": "2019-04-29",
+    "downloads": 2815,
+    "revdeps": 7
   },
   {
     "id": 26981,
@@ -1414,7 +1494,11 @@
     ],
     "topics": [],
     "score": 8.9804,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-30",
+    "published": "2023-03-22",
+    "downloads": 14486,
+    "revdeps": 13
   },
   {
     "id": 21494,
@@ -1526,7 +1610,11 @@
       ["cpp"]
     ],
     "score": 8.9665,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.7-12",
+    "published": "2024-09-12",
+    "downloads": 6366,
+    "revdeps": 14
   },
   {
     "id": 3145,
@@ -1686,7 +1774,11 @@
     ],
     "topics": [],
     "score": 8.8957,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "0.8-7",
+    "published": "2025-03-29",
+    "downloads": 33826,
+    "revdeps": 10
   },
   {
     "id": 24673,
@@ -1716,7 +1808,11 @@
     ],
     "topics": [],
     "score": 8.8371,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2-16",
+    "published": "2026-10-04",
+    "downloads": 5632,
+    "revdeps": 5
   },
   {
     "id": 2598,
@@ -1745,7 +1841,11 @@
     ],
     "topics": [],
     "score": 8.815,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3.6.4",
+    "published": "2025-07-25",
+    "downloads": 4066,
+    "revdeps": 7
   },
   {
     "id": 1390,
@@ -1789,7 +1889,11 @@
       ["clustering"]
     ],
     "score": 8.6305,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.4.11",
+    "published": "2026-09-24",
+    "downloads": 1984,
+    "revdeps": 7
   },
   {
     "id": 8635,
@@ -1862,7 +1966,11 @@
     ],
     "topics": [],
     "score": 8.5193,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-7",
+    "published": "2025-05-22",
+    "downloads": 9353,
+    "revdeps": 5
   },
   {
     "id": 12962,
@@ -2059,7 +2167,11 @@
     ],
     "topics": [],
     "score": 8.3152,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.9.7",
+    "published": "2025-01-12",
+    "downloads": 5014,
+    "revdeps": 26
   },
   {
     "id": 6436,
@@ -2166,7 +2278,11 @@
     ],
     "topics": [],
     "score": 8.1563,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-2",
+    "published": "2026-01-12",
+    "downloads": 10812,
+    "revdeps": 37
   },
   {
     "id": 28038,
@@ -2239,7 +2355,11 @@
     ],
     "topics": [],
     "score": 8.1072,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.4.7",
+    "published": "2024-04-17",
+    "downloads": 6500,
+    "revdeps": 37
   },
   {
     "id": 10976,
@@ -2254,7 +2374,11 @@
     ],
     "topics": [],
     "score": 7.8459,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5-40",
+    "published": "2026-10-02",
+    "downloads": 3756,
+    "revdeps": 2
   },
   {
     "id": 1058,
@@ -2393,7 +2517,11 @@
     ],
     "topics": [],
     "score": 7.8178,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.3.0",
+    "published": "2026-08-31",
+    "downloads": 1291,
+    "revdeps": 4
   },
   {
     "id": 23882,
@@ -2440,7 +2568,11 @@
     ],
     "topics": [],
     "score": 7.6872,
-    "stars": 368
+    "stars": 368,
+    "cran_version": "2.0.1",
+    "published": "2025-03-06",
+    "downloads": 3049,
+    "revdeps": 1
   },
   {
     "id": 20602,
@@ -2492,7 +2624,11 @@
     ],
     "topics": [],
     "score": 7.5615,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3-3",
+    "published": "2024-04-06",
+    "downloads": 10424,
+    "revdeps": 10
   },
   {
     "id": 6920,
@@ -2510,7 +2646,11 @@
       ["glpk"]
     ],
     "score": 7.5548,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.6-5.1",
+    "published": "2024-01-13",
+    "downloads": 12886,
+    "revdeps": 33
   },
   {
     "id": 7705,
@@ -2542,7 +2682,11 @@
     ],
     "topics": [],
     "score": 7.4559,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "0.4-2",
+    "published": "2023-11-26",
+    "downloads": 33020,
+    "revdeps": 2
   },
   {
     "id": 18229,
@@ -2559,7 +2703,11 @@
     ],
     "topics": [],
     "score": 7.3487,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.9-6",
+    "published": "2026-01-19",
+    "downloads": 20546,
+    "revdeps": 4
   },
   {
     "id": 17452,
@@ -2592,7 +2740,11 @@
     ],
     "topics": [],
     "score": 7.3434,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-2",
+    "published": "2025-05-22",
+    "downloads": 13135,
+    "revdeps": 9
   },
   {
     "id": 14127,
@@ -2673,7 +2825,11 @@
     ],
     "topics": [],
     "score": 7.1573,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "4032.84",
+    "published": "2023-12-21",
+    "downloads": 1324,
+    "revdeps": 3
   },
   {
     "id": 20928,
@@ -2714,7 +2870,11 @@
       ["infrastructure"]
     ],
     "score": 7.1342,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.2.12",
+    "published": "2026-09-24",
+    "downloads": 2421,
+    "revdeps": 14
   },
   {
     "id": 14137,
@@ -3105,7 +3265,11 @@
     ],
     "topics": [],
     "score": 6.7599,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "4023.84",
+    "published": "2023-04-25",
+    "downloads": 2771,
+    "revdeps": 2
   },
   {
     "id": 16126,
@@ -3132,7 +3296,11 @@
     ],
     "topics": [],
     "score": 6.7124,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.9-7",
+    "published": "2023-03-09",
+    "downloads": 1955,
+    "revdeps": 3
   },
   {
     "id": 29123,
@@ -3212,7 +3380,11 @@
     ],
     "topics": [],
     "score": 6.6547,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.6-70",
+    "published": "2020-10-11",
+    "downloads": 2149,
+    "revdeps": 9
   },
   {
     "id": 5598,
@@ -3269,7 +3441,11 @@
     ],
     "topics": [],
     "score": 6.5297,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-12",
+    "published": "2026-09-18",
+    "downloads": 1115,
+    "revdeps": 3
   },
   {
     "id": 7709,
@@ -3284,7 +3460,11 @@
     ],
     "topics": [],
     "score": 6.5127,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-6",
+    "published": "2024-01-26",
+    "downloads": 1691,
+    "revdeps": 0
   },
   {
     "id": 15888,
@@ -3303,7 +3483,11 @@
     ],
     "topics": [],
     "score": 6.468,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2-7",
+    "published": "2026-08-21",
+    "downloads": 946,
+    "revdeps": 2
   },
   {
     "id": 748,
@@ -3339,7 +3523,11 @@
     ],
     "topics": [],
     "score": 6.4668,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7-1",
+    "published": "2026-09-28",
+    "downloads": 7227,
+    "revdeps": 12
   },
   {
     "id": 6308,
@@ -3433,7 +3621,11 @@
     ],
     "topics": [],
     "score": 6.3866,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "5.0.0",
+    "published": "2024-09-30",
+    "downloads": 1618,
+    "revdeps": 1
   },
   {
     "id": 12966,
@@ -3617,7 +3809,11 @@
     ],
     "topics": [],
     "score": 6.2411,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.9.7",
+    "published": "2025-01-14",
+    "downloads": 1806,
+    "revdeps": 5
   },
   {
     "id": 7708,
@@ -3632,7 +3828,11 @@
     ],
     "topics": [],
     "score": 6.1761,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0-7",
+    "published": "2024-01-25",
+    "downloads": 2477,
+    "revdeps": 0
   },
   {
     "id": 12965,
@@ -3706,7 +3906,11 @@
     ],
     "topics": [],
     "score": 6.1711,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.9.6",
+    "published": "2025-01-13",
+    "downloads": 2842,
+    "revdeps": 10
   },
   {
     "id": 1389,
@@ -3752,7 +3956,11 @@
       ["multiplecomparisons"]
     ],
     "score": 6.1638,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.3.6",
+    "published": "2026-09-24",
+    "downloads": 590,
+    "revdeps": 2
   },
   {
     "id": 27952,
@@ -3789,7 +3997,11 @@
     ],
     "topics": [],
     "score": 6.1399,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.4.3",
+    "published": "2020-09-08",
+    "downloads": 2835,
+    "revdeps": 1
   },
   {
     "id": 8203,
@@ -3817,7 +4029,11 @@
     ],
     "topics": [],
     "score": 6.0748,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.2.6",
+    "published": "2026-09-25",
+    "downloads": 904,
+    "revdeps": 1
   },
   {
     "id": 3204,
@@ -3837,7 +4053,11 @@
     ],
     "topics": [],
     "score": 5.9972,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-0",
+    "published": "2025-08-28",
+    "downloads": 932,
+    "revdeps": 1
   },
   {
     "id": 25221,
@@ -3854,7 +4074,11 @@
     ],
     "topics": [],
     "score": 5.8284,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2024.2-1",
+    "published": "2024-02-18",
+    "downloads": 2817,
+    "revdeps": 4
   },
   {
     "id": 14117,
@@ -3935,7 +4159,11 @@
     ],
     "topics": [],
     "score": 5.7556,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "4023.85",
+    "published": "2023-04-24",
+    "downloads": 2562,
+    "revdeps": 1
   },
   {
     "id": 18399,
@@ -3953,7 +4181,11 @@
     ],
     "topics": [],
     "score": 5.7349,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-12",
+    "published": "2024-07-30",
+    "downloads": 2113,
+    "revdeps": 4
   },
   {
     "id": 16127,
@@ -3980,7 +4212,11 @@
     ],
     "topics": [],
     "score": 5.6792,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3-3",
+    "published": "2024-07-30",
+    "downloads": 3088,
+    "revdeps": 10
   },
   {
     "id": 6096,
@@ -4014,7 +4250,11 @@
     ],
     "topics": [],
     "score": 5.6208,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.8-10",
+    "published": "2025-10-21",
+    "downloads": 686,
+    "revdeps": 0
   },
   {
     "id": 11913,
@@ -4030,7 +4270,11 @@
     ],
     "topics": [],
     "score": 5.5441,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.6-1",
+    "published": "2026-06-09",
+    "downloads": 1085,
+    "revdeps": 2
   },
   {
     "id": 18576,
@@ -4075,7 +4319,11 @@
     ],
     "topics": [],
     "score": 5.5376,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.12",
+    "published": "2025-05-06",
+    "downloads": 4587,
+    "revdeps": 3
   },
   {
     "id": 6447,
@@ -4088,7 +4336,11 @@
     "exports": [],
     "topics": [],
     "score": 5.4827,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-0",
+    "published": "2020-08-30",
+    "downloads": 3499,
+    "revdeps": 4
   },
   {
     "id": 7801,
@@ -4240,7 +4492,11 @@
     ],
     "topics": [],
     "score": 5.444,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.8.11",
+    "published": "2021-01-07",
+    "downloads": 785,
+    "revdeps": 0
   },
   {
     "id": 28357,
@@ -4265,7 +4521,11 @@
     ],
     "topics": [],
     "score": 5.4249,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-2",
+    "published": "2025-05-09",
+    "downloads": 2733,
+    "revdeps": 9
   },
   {
     "id": 28872,
@@ -4311,7 +4571,11 @@
       ["openmp"]
     ],
     "score": 5.4176,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2-9",
+    "published": "2025-08-18",
+    "downloads": 1130,
+    "revdeps": 4
   },
   {
     "id": 9466,
@@ -4351,7 +4615,11 @@
     ],
     "topics": [],
     "score": 5.412,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-2",
+    "published": "2026-07-24",
+    "downloads": 5220,
+    "revdeps": 4
   },
   {
     "id": 20929,
@@ -4364,7 +4632,11 @@
     "exports": [],
     "topics": [],
     "score": 5.3084,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.1.7",
+    "published": "2026-09-24",
+    "downloads": 1839,
+    "revdeps": 2
   },
   {
     "id": 22829,
@@ -4423,7 +4695,11 @@
     ],
     "topics": [],
     "score": 5.2481,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "0.3-5",
+    "published": "2023-07-02",
+    "downloads": 1575,
+    "revdeps": 3
   },
   {
     "id": 14139,
@@ -4460,7 +4736,11 @@
     ],
     "topics": [],
     "score": 5.1611,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "4021.83",
+    "published": "2022-08-11",
+    "downloads": 820,
+    "revdeps": 0
   },
   {
     "id": 1860,
@@ -4730,7 +5010,11 @@
     ],
     "topics": [],
     "score": 5.1456,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.6-2",
+    "published": "2026-09-06",
+    "downloads": 1777,
+    "revdeps": 2
   },
   {
     "id": 18456,
@@ -4746,7 +5030,11 @@
     ],
     "topics": [],
     "score": 5.1361,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-1",
+    "published": "2025-07-09",
+    "downloads": 616,
+    "revdeps": 2
   },
   {
     "id": 6632,
@@ -4787,7 +5075,11 @@
     ],
     "topics": [],
     "score": 5.1308,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.5",
+    "published": "2025-01-14",
+    "downloads": 1674,
+    "revdeps": 6
   },
   {
     "id": 7085,
@@ -4804,7 +5096,11 @@
       ["coinor-symphony"]
     ],
     "score": 5.0454,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1-33",
+    "published": "2021-12-28",
+    "downloads": 2974,
+    "revdeps": 5
   },
   {
     "id": 15419,
@@ -4850,7 +5146,11 @@
       ["openblas"]
     ],
     "score": 5.0366,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.2.0",
+    "published": "2026-09-10",
+    "downloads": 899,
+    "revdeps": 0
   },
   {
     "id": 8546,
@@ -4883,7 +5183,11 @@
       ["cpp"]
     ],
     "score": 4.9877,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.3.2",
+    "published": "2025-09-19",
+    "downloads": 852,
+    "revdeps": 2
   },
   {
     "id": 5901,
@@ -4932,7 +5236,11 @@
       ["preprocessing"]
     ],
     "score": 4.9542,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.1.10",
+    "published": "2026-09-24",
+    "downloads": 580,
+    "revdeps": 0
   },
   {
     "id": 2972,
@@ -4997,7 +5305,11 @@
     ],
     "topics": [],
     "score": 4.9031,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "0.99-6",
+    "published": "2024-10-17",
+    "downloads": 555,
+    "revdeps": 0
   },
   {
     "id": 24157,
@@ -5021,7 +5333,11 @@
     ],
     "topics": [],
     "score": 4.8426,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2-8",
+    "published": "2026-02-23",
+    "downloads": 704,
+    "revdeps": 2
   },
   {
     "id": 9087,
@@ -5073,7 +5389,11 @@
     ],
     "topics": [],
     "score": 4.7782,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.42.21",
+    "published": "2026-07-12",
+    "downloads": 774,
+    "revdeps": 0
   },
   {
     "id": 6996,
@@ -5201,7 +5521,11 @@
     ],
     "topics": [],
     "score": 4.6885,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.7",
+    "published": "2025-01-14",
+    "downloads": 1605,
+    "revdeps": 3
   },
   {
     "id": 11845,
@@ -5216,7 +5540,11 @@
     ],
     "topics": [],
     "score": 4.5563,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "1.0-3",
+    "published": "2024-09-22",
+    "downloads": 587,
+    "revdeps": 2
   },
   {
     "id": 6414,
@@ -5249,7 +5577,11 @@
       ["openjdk"]
     ],
     "score": 4.4771,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-4",
+    "published": "2017-06-10",
+    "downloads": 551,
+    "revdeps": 1
   },
   {
     "id": 26599,
@@ -5313,7 +5645,11 @@
       ["openjdk"]
     ],
     "score": 4.1761,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "1.9-1",
+    "published": "2025-04-28",
+    "downloads": 555,
+    "revdeps": 0
   },
   {
     "id": 8301,
@@ -5351,7 +5687,11 @@
     ],
     "topics": [],
     "score": 4.1106,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.8",
+    "published": "2022-09-01",
+    "downloads": 562,
+    "revdeps": 1
   },
   {
     "id": 27918,
@@ -5367,7 +5707,11 @@
     ],
     "topics": [],
     "score": 4.1048,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4-3",
+    "published": "2025-01-29",
+    "downloads": 2300,
+    "revdeps": 0
   },
   {
     "id": 5162,
@@ -5402,7 +5746,11 @@
     ],
     "topics": [],
     "score": 4.1004,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "0.3-2",
+    "published": "2025-03-28",
+    "downloads": 523,
+    "revdeps": 0
   },
   {
     "id": 1491,
@@ -5418,7 +5766,11 @@
     ],
     "topics": [],
     "score": 4.0792,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-0",
+    "published": "2024-03-23",
+    "downloads": 887,
+    "revdeps": 3
   },
   {
     "id": 14915,
@@ -5443,7 +5795,11 @@
       ["fortran"]
     ],
     "score": 3.9868,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-8",
+    "published": "2020-04-17",
+    "downloads": 1603,
+    "revdeps": 1
   },
   {
     "id": 21945,
@@ -5572,7 +5928,11 @@
     ],
     "topics": [],
     "score": 3.9243,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3",
+    "published": "2025-08-28",
+    "downloads": 496,
+    "revdeps": 0
   },
   {
     "id": 2562,
@@ -5606,7 +5966,11 @@
     ],
     "topics": [],
     "score": 3.9031,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-9",
+    "published": "2022-11-08",
+    "downloads": 561,
+    "revdeps": 0
   },
   {
     "id": 20079,
@@ -5624,7 +5988,11 @@
     ],
     "topics": [],
     "score": 3.8293,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1-12",
+    "published": "2026-09-30",
+    "downloads": 724,
+    "revdeps": 0
   },
   {
     "id": 27786,
@@ -5661,7 +6029,11 @@
       ["openmp"]
     ],
     "score": 3.7919,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.8",
+    "published": "2025-09-08",
+    "downloads": 1228,
+    "revdeps": 0
   },
   {
     "id": 7001,
@@ -5700,7 +6072,11 @@
     ],
     "topics": [],
     "score": 3.7897,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.3",
+    "published": "2025-01-15",
+    "downloads": 1683,
+    "revdeps": 0
   },
   {
     "id": 6459,
@@ -5713,7 +6089,11 @@
     "exports": [],
     "topics": [],
     "score": 3.7719,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-0",
+    "published": "2020-08-31",
+    "downloads": 1386,
+    "revdeps": 1
   },
   {
     "id": 12036,
@@ -5735,7 +6115,11 @@
       ["repository"]
     ],
     "score": 3.716,
-    "stars": 26
+    "stars": 26,
+    "cran_version": "1.0.3",
+    "published": "2024-04-24",
+    "downloads": 886,
+    "revdeps": 0
   },
   {
     "id": 12968,
@@ -5793,7 +6177,11 @@
     ],
     "topics": [],
     "score": 3.6812,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.8.5",
+    "published": "2025-01-13",
+    "downloads": 719,
+    "revdeps": 3
   },
   {
     "id": 12963,
@@ -5806,7 +6194,11 @@
     "exports": [],
     "topics": [],
     "score": 3.6021,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.8.5",
+    "published": "2025-01-14",
+    "downloads": 799,
+    "revdeps": 0
   },
   {
     "id": 19791,
@@ -5835,7 +6227,11 @@
       ["fortran"]
     ],
     "score": 3.5911,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.43.2.1",
+    "published": "2023-07-05",
+    "downloads": 567,
+    "revdeps": 1
   },
   {
     "id": 25764,
@@ -5916,7 +6312,11 @@
     ],
     "topics": [],
     "score": 3.5563,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "1.26-0",
+    "published": "2026-11-01",
+    "downloads": 661,
+    "revdeps": 2
   },
   {
     "id": 2326,
@@ -5939,7 +6339,11 @@
       ["openmp"]
     ],
     "score": 3.5315,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.5",
+    "published": "2021-11-30",
+    "downloads": 745,
+    "revdeps": 0
   },
   {
     "id": 27297,
@@ -5991,7 +6395,11 @@
     ],
     "topics": [],
     "score": 3.4771,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2015.12-1.1",
+    "published": "2019-05-30",
+    "downloads": 660,
+    "revdeps": 1
   },
   {
     "id": 12964,
@@ -6036,7 +6444,11 @@
     ],
     "topics": [],
     "score": 3.3802,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.8.4",
+    "published": "2025-01-13",
+    "downloads": 630,
+    "revdeps": 1
   },
   {
     "id": 18327,
@@ -6159,7 +6571,11 @@
       ["openjdk"]
     ],
     "score": 3.3345,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.1.1",
+    "published": "2024-12-21",
+    "downloads": 768,
+    "revdeps": 2
   },
   {
     "id": 10754,
@@ -6184,7 +6600,11 @@
     ],
     "topics": [],
     "score": 3.3222,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.9",
+    "published": "2023-10-07",
+    "downloads": 589,
+    "revdeps": 0
   },
   {
     "id": 6473,
@@ -6262,7 +6682,11 @@
     ],
     "topics": [],
     "score": 3.3192,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3.5",
+    "published": "2025-01-15",
+    "downloads": 1532,
+    "revdeps": 1
   },
   {
     "id": 25665,
@@ -6301,7 +6725,11 @@
     ],
     "topics": [],
     "score": 3.2148,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.3-3",
+    "published": "2016-10-18",
+    "downloads": 507,
+    "revdeps": 0
   },
   {
     "id": 6998,
@@ -6388,7 +6816,11 @@
     ],
     "topics": [],
     "score": 3.1931,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3.2",
+    "published": "2025-01-15",
+    "downloads": 564,
+    "revdeps": 0
   },
   {
     "id": 6030,
@@ -6401,7 +6833,11 @@
     "exports": [],
     "topics": [],
     "score": 3.1019,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3",
+    "published": "2013-07-16",
+    "downloads": 1635,
+    "revdeps": 0
   },
   {
     "id": 11829,
@@ -6414,7 +6850,11 @@
     "exports": [],
     "topics": [],
     "score": 3.0792,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0-2",
+    "published": "2024-03-05",
+    "downloads": 693,
+    "revdeps": 0
   },
   {
     "id": 6997,
@@ -6427,7 +6867,11 @@
     "exports": [],
     "topics": [],
     "score": 3.0792,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.2",
+    "published": "2025-01-15",
+    "downloads": 546,
+    "revdeps": 1
   },
   {
     "id": 9509,
@@ -6443,7 +6887,11 @@
     ],
     "topics": [],
     "score": 3.0792,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-7",
+    "published": "2025-05-22",
+    "downloads": 834,
+    "revdeps": 1
   },
   {
     "id": 12969,
@@ -6474,7 +6922,11 @@
     ],
     "topics": [],
     "score": 3.0792,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.8.3",
+    "published": "2025-01-13",
+    "downloads": 721,
+    "revdeps": 1
   },
   {
     "id": 12970,
@@ -6492,7 +6944,11 @@
     ],
     "topics": [],
     "score": 3.0792,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.9.2",
+    "published": "2025-01-13",
+    "downloads": 682,
+    "revdeps": 1
   },
   {
     "id": 1862,
@@ -6527,7 +6983,11 @@
     ],
     "topics": [],
     "score": 3.0569,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3-3",
+    "published": "2024-08-19",
+    "downloads": 1792,
+    "revdeps": 0
   },
   {
     "id": 19788,
@@ -6548,7 +7008,11 @@
     ],
     "topics": [],
     "score": 2.9542,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-23",
+    "published": "2022-04-01",
+    "downloads": 643,
+    "revdeps": 2
   },
   {
     "id": 22006,
@@ -6564,7 +7028,11 @@
     ],
     "topics": [],
     "score": 2.9031,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.8-6",
+    "published": "2026-09-04",
+    "downloads": 526,
+    "revdeps": 0
   },
   {
     "id": 16212,
@@ -6582,7 +7050,11 @@
     ],
     "topics": [],
     "score": 2.7782,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3-2",
+    "published": "2025-07-22",
+    "downloads": 531,
+    "revdeps": 1
   },
   {
     "id": 19939,
@@ -6610,7 +7082,11 @@
     ],
     "topics": [],
     "score": 2.7559,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1",
+    "published": "2026-07-30",
+    "downloads": 630,
+    "revdeps": 1
   },
   {
     "id": 9248,
@@ -6628,7 +7104,11 @@
     ],
     "topics": [],
     "score": 2.7324,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-5",
+    "published": "2025-05-22",
+    "downloads": 858,
+    "revdeps": 0
   },
   {
     "id": 11865,
@@ -6663,7 +7143,11 @@
     ],
     "topics": [],
     "score": 2.7324,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7",
+    "published": "2025-06-10",
+    "downloads": 615,
+    "revdeps": 0
   },
   {
     "id": 6439,
@@ -6681,7 +7165,11 @@
     ],
     "topics": [],
     "score": 2.699,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-0",
+    "published": "2020-08-29",
+    "downloads": 482,
+    "revdeps": 0
   },
   {
     "id": 12967,
@@ -6706,7 +7194,11 @@
     ],
     "topics": [],
     "score": 2.6021,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.8.3",
+    "published": "2025-01-13",
+    "downloads": 568,
+    "revdeps": 0
   },
   {
     "id": 6457,
@@ -6719,7 +7211,11 @@
     "exports": [],
     "topics": [],
     "score": 2.4916,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-1",
+    "published": "2023-07-12",
+    "downloads": 1057,
+    "revdeps": 1
   },
   {
     "id": 21586,
@@ -6862,7 +7358,11 @@
       ["openjdk"]
     ],
     "score": 2.2788,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.1.2",
+    "published": "2026-02-26",
+    "downloads": 534,
+    "revdeps": 0
   },
   {
     "id": 6449,
@@ -6875,7 +7375,11 @@
     "exports": [],
     "topics": [],
     "score": 2,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-0",
+    "published": "2020-09-01",
+    "downloads": 473,
+    "revdeps": 0
   },
   {
     "id": 2328,
@@ -6888,7 +7392,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.6",
+    "published": "2025-12-18",
+    "downloads": 769,
+    "revdeps": 1
   },
   {
     "id": 6444,
@@ -6901,7 +7409,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3-0",
+    "published": "2017-10-20",
+    "downloads": 115,
+    "revdeps": 0
   },
   {
     "id": 6721,
@@ -6914,7 +7426,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3-8",
+    "published": "2025-04-20",
+    "downloads": 496,
+    "revdeps": 1
   },
   {
     "id": 7110,
@@ -6927,7 +7443,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.6-5",
+    "published": "2022-10-21",
+    "downloads": 1741,
+    "revdeps": 1
   },
   {
     "id": 11473,
@@ -6940,7 +7460,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3-9-1",
+    "published": "2025-07-02",
+    "downloads": 7786,
+    "revdeps": 12
   },
   {
     "id": 11827,
@@ -6953,7 +7477,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.12-1",
+    "published": "2024-09-22",
+    "downloads": 635,
+    "revdeps": 0
   },
   {
     "id": 20065,
@@ -6966,7 +7494,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1-12",
+    "published": "2024-03-24",
+    "downloads": 512,
+    "revdeps": 0
   },
   {
     "id": 21926,
@@ -6979,7 +7511,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.6",
+    "published": "2026-09-24",
+    "downloads": 523,
+    "revdeps": 0
   },
   {
     "id": 25582,
@@ -6992,6 +7528,10 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4-1-1",
+    "published": "2025-12-03",
+    "downloads": 447,
+    "revdeps": 0
   }
 ]

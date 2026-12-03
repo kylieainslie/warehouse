@@ -123,7 +123,11 @@
     "stars": 34,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "epiparameter Classes and Helper Functions for Working with Epidemiological\nParameters Classes and helper functions for loading, extracting,\nconverting, manipulating, plotting and aggregating\nepidemiological parameters for infectious diseases.\nEpidemiological parameters extracted from the literature are\nloaded from the 'epiparameterDB' R package. as_epiparameter assert_epiparameter calc_disc_dist_quantile cdf convert_params_to_summary_stats convert_summary_stats_to_params create_citation create_metadata create_method_assess create_prob_distribution create_region create_summary_stats create_uncertainty discretise discretize epidist_db epiparameter epiparameter_db extract_param generate get_citation get_parameters is_continuous is_epiparameter is_epiparameter_params is_parameterised is_parameterized is_truncated parameter_tbl test_epiparameter data-access data-package epidemiology epiverse probability-distribution"
+    "search_text": "epiparameter Classes and Helper Functions for Working with Epidemiological\nParameters Classes and helper functions for loading, extracting,\nconverting, manipulating, plotting and aggregating\nepidemiological parameters for infectious diseases.\nEpidemiological parameters extracted from the literature are\nloaded from the 'epiparameterDB' R package. as_epiparameter assert_epiparameter calc_disc_dist_quantile cdf convert_params_to_summary_stats convert_summary_stats_to_params create_citation create_metadata create_method_assess create_prob_distribution create_region create_summary_stats create_uncertainty discretise discretize epidist_db epiparameter epiparameter_db extract_param generate get_citation get_parameters is_continuous is_epiparameter is_epiparameter_params is_parameterised is_parameterized is_truncated parameter_tbl test_epiparameter data-access data-package epidemiology epiverse probability-distribution",
+    "cran_version": "0.4.1",
+    "published": "2025-01-24",
+    "downloads": 623,
+    "revdeps": 1
   },
   {
     "id": 761,
@@ -204,7 +208,11 @@
     "stars": 10,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "linelist Tagging and Validating Epidemiological Data Provides tools to help storing and handling case line list\ndata. The 'linelist' class adds a tagging system to classical\n'data.frame' objects to identify key epidemiological data such\nas dates of symptom onset, epidemiological case definition,\nage, gender or disease outcome. Once tagged, these variables\ncan be seamlessly used in downstream analyses, making data\npipelines more robust and reliable. get_lost_tags_action has_tag lost_tags_action make_linelist set_tags tags tags_defaults tags_df tags_names tags_types validate_linelist validate_tags validate_types data data-structures epidemiology epiverse outbreaks sdg-3 structured-data"
+    "search_text": "linelist Tagging and Validating Epidemiological Data Provides tools to help storing and handling case line list\ndata. The 'linelist' class adds a tagging system to classical\n'data.frame' objects to identify key epidemiological data such\nas dates of symptom onset, epidemiological case definition,\nage, gender or disease outcome. Once tagged, these variables\ncan be seamlessly used in downstream analyses, making data\npipelines more robust and reliable. get_lost_tags_action has_tag lost_tags_action make_linelist set_tags tags tags_defaults tags_df tags_names tags_types validate_linelist validate_tags validate_types data data-structures epidemiology epiverse outbreaks sdg-3 structured-data",
+    "cran_version": "2.0.1",
+    "published": "2025-06-25",
+    "downloads": 1121,
+    "revdeps": 2
   },
   {
     "id": 356,
@@ -264,7 +272,11 @@
     "stars": 15,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "cfr Estimate Disease Severity and Case Ascertainment Estimate the severity of a disease and ascertainment of\ncases, as discussed in Nishiura et al. (2009)\n<doi:10.1371/journal.pone.0006852>. cfr_rolling cfr_static cfr_time_varying estimate_ascertainment estimate_outcomes prepare_data case-fatality-rate epidemic-modelling epidemiology epiverse health-outcomes outbreak-analysis sdg-3"
+    "search_text": "cfr Estimate Disease Severity and Case Ascertainment Estimate the severity of a disease and ascertainment of\ncases, as discussed in Nishiura et al. (2009)\n<doi:10.1371/journal.pone.0006852>. cfr_rolling cfr_static cfr_time_varying estimate_ascertainment estimate_outcomes prepare_data case-fatality-rate epidemic-modelling epidemiology epiverse health-outcomes outbreak-analysis sdg-3",
+    "cran_version": "0.2.0",
+    "published": "2025-02-21",
+    "downloads": 559,
+    "revdeps": 0
   },
   {
     "id": 1228,
@@ -318,7 +330,11 @@
     "stars": 10,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "simulist Simulate Disease Outbreak Line List and Contacts Data Tools to simulate realistic raw case data for an epidemic\nin the form of line lists and contacts using a branching\nprocess. Simulated outbreaks are parameterised with\nepidemiological parameters and can have age-structured\npopulations, age-stratified hospitalisation and death risk and\ntime-varying case fatality risk. censor_linelist create_config messy_linelist sim_contacts sim_linelist sim_outbreak truncate_linelist epidemiology epiverse linelist outbreaks"
+    "search_text": "simulist Simulate Disease Outbreak Line List and Contacts Data Tools to simulate realistic raw case data for an epidemic\nin the form of line lists and contacts using a branching\nprocess. Simulated outbreaks are parameterised with\nepidemiological parameters and can have age-structured\npopulations, age-stratified hospitalisation and death risk and\ntime-varying case fatality risk. censor_linelist create_config messy_linelist sim_contacts sim_linelist sim_outbreak truncate_linelist epidemiology epiverse linelist outbreaks",
+    "cran_version": "0.7.0",
+    "published": "2026-02-06",
+    "downloads": 473,
+    "revdeps": 0
   },
   {
     "id": 1072,
@@ -399,7 +415,11 @@
     "stars": 6,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "readepi Read Data from Relational Database Management Systems and Health\nInformation Systems Import Data from Relational Database Management Systems\n(RDBMS) and Health Information Systems ('HIS'). The current\nversion of the package supports importing data from RDBMS\nincluding 'MS SQL', 'MySQL', 'PostGRESQL', and 'SQLite', as\nwell as from two HIS platforms: 'DHIS2' and 'SORMAS'. dhis2_login get_api_version get_data_elements get_organisation_units get_program_org_units get_program_stages get_programs get_tracked_entities login read_dhis2 read_rdbms read_sormas show_tables sormas_get_api_specification sormas_get_data_dictionary sormas_get_diseases data-import epidemiology epiverse health-information-systems"
+    "search_text": "readepi Read Data from Relational Database Management Systems and Health\nInformation Systems Import Data from Relational Database Management Systems\n(RDBMS) and Health Information Systems ('HIS'). The current\nversion of the package supports importing data from RDBMS\nincluding 'MS SQL', 'MySQL', 'PostGRESQL', and 'SQLite', as\nwell as from two HIS platforms: 'DHIS2' and 'SORMAS'. dhis2_login get_api_version get_data_elements get_organisation_units get_program_org_units get_program_stages get_programs get_tracked_entities login read_dhis2 read_rdbms read_sormas show_tables sormas_get_api_specification sormas_get_data_dictionary sormas_get_diseases data-import epidemiology epiverse health-information-systems",
+    "cran_version": "1.0.6",
+    "published": "2026-04-23",
+    "downloads": 531,
+    "revdeps": 0
   },
   {
     "id": 1231,
@@ -666,7 +686,11 @@
     "stars": 15,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "finalsize Calculate the Final Size of an Epidemic Calculate the final size of a\nsusceptible-infectious-recovered epidemic in a population with\ndemographic variation in contact patterns and susceptibility to\ndisease, as discussed in Miller (2012)\n<doi:10.1007/s11538-012-9749-6>. final_size lambda_to_r0 r_eff r0_to_lambda epidemic-modelling epidemiology epiverse outbreak-analysis rcpp sdg-3 cpp"
+    "search_text": "finalsize Calculate the Final Size of an Epidemic Calculate the final size of a\nsusceptible-infectious-recovered epidemic in a population with\ndemographic variation in contact patterns and susceptibility to\ndisease, as discussed in Miller (2012)\n<doi:10.1007/s11538-012-9749-6>. final_size lambda_to_r0 r_eff r0_to_lambda epidemic-modelling epidemiology epiverse outbreak-analysis rcpp sdg-3 cpp",
+    "cran_version": "0.2.1",
+    "published": "2024-04-09",
+    "downloads": 649,
+    "revdeps": 0
   },
   {
     "id": 526,
@@ -732,7 +756,11 @@
     "stars": 8,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "epichains Simulating and Analysing Transmission Chain Statistics Using\nBranching Process Models Provides methods to simulate and analyse the size and\nlength of branching processes with an arbitrary offspring\ndistribution. These can be used, for example, to analyse the\ndistribution of chain sizes or length of infectious disease\noutbreaks, as discussed in Farrington et al. (2003)\n<doi:10.1093/biostatistics/4.2.279>. dborel likelihood rborel rgborel simulate_chain_stats simulate_chains branching-processes epidemic-dynamics epidemic-modelling epidemic-simulations epidemiology epidemiology-models outbreak-simulator transmission-chain transmission-chain-reconstruction"
+    "search_text": "epichains Simulating and Analysing Transmission Chain Statistics Using\nBranching Process Models Provides methods to simulate and analyse the size and\nlength of branching processes with an arbitrary offspring\ndistribution. These can be used, for example, to analyse the\ndistribution of chain sizes or length of infectious disease\noutbreaks, as discussed in Farrington et al. (2003)\n<doi:10.1093/biostatistics/4.2.279>. dborel likelihood rborel rgborel simulate_chain_stats simulate_chains branching-processes epidemic-dynamics epidemic-modelling epidemic-simulations epidemiology epidemiology-models outbreak-simulator transmission-chain transmission-chain-reconstruction",
+    "cran_version": "0.1.1",
+    "published": "2024-10-14",
+    "downloads": 494,
+    "revdeps": 0
   },
   {
     "id": 372,
@@ -825,7 +853,11 @@
     "stars": 10,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "cleanepi Clean and Standardize Epidemiological Data Cleaning and standardizing tabular data package, tailored\nspecifically for curating epidemiological data. It streamlines\nvarious data cleaning tasks that are typically expected when\nworking with datasets in epidemiology. It returns the processed\ndata in the same format, and generates a comprehensive report\ndetailing the outcomes of each cleaning task. %>% add_to_dictionary add_to_report check_date_sequence check_subject_ids clean_data clean_using_dictionary convert_numeric_to_date convert_to_numeric correct_misspelled_values correct_subject_ids find_duplicates get_default_params print_report remove_constants remove_duplicates replace_missing_values scan_data standardize_column_names standardize_dates timespan data-cleaning epidemiology epiverse"
+    "search_text": "cleanepi Clean and Standardize Epidemiological Data Cleaning and standardizing tabular data package, tailored\nspecifically for curating epidemiological data. It streamlines\nvarious data cleaning tasks that are typically expected when\nworking with datasets in epidemiology. It returns the processed\ndata in the same format, and generates a comprehensive report\ndetailing the outcomes of each cleaning task. %>% add_to_dictionary add_to_report check_date_sequence check_subject_ids clean_data clean_using_dictionary convert_numeric_to_date convert_to_numeric correct_misspelled_values correct_subject_ids find_duplicates get_default_params print_report remove_constants remove_duplicates replace_missing_values scan_data standardize_column_names standardize_dates timespan data-cleaning epidemiology epiverse",
+    "cran_version": "1.1.2",
+    "published": "2025-10-29",
+    "downloads": 588,
+    "revdeps": 0
   },
   {
     "id": 528,
@@ -981,7 +1013,11 @@
     "stars": 16,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "vaccineff Estimate Vaccine Effectiveness Based on Different Study Designs Provides tools for estimating vaccine effectiveness and\nrelated metrics. The 'vaccineff_data' class manages key\nfeatures for preparing, visualizing, and organizing cohort\ndata, as well as estimating vaccine effectiveness. The results\nand model performance are assessed using the 'vaccineff' class. estimate_vaccineff get_age_group make_vaccineff_data epidemiology epiverse vaccine-effectiveness"
+    "search_text": "vaccineff Estimate Vaccine Effectiveness Based on Different Study Designs Provides tools for estimating vaccine effectiveness and\nrelated metrics. The 'vaccineff_data' class manages key\nfeatures for preparing, visualizing, and organizing cohort\ndata, as well as estimating vaccine effectiveness. The results\nand model performance are assessed using the 'vaccineff' class. estimate_vaccineff get_age_group make_vaccineff_data epidemiology epiverse vaccine-effectiveness",
+    "cran_version": "1.0.4",
+    "published": "2026-10-21",
+    "downloads": 841,
+    "revdeps": 0
   },
   {
     "id": 1282,
@@ -1047,7 +1083,11 @@
     "stars": 5,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "superspreading Understand Individual-Level Variation in Infectious Disease\nTransmission Estimate and understand individual-level variation in\ntransmission. Implements density and cumulative compound\nPoisson discrete distribution functions (Kremer et al. (2021)\n<doi:10.1038/s41598-021-93578-x>), as well as functions to\ncalculate infectious disease outbreak statistics given\nepidemiological parameters on individual-level transmission;\nincluding the probability of an outbreak becoming an\nepidemic/extinct (Kucharski et al. (2020)\n<doi:10.1016/S1473-3099(20)30144-4>), or the cluster size\nstatistics, e.g. what proportion of cases cause X\\% of\ntransmission (Lloyd-Smith et al. (2005)\n<doi:10.1038/nature04153>). calc_network_R dpoislnorm dpoisweibull ic_tbl ppoislnorm ppoisweibull probability_contain probability_emergence probability_epidemic probability_extinct proportion_cluster_size proportion_transmission disease-transmission epidemiology epiverse"
+    "search_text": "superspreading Understand Individual-Level Variation in Infectious Disease\nTransmission Estimate and understand individual-level variation in\ntransmission. Implements density and cumulative compound\nPoisson discrete distribution functions (Kremer et al. (2021)\n<doi:10.1038/s41598-021-93578-x>), as well as functions to\ncalculate infectious disease outbreak statistics given\nepidemiological parameters on individual-level transmission;\nincluding the probability of an outbreak becoming an\nepidemic/extinct (Kucharski et al. (2020)\n<doi:10.1016/S1473-3099(20)30144-4>), or the cluster size\nstatistics, e.g. what proportion of cases cause X\\% of\ntransmission (Lloyd-Smith et al. (2005)\n<doi:10.1038/nature04153>). calc_network_R dpoislnorm dpoisweibull ic_tbl ppoislnorm ppoisweibull probability_contain probability_emergence probability_epidemic probability_extinct proportion_cluster_size proportion_transmission disease-transmission epidemiology epiverse",
+    "cran_version": "0.4.0",
+    "published": "2025-07-15",
+    "downloads": 463,
+    "revdeps": 0
   },
   {
     "id": 21,
@@ -1143,7 +1183,11 @@
     "stars": 11,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "ColOpenData Download Colombian Demographic, Climate and Geospatial Data Downloads wrangled Colombian socioeconomic,\ngeospatial,population and climate data from DANE\n<https://www.dane.gov.co/> (National Administrative Department\nof Statistics) and IDEAM <https://ideam.gov.co> (Institute of\nHydrology, Meteorology and Environmental Studies). It solves\nthe problem of Colombian data being issued in different web\npages and sources by using functions that allow the user to\nselect the desired database and download it without having to\ndo the exhausting acquisition process. aggregate_climate code_to_name_dep code_to_name_mun divipola_table download_climate download_climate_geom download_climate_stations download_demographic download_geospatial download_pop_projections geospatial_dictionary get_climate_tags list_datasets look_up merge_geo_demographic name_to_code_dep name_to_code_mun name_to_standard_dep name_to_standard_mun stations_in_roi climate colombia data-package demographics maps"
+    "search_text": "ColOpenData Download Colombian Demographic, Climate and Geospatial Data Downloads wrangled Colombian socioeconomic,\ngeospatial,population and climate data from DANE\n<https://www.dane.gov.co/> (National Administrative Department\nof Statistics) and IDEAM <https://ideam.gov.co> (Institute of\nHydrology, Meteorology and Environmental Studies). It solves\nthe problem of Colombian data being issued in different web\npages and sources by using functions that allow the user to\nselect the desired database and download it without having to\ndo the exhausting acquisition process. aggregate_climate code_to_name_dep code_to_name_mun divipola_table download_climate download_climate_geom download_climate_stations download_demographic download_geospatial download_pop_projections geospatial_dictionary get_climate_tags list_datasets look_up merge_geo_demographic name_to_code_dep name_to_code_mun name_to_standard_dep name_to_standard_mun stations_in_roi climate colombia data-package demographics maps",
+    "cran_version": "1.0.0",
+    "published": "2025-03-06",
+    "downloads": 548,
+    "revdeps": 0
   },
   {
     "id": 524,
@@ -1221,7 +1265,11 @@
     "stars": 13,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "epiCo Statistical and Viz Tools for Vector-Borne Diseases in Colombia Provides statistical and visualization tools for the\nanalysis of demographic indicators, and spatio-temporal\nbehavior and characterization of outbreaks of vector-borne\ndiseases (VBDs) in Colombia. It implements travel times\nestimated in Bravo-Vega C., Santos-Vega M., & Cordovez J.M.\n(2022), and the endemic channel method (Bortman, M.  (1999)\n<https://iris.paho.org/handle/10665.2/8562>). age_risk describe_ethnicity describe_occupation endemic_channel epi_calendar geometric_mean geometric_sd incidence_rate morans_index neighborhoods population_pyramid colombia decision-support demographics epiverse outbreak-analysis sdg-3 spatio-temporal-analysis vector-borne-diseases"
+    "search_text": "epiCo Statistical and Viz Tools for Vector-Borne Diseases in Colombia Provides statistical and visualization tools for the\nanalysis of demographic indicators, and spatio-temporal\nbehavior and characterization of outbreaks of vector-borne\ndiseases (VBDs) in Colombia. It implements travel times\nestimated in Bravo-Vega C., Santos-Vega M., & Cordovez J.M.\n(2022), and the endemic channel method (Bortman, M.  (1999)\n<https://iris.paho.org/handle/10665.2/8562>). age_risk describe_ethnicity describe_occupation endemic_channel epi_calendar geometric_mean geometric_sd incidence_rate morans_index neighborhoods population_pyramid colombia decision-support demographics epiverse outbreak-analysis sdg-3 spatio-temporal-analysis vector-borne-diseases",
+    "cran_version": "1.0.1",
+    "published": "2025-01-15",
+    "downloads": 494,
+    "revdeps": 0
   },
   {
     "id": 533,
@@ -1250,7 +1298,11 @@
     "stars": 2,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "epiparameterDB Database of Epidemiological Parameters A data package containing a database of epidemiological\nparameters. It stores the data for the 'epiparameter' R\npackage. Epidemiological parameter estimates are extracted from\nthe literature.  data-package epidemiology epiverse"
+    "search_text": "epiparameterDB Database of Epidemiological Parameters A data package containing a database of epidemiological\nparameters. It stores the data for the 'epiparameter' R\npackage. Epidemiological parameter estimates are extracted from\nthe literature.  data-package epidemiology epiverse",
+    "cran_version": "0.1.0",
+    "published": "2024-11-28",
+    "downloads": 566,
+    "revdeps": 1
   },
   {
     "id": 893,
@@ -1277,7 +1329,11 @@
     "stars": 4,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "numberize Convert Words to Numbers in Multiple Languages Converts written out numbers into their equivalent\nnumbers. Supports numbers written out in English, French, or\nSpanish. numberize r-programming"
+    "search_text": "numberize Convert Words to Numbers in Multiple Languages Converts written out numbers into their equivalent\nnumbers. Supports numbers written out in English, French, or\nSpanish. numberize r-programming",
+    "cran_version": "1.0.2",
+    "published": "2025-04-08",
+    "downloads": 556,
+    "revdeps": 1
   },
   {
     "id": 1369,
@@ -1319,6 +1375,10 @@
     "stars": 0,
     "primary_category": "epidemiology",
     "source_universe": "epiverse-trace",
-    "search_text": "serofoi  "
+    "search_text": "serofoi  ",
+    "cran_version": "1.0.3",
+    "published": "2025-03-31",
+    "downloads": 473,
+    "revdeps": 0
   }
 ]

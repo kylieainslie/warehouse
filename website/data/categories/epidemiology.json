@@ -10,7 +10,11 @@
     "exports": [],
     "topics": [],
     "score": 20.7009,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "9.0.2",
+    "published": "2026-03-18",
+    "downloads": 448519,
+    "revdeps": 184
   },
   {
     "id": 22474,
@@ -23,7 +27,11 @@
     "exports": [],
     "topics": [],
     "score": 16.1254,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.7",
+    "published": "2026-01-22",
+    "downloads": 9962,
+    "revdeps": 6
   },
   {
     "id": 14149,
@@ -36,7 +44,11 @@
     "exports": [],
     "topics": [],
     "score": 13.64,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.0",
+    "published": "2026-01-23",
+    "downloads": 10460,
+    "revdeps": 7
   },
   {
     "id": 13130,
@@ -74,7 +86,11 @@
       ["cpp"]
     ],
     "score": 13.615,
-    "stars": 51
+    "stars": 51,
+    "cran_version": "0.4.1",
+    "published": "2024-05-28",
+    "downloads": 58364,
+    "revdeps": 19
   },
   {
     "id": 2415,
@@ -182,7 +198,11 @@
       ["cpp"]
     ],
     "score": 12.4119,
-    "stars": 140
+    "stars": 140,
+    "cran_version": "1.9.0",
+    "published": "2026-06-16",
+    "downloads": 1043,
+    "revdeps": 0
   },
   {
     "id": 5476,
@@ -304,7 +324,11 @@
       ["forecasting"]
     ],
     "score": 11.7616,
-    "stars": 65
+    "stars": 65,
+    "cran_version": "2.3.0",
+    "published": "2026-09-27",
+    "downloads": 3052,
+    "revdeps": 1
   },
   {
     "id": 5496,
@@ -330,7 +354,11 @@
     "exports": [],
     "topics": [],
     "score": 11.4332,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.7.6",
+    "published": "2025-06-19",
+    "downloads": 1798,
+    "revdeps": 4
   },
   {
     "id": 16204,
@@ -343,7 +371,11 @@
     "exports": [],
     "topics": [],
     "score": 11.3716,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.11",
+    "published": "2026-10-20",
+    "downloads": 4359,
+    "revdeps": 5
   },
   {
     "id": 5511,
@@ -401,7 +433,11 @@
     ],
     "topics": [],
     "score": 10.8628,
-    "stars": 107
+    "stars": 107,
+    "cran_version": "2.2-5",
+    "published": "2025-06-27",
+    "downloads": 1696,
+    "revdeps": 4
   },
   {
     "id": 5484,
@@ -495,7 +531,11 @@
       ["infrastructure"]
     ],
     "score": 10.0315,
-    "stars": 107
+    "stars": 107,
+    "cran_version": "1.2.7",
+    "published": "2025-02-07",
+    "downloads": 948,
+    "revdeps": 1
   },
   {
     "id": 13779,
@@ -544,7 +584,11 @@
       ["probability-distribution"]
     ],
     "score": 9.913,
-    "stars": 39
+    "stars": 39,
+    "cran_version": "0.4.1",
+    "published": "2025-01-24",
+    "downloads": 623,
+    "revdeps": 1
   },
   {
     "id": 5515,
@@ -596,7 +640,11 @@
     "exports": [],
     "topics": [],
     "score": 9.763,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7.0",
+    "published": "2026-08-27",
+    "downloads": 805,
+    "revdeps": 0
   },
   {
     "id": 5498,
@@ -661,7 +709,11 @@
     "exports": [],
     "topics": [],
     "score": 9.3198,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.0",
+    "published": "2026-11-27",
+    "downloads": 2535,
+    "revdeps": 0
   },
   {
     "id": 25886,
@@ -709,7 +761,11 @@
     ],
     "topics": [],
     "score": 9.3155,
-    "stars": 44
+    "stars": 44,
+    "cran_version": "0.7.0",
+    "published": "2026-08-22",
+    "downloads": 970,
+    "revdeps": 1
   },
   {
     "id": 5507,
@@ -735,7 +791,11 @@
     "exports": [],
     "topics": [],
     "score": 9.2368,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.10.0",
+    "published": "2026-12-01",
+    "downloads": 708,
+    "revdeps": 0
   },
   {
     "id": 5472,
@@ -814,7 +874,11 @@
     ],
     "topics": [],
     "score": 9.2237,
-    "stars": 11
+    "stars": 11,
+    "cran_version": "2.0.3",
+    "published": "2026-01-23",
+    "downloads": 740,
+    "revdeps": 0
   },
   {
     "id": 13777,
@@ -939,7 +1003,11 @@
     "exports": [],
     "topics": [],
     "score": 9.168,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.3",
+    "published": "2026-02-13",
+    "downloads": 6301,
+    "revdeps": 0
   },
   {
     "id": 5485,
@@ -1134,7 +1202,11 @@
     ],
     "topics": [],
     "score": 8.572,
-    "stars": 16
+    "stars": 16,
+    "cran_version": "1.0.0",
+    "published": "2026-10-13",
+    "downloads": 444,
+    "revdeps": 0
   },
   {
     "id": 5514,
@@ -1203,7 +1275,11 @@
       ["truncation"]
     ],
     "score": 8.3942,
-    "stars": 9
+    "stars": 9,
+    "cran_version": "1.6.0",
+    "published": "2026-09-25",
+    "downloads": 820,
+    "revdeps": 3
   },
   {
     "id": 13753,
@@ -1216,7 +1292,11 @@
     "exports": [],
     "topics": [],
     "score": 8.3886,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.4",
+    "published": "2024-04-30",
+    "downloads": 863,
+    "revdeps": 1
   },
   {
     "id": 12452,
@@ -1229,7 +1309,11 @@
     "exports": [],
     "topics": [],
     "score": 8.1996,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-10-06",
+    "downloads": 463,
+    "revdeps": 0
   },
   {
     "id": 16508,
@@ -1242,7 +1326,11 @@
     "exports": [],
     "topics": [],
     "score": 8.0979,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.2",
+    "published": "2026-01-23",
+    "downloads": 770,
+    "revdeps": 0
   },
   {
     "id": 9783,
@@ -1298,7 +1386,11 @@
     ],
     "topics": [],
     "score": 8.0748,
-    "stars": 11
+    "stars": 11,
+    "cran_version": "0.2.2",
+    "published": "2026-11-04",
+    "downloads": 929,
+    "revdeps": 0
   },
   {
     "id": 19706,
@@ -1497,7 +1589,11 @@
       ["structured-data"]
     ],
     "score": 7.8742,
-    "stars": 11
+    "stars": 11,
+    "cran_version": "2.0.1",
+    "published": "2025-06-25",
+    "downloads": 1121,
+    "revdeps": 2
   },
   {
     "id": 5471,
@@ -1779,7 +1875,11 @@
       ["transmission"]
     ],
     "score": 7.7706,
-    "stars": 18
+    "stars": 18,
+    "cran_version": "1.0.0",
+    "published": "2026-06-15",
+    "downloads": 415,
+    "revdeps": 0
   },
   {
     "id": 15417,
@@ -1818,7 +1918,11 @@
       ["outbreaks"]
     ],
     "score": 7.6293,
-    "stars": 11
+    "stars": 11,
+    "cran_version": "0.7.0",
+    "published": "2026-02-06",
+    "downloads": 473,
+    "revdeps": 0
   },
   {
     "id": 2745,
@@ -1831,7 +1935,11 @@
     "exports": [],
     "topics": [],
     "score": 7.5327,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3.1",
+    "published": "2026-07-09",
+    "downloads": 805,
+    "revdeps": 2
   },
   {
     "id": 17166,
@@ -1885,7 +1993,11 @@
     ],
     "topics": [],
     "score": 7.4972,
-    "stars": 17
+    "stars": 17,
+    "cran_version": "2.6.4",
+    "published": "2026-03-02",
+    "downloads": 1107,
+    "revdeps": 0
   },
   {
     "id": 16171,
@@ -1958,7 +2070,11 @@
     ],
     "topics": [],
     "score": 7.4544,
-    "stars": 21
+    "stars": 21,
+    "cran_version": "1.8.3",
+    "published": "2026-12-03",
+    "downloads": 1456,
+    "revdeps": 2
   },
   {
     "id": 11734,
@@ -2064,7 +2180,11 @@
       ["transmission-chain-reconstruction"]
     ],
     "score": 7.3636,
-    "stars": 10
+    "stars": 10,
+    "cran_version": "0.1.1",
+    "published": "2024-10-14",
+    "downloads": 494,
+    "revdeps": 0
   },
   {
     "id": 21061,
@@ -2157,7 +2277,11 @@
       ["sdg-3"]
     ],
     "score": 7.2553,
-    "stars": 15
+    "stars": 15,
+    "cran_version": "0.2.0",
+    "published": "2025-02-21",
+    "downloads": 559,
+    "revdeps": 0
   },
   {
     "id": 26737,
@@ -2187,7 +2311,11 @@
       ["epiverse"]
     ],
     "score": 7.0626,
-    "stars": 5
+    "stars": 5,
+    "cran_version": "0.4.0",
+    "published": "2025-07-15",
+    "downloads": 463,
+    "revdeps": 0
   },
   {
     "id": 12663,
@@ -2200,7 +2328,11 @@
     "exports": [],
     "topics": [],
     "score": 7.0616,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.1",
+    "published": "2025-10-06",
+    "downloads": 4042,
+    "revdeps": 4
   },
   {
     "id": 2156,
@@ -2213,7 +2345,11 @@
     "exports": [],
     "topics": [],
     "score": 7.0106,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "11.11.28-2",
+    "published": "2026-11-25",
+    "downloads": 756,
+    "revdeps": 0
   },
   {
     "id": 28302,
@@ -2234,7 +2370,11 @@
       ["vaccine-effectiveness"]
     ],
     "score": 6.9628,
-    "stars": 17
+    "stars": 17,
+    "cran_version": "1.0.4",
+    "published": "2026-10-21",
+    "downloads": 841,
+    "revdeps": 0
   },
   {
     "id": 28373,
@@ -2251,7 +2391,11 @@
     ],
     "topics": [],
     "score": 6.8921,
-    "stars": 26
+    "stars": 26,
+    "cran_version": "1.2.0",
+    "published": "2023-11-09",
+    "downloads": 745,
+    "revdeps": 0
   },
   {
     "id": 8178,
@@ -2264,7 +2408,11 @@
     "exports": [],
     "topics": [],
     "score": 6.8286,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.7",
+    "published": "2023-08-09",
+    "downloads": 1450,
+    "revdeps": 0
   },
   {
     "id": 12536,
@@ -2288,7 +2436,11 @@
     ],
     "topics": [],
     "score": 6.8116,
-    "stars": 18
+    "stars": 18,
+    "cran_version": "1.0.7",
+    "published": "2024-09-23",
+    "downloads": 782,
+    "revdeps": 0
   },
   {
     "id": 13757,
@@ -2395,7 +2547,11 @@
     "exports": [],
     "topics": [],
     "score": 6.7518,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.5.1",
+    "published": "2026-01-19",
+    "downloads": 7469,
+    "revdeps": 0
   },
   {
     "id": 9095,
@@ -2447,7 +2603,11 @@
       ["epiverse"]
     ],
     "score": 6.6814,
-    "stars": 14
+    "stars": 14,
+    "cran_version": "1.1.2",
+    "published": "2025-10-29",
+    "downloads": 588,
+    "revdeps": 0
   },
   {
     "id": 13440,
@@ -2460,7 +2620,11 @@
     "exports": [],
     "topics": [],
     "score": 6.6812,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.5",
+    "published": "2026-10-22",
+    "downloads": 693,
+    "revdeps": 0
   },
   {
     "id": 13763,
@@ -2473,7 +2637,11 @@
     "exports": [],
     "topics": [],
     "score": 6.6802,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2026-02-20",
+    "downloads": 623,
+    "revdeps": 0
   },
   {
     "id": 14492,
@@ -2499,7 +2667,11 @@
       ["cpp"]
     ],
     "score": 6.6744,
-    "stars": 15
+    "stars": 15,
+    "cran_version": "0.2.1",
+    "published": "2024-04-09",
+    "downloads": 649,
+    "revdeps": 0
   },
   {
     "id": 20420,
@@ -2512,7 +2684,11 @@
     "exports": [],
     "topics": [],
     "score": 6.6513,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2026-05-04",
+    "downloads": 494,
+    "revdeps": 0
   },
   {
     "id": 18569,
@@ -2650,7 +2826,11 @@
     "exports": [],
     "topics": [],
     "score": 6.4216,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.0",
+    "published": "2026-10-16",
+    "downloads": 475,
+    "revdeps": 0
   },
   {
     "id": 26483,
@@ -2663,7 +2843,11 @@
     "exports": [],
     "topics": [],
     "score": 6.3843,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.0",
+    "published": "2023-01-27",
+    "downloads": 631,
+    "revdeps": 0
   },
   {
     "id": 23465,
@@ -2698,7 +2882,11 @@
       ["health-information-systems"]
     ],
     "score": 6.3802,
-    "stars": 6
+    "stars": 6,
+    "cran_version": "1.0.6",
+    "published": "2026-04-23",
+    "downloads": 531,
+    "revdeps": 0
   },
   {
     "id": 24350,
@@ -2898,7 +3086,11 @@
     "exports": [],
     "topics": [],
     "score": 6.1303,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-08-21",
+    "downloads": 518,
+    "revdeps": 0
   },
   {
     "id": 27953,
@@ -2911,7 +3103,11 @@
     "exports": [],
     "topics": [],
     "score": 6.1303,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2026-10-21",
+    "downloads": 439,
+    "revdeps": 0
   },
   {
     "id": 23305,
@@ -2965,7 +3161,11 @@
     ],
     "topics": [],
     "score": 6.0792,
-    "stars": 25
+    "stars": 25,
+    "cran_version": "1.0.1",
+    "published": "2026-02-11",
+    "downloads": 570,
+    "revdeps": 1
   },
   {
     "id": 4660,
@@ -2978,7 +3178,11 @@
     "exports": [],
     "topics": [],
     "score": 6.0477,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.8",
+    "published": "2018-06-19",
+    "downloads": 2338,
+    "revdeps": 1
   },
   {
     "id": 23306,
@@ -2998,7 +3202,11 @@
     ],
     "topics": [],
     "score": 6.042,
-    "stars": 4
+    "stars": 4,
+    "cran_version": "0.4.1",
+    "published": "2025-09-26",
+    "downloads": 506,
+    "revdeps": 0
   },
   {
     "id": 7690,
@@ -3024,7 +3232,11 @@
     "exports": [],
     "topics": [],
     "score": 6.0154,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.4.1",
+    "published": "2026-06-05",
+    "downloads": 721,
+    "revdeps": 0
   },
   {
     "id": 12977,
@@ -3070,7 +3282,11 @@
     ],
     "topics": [],
     "score": 5.9823,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "0.3.2",
+    "published": "2026-12-02",
+    "downloads": 545,
+    "revdeps": 0
   },
   {
     "id": 23699,
@@ -3097,7 +3313,11 @@
       ["rmarkdown-document"]
     ],
     "score": 5.9798,
-    "stars": 83
+    "stars": 83,
+    "cran_version": "0.4.0",
+    "published": "2021-08-09",
+    "downloads": 640,
+    "revdeps": 0
   },
   {
     "id": 13780,
@@ -3114,7 +3334,11 @@
       ["epiverse"]
     ],
     "score": 5.9542,
-    "stars": 3
+    "stars": 3,
+    "cran_version": "0.1.0",
+    "published": "2024-11-28",
+    "downloads": 566,
+    "revdeps": 1
   },
   {
     "id": 11193,
@@ -3132,7 +3356,11 @@
       ["openblas"]
     ],
     "score": 5.9342,
-    "stars": 8
+    "stars": 8,
+    "cran_version": "1.0.2",
+    "published": "2024-09-13",
+    "downloads": 1088,
+    "revdeps": 1
   },
   {
     "id": 1477,
@@ -3172,7 +3400,11 @@
       ["maps"]
     ],
     "score": 5.9243,
-    "stars": 12
+    "stars": 12,
+    "cran_version": "1.0.0",
+    "published": "2025-03-06",
+    "downloads": 548,
+    "revdeps": 0
   },
   {
     "id": 13740,
@@ -3206,7 +3438,11 @@
       ["vector-borne-diseases"]
     ],
     "score": 5.8573,
-    "stars": 12
+    "stars": 12,
+    "cran_version": "1.0.1",
+    "published": "2025-01-15",
+    "downloads": 494,
+    "revdeps": 0
   },
   {
     "id": 7602,
@@ -3219,7 +3455,11 @@
     "exports": [],
     "topics": [],
     "score": 5.8351,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2026-11-12",
+    "downloads": 496,
+    "revdeps": 0
   },
   {
     "id": 20635,
@@ -3232,7 +3472,11 @@
     "exports": [],
     "topics": [],
     "score": 5.8293,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2026-11-13",
+    "downloads": 526,
+    "revdeps": 0
   },
   {
     "id": 10500,
@@ -3245,7 +3489,11 @@
     "exports": [],
     "topics": [],
     "score": 5.7372,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-10-18",
+    "downloads": 519,
+    "revdeps": 0
   },
   {
     "id": 10766,
@@ -3258,7 +3506,11 @@
     "exports": [],
     "topics": [],
     "score": 5.7024,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2026-02-01",
+    "downloads": 635,
+    "revdeps": 4
   },
   {
     "id": 11770,
@@ -3280,7 +3532,11 @@
     ],
     "topics": [],
     "score": 5.6902,
-    "stars": 2
+    "stars": 2,
+    "cran_version": "0.2.0",
+    "published": "2026-08-21",
+    "downloads": 509,
+    "revdeps": 0
   },
   {
     "id": 27875,
@@ -3309,7 +3565,11 @@
     ],
     "topics": [],
     "score": 5.6618,
-    "stars": 9
+    "stars": 9,
+    "cran_version": "0.1.0",
+    "published": "2023-04-03",
+    "downloads": 594,
+    "revdeps": 1
   },
   {
     "id": 20816,
@@ -3410,7 +3670,11 @@
     "exports": [],
     "topics": [],
     "score": 5.4455,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-08-24",
+    "downloads": 1653,
+    "revdeps": 0
   },
   {
     "id": 21159,
@@ -3423,7 +3687,11 @@
     "exports": [],
     "topics": [],
     "score": 5.4309,
-    "stars": 54
+    "stars": 54,
+    "cran_version": "1.9.0",
+    "published": "2020-09-28",
+    "downloads": 1713,
+    "revdeps": 0
   },
   {
     "id": 26792,
@@ -3436,7 +3704,11 @@
     "exports": [],
     "topics": [],
     "score": 5.4216,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2024-07-08",
+    "downloads": 569,
+    "revdeps": 0
   },
   {
     "id": 10459,
@@ -3449,7 +3721,11 @@
     "exports": [],
     "topics": [],
     "score": 5.3802,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0",
+    "published": "2026-06-16",
+    "downloads": 496,
+    "revdeps": 0
   },
   {
     "id": 19408,
@@ -3469,7 +3745,11 @@
     ],
     "topics": [],
     "score": 5.3222,
-    "stars": 7
+    "stars": 7,
+    "cran_version": "0.2.0",
+    "published": "2025-09-02",
+    "downloads": 454,
+    "revdeps": 0
   },
   {
     "id": 26816,
@@ -3482,7 +3762,11 @@
     "exports": [],
     "topics": [],
     "score": 5.3222,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-04-05",
+    "downloads": 505,
+    "revdeps": 0
   },
   {
     "id": 7989,
@@ -3495,7 +3779,11 @@
     "exports": [],
     "topics": [],
     "score": 5.301,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-11-03",
+    "downloads": 460,
+    "revdeps": 0
   },
   {
     "id": 25685,
@@ -3587,7 +3875,11 @@
     "exports": [],
     "topics": [],
     "score": 5.2788,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.8-1",
+    "published": "2026-08-23",
+    "downloads": 719,
+    "revdeps": 0
   },
   {
     "id": 18429,
@@ -3621,7 +3913,11 @@
     "exports": [],
     "topics": [],
     "score": 5.2765,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2025-03-27",
+    "downloads": 455,
+    "revdeps": 0
   },
   {
     "id": 18198,
@@ -3634,7 +3930,11 @@
     "exports": [],
     "topics": [],
     "score": 5.2553,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-04-03",
+    "downloads": 391,
+    "revdeps": 0
   },
   {
     "id": 11934,
@@ -3647,7 +3947,11 @@
     "exports": [],
     "topics": [],
     "score": 5.243,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.5",
+    "published": "2026-03-11",
+    "downloads": 532,
+    "revdeps": 0
   },
   {
     "id": 21062,
@@ -3725,7 +4029,11 @@
     "exports": [],
     "topics": [],
     "score": 5.1139,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-10-24",
+    "downloads": 475,
+    "revdeps": 0
   },
   {
     "id": 20402,
@@ -3784,7 +4092,11 @@
     ],
     "topics": [],
     "score": 5.0366,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2025-05-01",
+    "downloads": 15499,
+    "revdeps": 0
   },
   {
     "id": 12862,
@@ -3797,7 +4109,11 @@
     "exports": [],
     "topics": [],
     "score": 5.017,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.0",
+    "published": "2024-04-16",
+    "downloads": 587,
+    "revdeps": 0
   },
   {
     "id": 12925,
@@ -3823,7 +4139,11 @@
     "exports": [],
     "topics": [],
     "score": 4.9542,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.4",
+    "published": "2026-10-23",
+    "downloads": 627,
+    "revdeps": 0
   },
   {
     "id": 23955,
@@ -3836,7 +4156,11 @@
     "exports": [],
     "topics": [],
     "score": 4.9031,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-02-26",
+    "downloads": 426,
+    "revdeps": 0
   },
   {
     "id": 16642,
@@ -3986,7 +4310,11 @@
     "exports": [],
     "topics": [],
     "score": 4.8388,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2024-08-31",
+    "downloads": 574,
+    "revdeps": 0
   },
   {
     "id": 12494,
@@ -3999,7 +4327,11 @@
     "exports": [],
     "topics": [],
     "score": 4.7993,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.8.0",
+    "published": "2026-01-13",
+    "downloads": 722,
+    "revdeps": 0
   },
   {
     "id": 22847,
@@ -4093,7 +4425,11 @@
     "exports": [],
     "topics": [],
     "score": 4.7782,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-11-03",
+    "downloads": 449,
+    "revdeps": 0
   },
   {
     "id": 25181,
@@ -4106,7 +4442,11 @@
     "exports": [],
     "topics": [],
     "score": 4.7782,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-09-27",
+    "downloads": 326,
+    "revdeps": 0
   },
   {
     "id": 15367,
@@ -4119,7 +4459,11 @@
     "exports": [],
     "topics": [],
     "score": 4.7024,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.3",
+    "published": "2026-05-26",
+    "downloads": 640,
+    "revdeps": 0
   },
   {
     "id": 22061,
@@ -4132,7 +4476,11 @@
     "exports": [],
     "topics": [],
     "score": 4.699,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.1",
+    "published": "2026-11-14",
+    "downloads": 734,
+    "revdeps": 0
   },
   {
     "id": 10001,
@@ -4145,7 +4493,11 @@
     "exports": [],
     "topics": [],
     "score": 4.6532,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.0",
+    "published": "2026-05-23",
+    "downloads": 608,
+    "revdeps": 0
   },
   {
     "id": 27770,
@@ -4184,7 +4536,11 @@
     "exports": [],
     "topics": [],
     "score": 4.6325,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.6",
+    "published": "2024-01-23",
+    "downloads": 639,
+    "revdeps": 0
   },
   {
     "id": 11027,
@@ -4197,7 +4553,11 @@
     "exports": [],
     "topics": [],
     "score": 4.6232,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-06-08",
+    "downloads": 415,
+    "revdeps": 0
   },
   {
     "id": 28476,
@@ -4239,7 +4599,11 @@
     "exports": [],
     "topics": [],
     "score": 4.5441,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2023-08-09",
+    "downloads": 546,
+    "revdeps": 0
   },
   {
     "id": 13818,
@@ -4427,7 +4791,11 @@
     "exports": [],
     "topics": [],
     "score": 4.4771,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2026-07-18",
+    "downloads": 515,
+    "revdeps": 0
   },
   {
     "id": 11030,
@@ -4483,7 +4851,11 @@
       ["r-programming"]
     ],
     "score": 4.2553,
-    "stars": 4
+    "stars": 4,
+    "cran_version": "1.0.2",
+    "published": "2025-04-08",
+    "downloads": 556,
+    "revdeps": 1
   },
   {
     "id": 22776,
@@ -4546,7 +4918,11 @@
     "exports": [],
     "topics": [],
     "score": 4,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-04-28",
+    "downloads": 399,
+    "revdeps": 0
   },
   {
     "id": 14537,
@@ -4651,7 +5027,11 @@
     "exports": [],
     "topics": [],
     "score": 3.9031,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.4",
+    "published": "2026-06-23",
+    "downloads": 590,
+    "revdeps": 0
   },
   {
     "id": 16038,
@@ -4735,7 +5115,11 @@
     "exports": [],
     "topics": [],
     "score": 3.7782,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.1",
+    "published": "2026-07-09",
+    "downloads": 463,
+    "revdeps": 0
   },
   {
     "id": 12339,
@@ -4787,7 +5171,11 @@
     "exports": [],
     "topics": [],
     "score": 3.699,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2021-08-20",
+    "downloads": 535,
+    "revdeps": 0
   },
   {
     "id": 16477,
@@ -4800,7 +5188,11 @@
     "exports": [],
     "topics": [],
     "score": 3.699,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.2",
+    "published": "2025-10-13",
+    "downloads": 559,
+    "revdeps": 0
   },
   {
     "id": 21771,
@@ -4813,7 +5205,11 @@
     "exports": [],
     "topics": [],
     "score": 3.699,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2025-09-12",
+    "downloads": 573,
+    "revdeps": 0
   },
   {
     "id": 20410,
@@ -4826,7 +5222,11 @@
     "exports": [],
     "topics": [],
     "score": 3.6902,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2022-08-06",
+    "downloads": 505,
+    "revdeps": 0
   },
   {
     "id": 12338,
@@ -4885,7 +5285,11 @@
     "exports": [],
     "topics": [],
     "score": 3.5441,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.61",
+    "published": "2025-11-10",
+    "downloads": 856,
+    "revdeps": 1
   },
   {
     "id": 10996,
@@ -4898,7 +5302,11 @@
     "exports": [],
     "topics": [],
     "score": 3.4771,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-10-13",
+    "downloads": 522,
+    "revdeps": 0
   },
   {
     "id": 19705,
@@ -4969,7 +5377,11 @@
     "exports": [],
     "topics": [],
     "score": 3.3979,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.2",
+    "published": "2026-11-14",
+    "downloads": 720,
+    "revdeps": 0
   },
   {
     "id": 27750,
@@ -5098,7 +5510,11 @@
     ],
     "topics": [],
     "score": 3,
-    "stars": 2
+    "stars": 2,
+    "cran_version": "0.1.1",
+    "published": "2025-04-25",
+    "downloads": 513,
+    "revdeps": 0
   },
   {
     "id": 7086,
@@ -5292,7 +5708,11 @@
     "exports": [],
     "topics": [],
     "score": 2.699,
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2022-03-05",
+    "downloads": 508,
+    "revdeps": 0
   },
   {
     "id": 18624,
@@ -5534,7 +5954,11 @@
       ["cpp"]
     ],
     "score": 2.301,
-    "stars": 2
+    "stars": 2,
+    "cran_version": "1.0.0",
+    "published": "2025-09-18",
+    "downloads": 415,
+    "revdeps": 0
   },
   {
     "id": 16643,
@@ -5732,7 +6156,11 @@
       ["infrastructure"]
     ],
     "score": 2,
-    "stars": 2
+    "stars": 2,
+    "cran_version": "0.1.1",
+    "published": "2022-08-13",
+    "downloads": 593,
+    "revdeps": 0
   },
   {
     "id": 11139,
@@ -5980,7 +6408,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.3",
+    "published": "2025-01-26",
+    "downloads": 651,
+    "revdeps": 0
   },
   {
     "id": 39,
@@ -5993,7 +6425,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.6",
+    "published": "2021-08-13",
+    "downloads": 559,
+    "revdeps": 0
   },
   {
     "id": 84,
@@ -6019,7 +6455,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-01-20",
+    "downloads": 486,
+    "revdeps": 0
   },
   {
     "id": 102,
@@ -6030,9 +6470,20 @@
     "maintainer": "",
     "url": "https://github.com/msberends/AMR",
     "exports": [],
-    "topics": ["amr", "antimicrobial-data", "epidemiology", "microbiology", "r", "software"],
+    "topics": [
+      "amr",
+      "antimicrobial-data",
+      "epidemiology",
+      "microbiology",
+      "r",
+      "software"
+    ],
     "score": "NA",
-    "stars": 118
+    "stars": 118,
+    "cran_version": "3.1.0",
+    "published": "2026-10-16",
+    "downloads": 1940,
+    "revdeps": 3
   },
   {
     "id": 103,
@@ -6045,7 +6496,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-09-12",
+    "downloads": 396,
+    "revdeps": 0
   },
   {
     "id": 104,
@@ -6058,7 +6513,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-11-25",
+    "downloads": 215,
+    "revdeps": 0
   },
   {
     "id": 127,
@@ -6071,7 +6530,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.8",
+    "published": "2024-11-04",
+    "downloads": 782,
+    "revdeps": 0
   },
   {
     "id": 183,
@@ -6084,7 +6547,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.3",
+    "published": "2024-08-18",
+    "downloads": 519,
+    "revdeps": 0
   },
   {
     "id": 190,
@@ -6097,7 +6564,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.99",
+    "published": "2020-09-03",
+    "downloads": 547,
+    "revdeps": 0
   },
   {
     "id": 244,
@@ -6110,7 +6581,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-02-28",
+    "downloads": 460,
+    "revdeps": 0
   },
   {
     "id": 380,
@@ -6123,7 +6598,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2020-04-24",
+    "downloads": 520,
+    "revdeps": 0
   },
   {
     "id": 411,
@@ -6136,7 +6615,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2024-12-18",
+    "downloads": 510,
+    "revdeps": 0
   },
   {
     "id": 488,
@@ -6149,7 +6632,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.99.2",
+    "published": "2019-10-06",
+    "downloads": 542,
+    "revdeps": 0
   },
   {
     "id": 560,
@@ -6162,7 +6649,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.5",
+    "published": "2022-10-16",
+    "downloads": 661,
+    "revdeps": 0
   },
   {
     "id": 578,
@@ -6175,7 +6666,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.1",
+    "published": "2025-11-19",
+    "downloads": 510,
+    "revdeps": 0
   },
   {
     "id": 680,
@@ -6188,7 +6683,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0",
+    "published": "2026-08-21",
+    "downloads": 483,
+    "revdeps": 0
   },
   {
     "id": 686,
@@ -6201,7 +6700,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-05-13",
+    "downloads": 430,
+    "revdeps": 0
   },
   {
     "id": 704,
@@ -6214,7 +6717,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.2",
+    "published": "2026-07-11",
+    "downloads": 455,
+    "revdeps": 0
   },
   {
     "id": 707,
@@ -6227,7 +6734,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2026-06-16",
+    "downloads": 532,
+    "revdeps": 0
   },
   {
     "id": 719,
@@ -6240,7 +6751,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.1",
+    "published": "2026-08-04",
+    "downloads": 522,
+    "revdeps": 0
   },
   {
     "id": 729,
@@ -6253,7 +6768,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.3",
+    "published": "2025-08-23",
+    "downloads": 718,
+    "revdeps": 0
   },
   {
     "id": 747,
@@ -6266,7 +6785,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.6",
+    "published": "2025-02-28",
+    "downloads": 680,
+    "revdeps": 0
   },
   {
     "id": 754,
@@ -6279,7 +6802,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "7.0",
+    "published": "2025-08-22",
+    "downloads": 804,
+    "revdeps": 0
   },
   {
     "id": 793,
@@ -6292,7 +6819,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-01-23",
+    "downloads": 430,
+    "revdeps": 0
   },
   {
     "id": 804,
@@ -6305,7 +6836,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.3",
+    "published": "2025-07-17",
+    "downloads": 665,
+    "revdeps": 0
   },
   {
     "id": 815,
@@ -6318,7 +6853,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2020-01-24",
+    "downloads": 807,
+    "revdeps": 0
   },
   {
     "id": 910,
@@ -6331,7 +6870,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-07-02",
+    "downloads": 553,
+    "revdeps": 1
   },
   {
     "id": 927,
@@ -6344,7 +6887,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.2",
+    "published": "2025-12-19",
+    "downloads": 625,
+    "revdeps": 0
   },
   {
     "id": 1078,
@@ -6357,7 +6904,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.0",
+    "published": "2024-04-12",
+    "downloads": 553,
+    "revdeps": 0
   },
   {
     "id": 1143,
@@ -6370,7 +6921,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.4",
+    "published": "2018-01-14",
+    "downloads": 533,
+    "revdeps": 0
   },
   {
     "id": 1160,
@@ -6383,7 +6938,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.0.4",
+    "published": "2026-07-03",
+    "downloads": 941,
+    "revdeps": 0
   },
   {
     "id": 1180,
@@ -6396,7 +6955,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-06-24",
+    "downloads": 423,
+    "revdeps": 0
   },
   {
     "id": 1198,
@@ -6409,7 +6972,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.0",
+    "published": "2019-03-03",
+    "downloads": 577,
+    "revdeps": 0
   },
   {
     "id": 1235,
@@ -6422,7 +6989,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.1",
+    "published": "2026-01-10",
+    "downloads": 662,
+    "revdeps": 0
   },
   {
     "id": 1251,
@@ -6435,7 +7006,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.1",
+    "published": "2023-11-21",
+    "downloads": 537,
+    "revdeps": 0
   },
   {
     "id": 1262,
@@ -6448,7 +7023,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2025-09-06",
+    "downloads": 583,
+    "revdeps": 0
   },
   {
     "id": 1469,
@@ -6461,7 +7040,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.2.0",
+    "published": "2026-08-25",
+    "downloads": 418,
+    "revdeps": 0
   },
   {
     "id": 1481,
@@ -6474,7 +7057,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.6.3",
+    "published": "2026-10-06",
+    "downloads": 813,
+    "revdeps": 0
   },
   {
     "id": 1531,
@@ -6487,7 +7074,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7.27",
+    "published": "2022-05-09",
+    "downloads": 525,
+    "revdeps": 0
   },
   {
     "id": 1583,
@@ -6500,7 +7091,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.8.1",
+    "published": "2026-10-02",
+    "downloads": 752,
+    "revdeps": 0
   },
   {
     "id": 1607,
@@ -6513,7 +7108,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.7",
+    "published": "2026-07-29",
+    "downloads": 712,
+    "revdeps": 0
   },
   {
     "id": 1609,
@@ -6526,7 +7125,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2020-09-18",
+    "downloads": 577,
+    "revdeps": 0
   },
   {
     "id": 1611,
@@ -6539,7 +7142,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-08-21",
+    "downloads": 339,
+    "revdeps": 0
   },
   {
     "id": 1685,
@@ -6552,7 +7159,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-05-04",
+    "downloads": 374,
+    "revdeps": 0
   },
   {
     "id": 1748,
@@ -6565,7 +7176,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2025-05-07",
+    "downloads": 527,
+    "revdeps": 0
   },
   {
     "id": 1836,
@@ -6578,7 +7193,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2024-09-27",
+    "downloads": 437,
+    "revdeps": 0
   },
   {
     "id": 1842,
@@ -6591,7 +7210,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2026-10-15",
+    "downloads": 475,
+    "revdeps": 0
   },
   {
     "id": 1877,
@@ -6617,7 +7240,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.5",
+    "published": "2025-01-09",
+    "downloads": 588,
+    "revdeps": 0
   },
   {
     "id": 1886,
@@ -6630,7 +7257,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-07-27",
+    "downloads": 705,
+    "revdeps": 0
   },
   {
     "id": 1921,
@@ -6643,7 +7274,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.3",
+    "published": "2022-11-06",
+    "downloads": 562,
+    "revdeps": 0
   },
   {
     "id": 1985,
@@ -6656,7 +7291,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-10-17",
+    "downloads": 505,
+    "revdeps": 0
   },
   {
     "id": 2032,
@@ -6669,7 +7308,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2022-10-03",
+    "downloads": 501,
+    "revdeps": 0
   },
   {
     "id": 2068,
@@ -6682,7 +7325,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2025-09-07",
+    "downloads": 533,
+    "revdeps": 0
   },
   {
     "id": 2073,
@@ -6693,7 +7340,13 @@
     "maintainer": "",
     "url": "https://github.com/seabbs/DirectEffBCGPolicyChange",
     "exports": [],
-    "topics": ["bcg", "epidemiology", "rstats", "tuberculosis", "united-kingdom"],
+    "topics": [
+      "bcg",
+      "epidemiology",
+      "rstats",
+      "tuberculosis",
+      "united-kingdom"
+    ],
     "score": "NA",
     "stars": 5
   },
@@ -6708,7 +7361,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2025-10-28",
+    "downloads": 519,
+    "revdeps": 0
   },
   {
     "id": 2198,
@@ -6721,7 +7378,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2026-10-07",
+    "downloads": 516,
+    "revdeps": 0
   },
   {
     "id": 2229,
@@ -6734,7 +7395,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.2.2",
+    "published": "2025-07-08",
+    "downloads": 448,
+    "revdeps": 0
   },
   {
     "id": 2254,
@@ -6747,7 +7412,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-10-06",
+    "downloads": 448,
+    "revdeps": 0
   },
   {
     "id": 2278,
@@ -6758,7 +7427,14 @@
     "maintainer": "Nicholas Skaff <nephtrackingsupport@cdc.gov>",
     "url": "https://github.com/CDCgov/EPHTrackR",
     "exports": [],
-    "topics": ["cdc", "environmental-data", "epidemiology", "publichealth", "r", "rstats"],
+    "topics": [
+      "cdc",
+      "environmental-data",
+      "epidemiology",
+      "publichealth",
+      "r",
+      "rstats"
+    ],
     "score": "NA",
     "stars": 25
   },
@@ -6773,7 +7449,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7.2",
+    "published": "2025-10-24",
+    "downloads": 728,
+    "revdeps": 1
   },
   {
     "id": 2305,
@@ -6786,7 +7466,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2025-08-19",
+    "downloads": 486,
+    "revdeps": 0
   },
   {
     "id": 2311,
@@ -6799,7 +7483,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0-0",
+    "published": "2023-12-05",
+    "downloads": 560,
+    "revdeps": 0
   },
   {
     "id": 2348,
@@ -6812,7 +7500,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1",
+    "published": "2026-07-02",
+    "downloads": 586,
+    "revdeps": 0
   },
   {
     "id": 2378,
@@ -6825,7 +7517,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2017-10-02",
+    "downloads": 495,
+    "revdeps": 0
   },
   {
     "id": 2393,
@@ -6838,7 +7534,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.0.0",
+    "published": "2026-11-29",
+    "downloads": 22289,
+    "revdeps": 42
   },
   {
     "id": 2395,
@@ -6851,7 +7551,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.66",
+    "published": "2026-08-04",
+    "downloads": 13763,
+    "revdeps": 11
   },
   {
     "id": 2396,
@@ -6862,7 +7566,12 @@
     "maintainer": "",
     "url": "https://github.com/warint/EpiBibR",
     "exports": [],
-    "topics": ["bibliographic-data", "coronavirus", "covid-19", "epidemiology"],
+    "topics": [
+      "bibliographic-data",
+      "coronavirus",
+      "covid-19",
+      "epidemiology"
+    ],
     "score": "NA",
     "stars": 4
   },
@@ -6877,7 +7586,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.18.0",
+    "published": "2024-10-04",
+    "downloads": 662,
+    "revdeps": 0
   },
   {
     "id": 2399,
@@ -6890,7 +7603,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.4-2",
+    "published": "2021-07-14",
+    "downloads": 697,
+    "revdeps": 0
   },
   {
     "id": 2401,
@@ -6903,7 +7620,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.1",
+    "published": "2020-02-13",
+    "downloads": 550,
+    "revdeps": 0
   },
   {
     "id": 2403,
@@ -6914,7 +7635,15 @@
     "maintainer": "",
     "url": "https://github.com/jstockwin/EpiEstimApp",
     "exports": [],
-    "topics": ["disease", "disease-spread", "epidemics", "epidemiology", "modelling", "r", "transmission"],
+    "topics": [
+      "disease",
+      "disease-spread",
+      "epidemics",
+      "epidemiology",
+      "modelling",
+      "r",
+      "transmission"
+    ],
     "score": "NA",
     "stars": 35
   },
@@ -6929,7 +7658,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-11-06",
+    "downloads": 587,
+    "revdeps": 0
   },
   {
     "id": 2405,
@@ -6942,7 +7675,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2026-03-30",
+    "downloads": 699,
+    "revdeps": 0
   },
   {
     "id": 2406,
@@ -6955,7 +7692,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.5.4",
+    "published": "2026-09-28",
+    "downloads": 551,
+    "revdeps": 0
   },
   {
     "id": 2407,
@@ -6968,7 +7709,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.9",
+    "published": "2026-09-28",
+    "downloads": 559,
+    "revdeps": 0
   },
   {
     "id": 2408,
@@ -6981,7 +7726,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.1",
+    "published": "2022-12-14",
+    "downloads": 588,
+    "revdeps": 0
   },
   {
     "id": 2410,
@@ -6994,7 +7743,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-09-03",
+    "downloads": 351,
+    "revdeps": 0
   },
   {
     "id": 2412,
@@ -7005,9 +7758,23 @@
     "maintainer": "Samuel Jenness <samuel.m.jenness@emory.edu>",
     "url": "https://github.com/EpiModel/EpiModel",
     "exports": [],
-    "topics": ["agent-based-modeling", "epidemics", "epidemiology", "ergm", "infectious-diseases", "network-graph", "r", "r-package", "statnet"],
+    "topics": [
+      "agent-based-modeling",
+      "epidemics",
+      "epidemiology",
+      "ergm",
+      "infectious-diseases",
+      "network-graph",
+      "r",
+      "r-package",
+      "statnet"
+    ],
     "score": "NA",
-    "stars": 285
+    "stars": 285,
+    "cran_version": "2.7.0",
+    "published": "2026-10-16",
+    "downloads": 1803,
+    "revdeps": 0
   },
   {
     "id": 2413,
@@ -7018,7 +7785,15 @@
     "maintainer": "Samuel M. Jenness <samuel.m.jenness@emory.edu>",
     "url": "https://github.com/EpiModel/EpiModelHIV",
     "exports": [],
-    "topics": ["agent-based-modeling", "epidemiology", "hiv", "hiv-transmission-dynamics", "mathematical-modelling", "network-graph", "statnet"],
+    "topics": [
+      "agent-based-modeling",
+      "epidemiology",
+      "hiv",
+      "hiv-transmission-dynamics",
+      "mathematical-modelling",
+      "network-graph",
+      "statnet"
+    ],
     "score": "NA",
     "stars": 25
   },
@@ -7033,7 +7808,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-04-22",
+    "downloads": 480,
+    "revdeps": 0
   },
   {
     "id": 2416,
@@ -7046,7 +7825,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.1",
+    "published": "2025-10-01",
+    "downloads": 414,
+    "revdeps": 0
   },
   {
     "id": 2418,
@@ -7059,7 +7842,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.4",
+    "published": "2025-05-02",
+    "downloads": 654,
+    "revdeps": 0
   },
   {
     "id": 2420,
@@ -7072,7 +7859,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-07-07",
+    "downloads": 351,
+    "revdeps": 0
   },
   {
     "id": 2422,
@@ -7085,7 +7876,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2026-03-03",
+    "downloads": 608,
+    "revdeps": 0
   },
   {
     "id": 2423,
@@ -7098,7 +7893,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1",
+    "published": "2025-02-25",
+    "downloads": 437,
+    "revdeps": 0
   },
   {
     "id": 2425,
@@ -7111,7 +7910,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-03-24",
+    "downloads": 485,
+    "revdeps": 0
   },
   {
     "id": 2426,
@@ -7124,7 +7927,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.6-2",
+    "published": "2023-10-25",
+    "downloads": 689,
+    "revdeps": 0
   },
   {
     "id": 2430,
@@ -7137,7 +7944,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2025-11-05",
+    "downloads": 412,
+    "revdeps": 0
   },
   {
     "id": 2443,
@@ -7150,7 +7961,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2025-11-03",
+    "downloads": 416,
+    "revdeps": 0
   },
   {
     "id": 2451,
@@ -7163,7 +7978,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2022-04-01",
+    "downloads": 547,
+    "revdeps": 0
   },
   {
     "id": 2575,
@@ -7176,7 +7995,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.6",
+    "published": "2026-12-02",
+    "downloads": 511,
+    "revdeps": 0
   },
   {
     "id": 2644,
@@ -7189,7 +8012,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2025-12-12",
+    "downloads": 364,
+    "revdeps": 0
   },
   {
     "id": 2702,
@@ -7202,7 +8029,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2024-10-31",
+    "downloads": 651,
+    "revdeps": 0
   },
   {
     "id": 2757,
@@ -7228,7 +8059,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.1",
+    "published": "2024-07-09",
+    "downloads": 420,
+    "revdeps": 0
   },
   {
     "id": 2860,
@@ -7241,7 +8076,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.7",
+    "published": "2026-09-06",
+    "downloads": 478,
+    "revdeps": 0
   },
   {
     "id": 2861,
@@ -7254,7 +8093,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.1",
+    "published": "2024-06-04",
+    "downloads": 556,
+    "revdeps": 0
   },
   {
     "id": 2871,
@@ -7267,7 +8110,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.2",
+    "published": "2022-05-19",
+    "downloads": 560,
+    "revdeps": 0
   },
   {
     "id": 2921,
@@ -7280,7 +8127,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-11-06",
+    "downloads": 598,
+    "revdeps": 3
   },
   {
     "id": 2922,
@@ -7293,7 +8144,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-11-18",
+    "downloads": 570,
+    "revdeps": 0
   },
   {
     "id": 2932,
@@ -7304,7 +8159,15 @@
     "maintainer": "",
     "url": "https://github.com/Rodotasso/GITTESIS",
     "exports": [],
-    "topics": ["chile", "cie10", "epidemiology", "indigenous-peoples", "public-health", "r", "reproducible-research"],
+    "topics": [
+      "chile",
+      "cie10",
+      "epidemiology",
+      "indigenous-peoples",
+      "public-health",
+      "r",
+      "reproducible-research"
+    ],
     "score": "NA",
     "stars": 2
   },
@@ -7319,7 +8182,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2024-06-01",
+    "downloads": 625,
+    "revdeps": 0
   },
   {
     "id": 3176,
@@ -7332,7 +8199,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-11-17",
+    "downloads": 395,
+    "revdeps": 0
   },
   {
     "id": 3327,
@@ -7345,7 +8216,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-04-10",
+    "downloads": 485,
+    "revdeps": 0
   },
   {
     "id": 3330,
@@ -7358,7 +8233,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.3.4",
+    "published": "2026-08-30",
+    "downloads": 912,
+    "revdeps": 0
   },
   {
     "id": 3333,
@@ -7371,7 +8250,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2025-07-23",
+    "downloads": 415,
+    "revdeps": 0
   },
   {
     "id": 3353,
@@ -7384,7 +8267,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2026-07-14",
+    "downloads": 400,
+    "revdeps": 0
   },
   {
     "id": 3397,
@@ -7397,7 +8284,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2024-08-26",
+    "downloads": 452,
+    "revdeps": 0
   },
   {
     "id": 3403,
@@ -7410,7 +8301,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "7.3.2",
+    "published": "2024-08-20",
+    "downloads": 761,
+    "revdeps": 0
   },
   {
     "id": 3551,
@@ -7423,7 +8318,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2025-11-18",
+    "downloads": 534,
+    "revdeps": 0
   },
   {
     "id": 3562,
@@ -7436,7 +8335,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 7
+    "stars": 7,
+    "cran_version": "0.4.0",
+    "published": "2024-07-28",
+    "downloads": 497,
+    "revdeps": 0
   },
   {
     "id": 3577,
@@ -7449,7 +8352,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2020-01-31",
+    "downloads": 498,
+    "revdeps": 0
   },
   {
     "id": 3594,
@@ -7462,7 +8369,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.5",
+    "published": "2022-07-13",
+    "downloads": 577,
+    "revdeps": 0
   },
   {
     "id": 3667,
@@ -7475,7 +8386,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-09-15",
+    "downloads": 431,
+    "revdeps": 0
   },
   {
     "id": 3712,
@@ -7488,7 +8403,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.1",
+    "published": "2025-07-22",
+    "downloads": 982,
+    "revdeps": 1
   },
   {
     "id": 3738,
@@ -7501,7 +8420,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.0.2",
+    "published": "2019-05-19",
+    "downloads": 491,
+    "revdeps": 0
   },
   {
     "id": 3830,
@@ -7514,7 +8437,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2025-10-29",
+    "downloads": 414,
+    "revdeps": 0
   },
   {
     "id": 3864,
@@ -7527,7 +8454,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2021-08-06",
+    "downloads": 526,
+    "revdeps": 0
   },
   {
     "id": 3894,
@@ -7540,7 +8471,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-02-28",
+    "downloads": 335,
+    "revdeps": 0
   },
   {
     "id": 3939,
@@ -7553,7 +8488,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.5",
+    "published": "2026-09-11",
+    "downloads": 449,
+    "revdeps": 0
   },
   {
     "id": 3951,
@@ -7566,7 +8505,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-06-16",
+    "downloads": 378,
+    "revdeps": 0
   },
   {
     "id": 4065,
@@ -7579,7 +8522,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.4",
+    "published": "2024-08-22",
+    "downloads": 542,
+    "revdeps": 0
   },
   {
     "id": 4176,
@@ -7592,7 +8539,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-07-03",
+    "downloads": 414,
+    "revdeps": 0
   },
   {
     "id": 4204,
@@ -7605,7 +8556,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.0.0",
+    "published": "2025-11-11",
+    "downloads": 358,
+    "revdeps": 0
   },
   {
     "id": 4226,
@@ -7618,7 +8573,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2024-12-02",
+    "downloads": 577,
+    "revdeps": 1
   },
   {
     "id": 4257,
@@ -7631,7 +8590,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-07-10",
+    "downloads": 499,
+    "revdeps": 0
   },
   {
     "id": 4345,
@@ -7644,7 +8607,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.6.2",
+    "published": "2025-09-05",
+    "downloads": 609,
+    "revdeps": 0
   },
   {
     "id": 4366,
@@ -7657,7 +8624,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0",
+    "published": "2025-07-05",
+    "downloads": 438,
+    "revdeps": 0
   },
   {
     "id": 4542,
@@ -7670,7 +8641,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2025-03-06",
+    "downloads": 462,
+    "revdeps": 0
   },
   {
     "id": 4704,
@@ -7683,7 +8658,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.2.0",
+    "published": "2026-11-06",
+    "downloads": 540,
+    "revdeps": 0
   },
   {
     "id": 4720,
@@ -7696,7 +8675,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-05-29",
+    "downloads": 566,
+    "revdeps": 0
   },
   {
     "id": 4743,
@@ -7709,7 +8692,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.1",
+    "published": "2024-01-24",
+    "downloads": 554,
+    "revdeps": 0
   },
   {
     "id": 4748,
@@ -7722,7 +8709,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2023-01-17",
+    "downloads": 559,
+    "revdeps": 0
   },
   {
     "id": 4829,
@@ -7735,7 +8726,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2025-04-07",
+    "downloads": 634,
+    "revdeps": 0
   },
   {
     "id": 4844,
@@ -7746,7 +8741,14 @@
     "maintainer": "",
     "url": "https://github.com/mpascariu/MortalityForecast",
     "exports": [],
-    "topics": ["demography", "longevity", "mortality-forecasting", "mortality-models", "mortality-prediction", "public-health"],
+    "topics": [
+      "demography",
+      "longevity",
+      "mortality-forecasting",
+      "mortality-models",
+      "mortality-prediction",
+      "public-health"
+    ],
     "score": "NA",
     "stars": 17
   },
@@ -7761,7 +8763,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2026-03-24",
+    "downloads": 627,
+    "revdeps": 0
   },
   {
     "id": 4950,
@@ -7774,7 +8780,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.6-1.2",
+    "published": "2025-08-29",
+    "downloads": 5218,
+    "revdeps": 1
   },
   {
     "id": 4965,
@@ -7787,7 +8797,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.4",
+    "published": "2022-05-29",
+    "downloads": 484,
+    "revdeps": 0
   },
   {
     "id": 4976,
@@ -7800,7 +8814,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "5.1.0",
+    "published": "2026-11-18",
+    "downloads": 2123,
+    "revdeps": 2
   },
   {
     "id": 5102,
@@ -7813,7 +8831,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2026-09-09",
+    "downloads": 500,
+    "revdeps": 0
   },
   {
     "id": 5129,
@@ -7826,7 +8848,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.1",
+    "published": "2026-08-22",
+    "downloads": 611,
+    "revdeps": 0
   },
   {
     "id": 5151,
@@ -7839,7 +8865,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.1",
+    "published": "2026-06-01",
+    "downloads": 1253,
+    "revdeps": 0
   },
   {
     "id": 5183,
@@ -7850,7 +8880,11 @@
     "maintainer": "",
     "url": "https://github.com/ericmshearer/OCepi",
     "exports": [],
-    "topics": ["epidemiology", "public-health", "r"],
+    "topics": [
+      "epidemiology",
+      "public-health",
+      "r"
+    ],
     "score": "NA",
     "stars": 6
   },
@@ -7865,7 +8899,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.1",
+    "published": "2026-09-07",
+    "downloads": 508,
+    "revdeps": 0
   },
   {
     "id": 5353,
@@ -7878,7 +8916,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2017-11-14",
+    "downloads": 456,
+    "revdeps": 0
   },
   {
     "id": 5379,
@@ -7904,7 +8946,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-08-04",
+    "downloads": 341,
+    "revdeps": 0
   },
   {
     "id": 5450,
@@ -7917,7 +8963,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-01-15",
+    "downloads": 2807,
+    "revdeps": 0
   },
   {
     "id": 5453,
@@ -7930,7 +8980,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2017-11-03",
+    "downloads": 586,
+    "revdeps": 0
   },
   {
     "id": 5542,
@@ -7943,7 +8997,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.10",
+    "published": "2026-09-02",
+    "downloads": 797,
+    "revdeps": 1
   },
   {
     "id": 5547,
@@ -7956,7 +9014,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2025-09-21",
+    "downloads": 356,
+    "revdeps": 0
   },
   {
     "id": 5558,
@@ -7969,7 +9031,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2023-08-09",
+    "downloads": 471,
+    "revdeps": 0
   },
   {
     "id": 5762,
@@ -7982,7 +9048,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.0",
+    "published": "2025-06-25",
+    "downloads": 467,
+    "revdeps": 0
   },
   {
     "id": 5785,
@@ -7995,7 +9065,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2021-01-07",
+    "downloads": 479,
+    "revdeps": 0
   },
   {
     "id": 5787,
@@ -8008,7 +9082,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.5",
+    "published": "2026-10-29",
+    "downloads": 655,
+    "revdeps": 0
   },
   {
     "id": 5790,
@@ -8021,7 +9099,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-03-05",
+    "downloads": 397,
+    "revdeps": 0
   },
   {
     "id": 5834,
@@ -8034,7 +9116,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.4.3",
+    "published": "2021-09-21",
+    "downloads": 526,
+    "revdeps": 0
   },
   {
     "id": 5867,
@@ -8047,7 +9133,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2024-12-05",
+    "downloads": 594,
+    "revdeps": 0
   },
   {
     "id": 5868,
@@ -8060,7 +9150,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.2",
+    "published": "2024-03-09",
+    "downloads": 674,
+    "revdeps": 1
   },
   {
     "id": 5907,
@@ -8073,7 +9167,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2-4",
+    "published": "2020-03-09",
+    "downloads": 1064,
+    "revdeps": 0
   },
   {
     "id": 5915,
@@ -8086,7 +9184,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0",
+    "published": "2023-04-03",
+    "downloads": 483,
+    "revdeps": 0
   },
   {
     "id": 5922,
@@ -8099,7 +9201,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-09-12",
+    "downloads": 341,
+    "revdeps": 0
   },
   {
     "id": 5984,
@@ -8112,7 +9218,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2026-03-05",
+    "downloads": 493,
+    "revdeps": 0
   },
   {
     "id": 6012,
@@ -8125,7 +9235,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.1",
+    "published": "2024-08-27",
+    "downloads": 620,
+    "revdeps": 0
   },
   {
     "id": 6020,
@@ -8138,7 +9252,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.0.2",
+    "published": "2025-07-23",
+    "downloads": 545,
+    "revdeps": 0
   },
   {
     "id": 6026,
@@ -8151,7 +9269,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.6.0",
+    "published": "2023-07-20",
+    "downloads": 495,
+    "revdeps": 0
   },
   {
     "id": 6088,
@@ -8164,7 +9286,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3-1",
+    "published": "2023-09-26",
+    "downloads": 830,
+    "revdeps": 0
   },
   {
     "id": 6131,
@@ -8177,7 +9303,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1",
+    "published": "2022-09-20",
+    "downloads": 582,
+    "revdeps": 0
   },
   {
     "id": 6262,
@@ -8190,7 +9320,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2024-11-12",
+    "downloads": 541,
+    "revdeps": 0
   },
   {
     "id": 6317,
@@ -8203,7 +9337,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.7",
+    "published": "2025-02-21",
+    "downloads": 687,
+    "revdeps": 1
   },
   {
     "id": 6337,
@@ -8216,7 +9354,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.2",
+    "published": "2022-11-08",
+    "downloads": 700,
+    "revdeps": 0
   },
   {
     "id": 6432,
@@ -8229,7 +9371,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.4",
+    "published": "2025-05-16",
+    "downloads": 557,
+    "revdeps": 0
   },
   {
     "id": 6706,
@@ -8242,7 +9388,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.3",
+    "published": "2026-02-06",
+    "downloads": 774,
+    "revdeps": 0
   },
   {
     "id": 6947,
@@ -8255,7 +9405,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.0",
+    "published": "2026-11-26",
+    "downloads": 751,
+    "revdeps": 0
   },
   {
     "id": 6948,
@@ -8268,7 +9422,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-06-05",
+    "downloads": 473,
+    "revdeps": 0
   },
   {
     "id": 7087,
@@ -8281,7 +9439,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2026-11-25",
+    "downloads": 457,
+    "revdeps": 0
   },
   {
     "id": 7138,
@@ -8294,7 +9456,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-06-03",
+    "downloads": 569,
+    "revdeps": 1
   },
   {
     "id": 7141,
@@ -8307,7 +9473,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2026-09-15",
+    "downloads": 309,
+    "revdeps": 0
   },
   {
     "id": 7215,
@@ -8320,7 +9490,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-07-07",
+    "downloads": 372,
+    "revdeps": 0
   },
   {
     "id": 7232,
@@ -8333,7 +9507,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2021-11-05",
+    "downloads": 479,
+    "revdeps": 0
   },
   {
     "id": 7237,
@@ -8344,7 +9522,14 @@
     "maintainer": "",
     "url": "https://github.com/MolEvolEpid/SEEPS",
     "exports": [],
-    "topics": ["biological-sequences", "epidemiology", "evolution", "hiv", "r-package", "simulation-framework"],
+    "topics": [
+      "biological-sequences",
+      "epidemiology",
+      "evolution",
+      "hiv",
+      "r-package",
+      "simulation-framework"
+    ],
     "score": "NA",
     "stars": 4
   },
@@ -8359,7 +9544,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2019.2",
+    "published": "2019-12-12",
+    "downloads": 624,
+    "revdeps": 0
   },
   {
     "id": 7309,
@@ -8372,7 +9561,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.1",
+    "published": "2024-01-11",
+    "downloads": 448,
+    "revdeps": 0
   },
   {
     "id": 7412,
@@ -8385,7 +9578,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1",
+    "published": "2016-12-20",
+    "downloads": 440,
+    "revdeps": 0
   },
   {
     "id": 7443,
@@ -8398,7 +9595,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.8",
+    "published": "2025-06-18",
+    "downloads": 506,
+    "revdeps": 0
   },
   {
     "id": 7485,
@@ -8411,7 +9612,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2020-04-04",
+    "downloads": 539,
+    "revdeps": 0
   },
   {
     "id": 7514,
@@ -8424,7 +9629,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2025-12-16",
+    "downloads": 410,
+    "revdeps": 0
   },
   {
     "id": 7517,
@@ -8437,7 +9646,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-08-05",
+    "downloads": 353,
+    "revdeps": 0
   },
   {
     "id": 7521,
@@ -8450,7 +9663,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.0",
+    "published": "2026-11-23",
+    "downloads": 277,
+    "revdeps": 0
   },
   {
     "id": 7549,
@@ -8463,7 +9680,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.3",
+    "published": "2025-11-02",
+    "downloads": 388,
+    "revdeps": 0
   },
   {
     "id": 7569,
@@ -8476,7 +9697,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.0",
+    "published": "2026-10-07",
+    "downloads": 465,
+    "revdeps": 0
   },
   {
     "id": 7588,
@@ -8489,7 +9714,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.1",
+    "published": "2026-02-03",
+    "downloads": 397,
+    "revdeps": 0
   },
   {
     "id": 7637,
@@ -8502,7 +9731,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.7",
+    "published": "2024-09-10",
+    "downloads": 596,
+    "revdeps": 1
   },
   {
     "id": 7657,
@@ -8515,7 +9748,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2025-04-03",
+    "downloads": 526,
+    "revdeps": 0
   },
   {
     "id": 7670,
@@ -8526,9 +9763,21 @@
     "maintainer": "",
     "url": "https://github.com/stewid/SimInf",
     "exports": [],
-    "topics": ["cran", "data-driven", "epidemiology", "high-performance-computing", "markov-chain", "mathematical-modelling", "r"],
+    "topics": [
+      "cran",
+      "data-driven",
+      "epidemiology",
+      "high-performance-computing",
+      "markov-chain",
+      "mathematical-modelling",
+      "r"
+    ],
     "score": "NA",
-    "stars": 39
+    "stars": 39,
+    "cran_version": "11.2.0",
+    "published": "2026-11-19",
+    "downloads": 954,
+    "revdeps": 0
   },
   {
     "id": 7676,
@@ -8541,7 +9790,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.4",
+    "published": "2024-02-21",
+    "downloads": 502,
+    "revdeps": 0
   },
   {
     "id": 7682,
@@ -8554,7 +9807,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.5",
+    "published": "2026-07-16",
+    "downloads": 498,
+    "revdeps": 0
   },
   {
     "id": 7723,
@@ -8567,7 +9824,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "7.0.0",
+    "published": "2026-06-14",
+    "downloads": 326,
+    "revdeps": 0
   },
   {
     "id": 7728,
@@ -8580,7 +9841,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2025-03-15",
+    "downloads": 388,
+    "revdeps": 0
   },
   {
     "id": 7761,
@@ -8593,7 +9858,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.3",
+    "published": "2023-09-30",
+    "downloads": 506,
+    "revdeps": 0
   },
   {
     "id": 7771,
@@ -8606,7 +9875,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2016-09-06",
+    "downloads": 971,
+    "revdeps": 0
   },
   {
     "id": 7799,
@@ -8619,7 +9892,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.8",
+    "published": "2023-02-22",
+    "downloads": 3141,
+    "revdeps": 0
   },
   {
     "id": 7817,
@@ -8632,7 +9909,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1",
+    "published": "2018-11-10",
+    "downloads": 453,
+    "revdeps": 0
   },
   {
     "id": 7938,
@@ -8645,7 +9926,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.9",
+    "published": "2024-04-17",
+    "downloads": 483,
+    "revdeps": 0
   },
   {
     "id": 8086,
@@ -8658,7 +9943,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2020-11-23",
+    "downloads": 468,
+    "revdeps": 0
   },
   {
     "id": 8121,
@@ -8671,7 +9960,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2025-10-08",
+    "downloads": 356,
+    "revdeps": 0
   },
   {
     "id": 8132,
@@ -8684,7 +9977,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1",
+    "published": "2015-11-11",
+    "downloads": 438,
+    "revdeps": 0
   },
   {
     "id": 8154,
@@ -8697,7 +9994,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2026-07-07",
+    "downloads": 552,
+    "revdeps": 0
   },
   {
     "id": 8158,
@@ -8723,7 +10024,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2022-06-01",
+    "downloads": 434,
+    "revdeps": 0
   },
   {
     "id": 8326,
@@ -8736,7 +10041,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.7",
+    "published": "2025-09-12",
+    "downloads": 600,
+    "revdeps": 0
   },
   {
     "id": 8384,
@@ -8749,7 +10058,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-06-24",
+    "downloads": 447,
+    "revdeps": 0
   },
   {
     "id": 8385,
@@ -8762,7 +10075,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-02-26",
+    "downloads": 328,
+    "revdeps": 0
   },
   {
     "id": 8413,
@@ -8775,7 +10092,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-06-30",
+    "downloads": 386,
+    "revdeps": 0
   },
   {
     "id": 8415,
@@ -8788,7 +10109,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2020-07-05",
+    "downloads": 595,
+    "revdeps": 0
   },
   {
     "id": 8438,
@@ -8801,7 +10126,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2017-09-06",
+    "downloads": 394,
+    "revdeps": 0
   },
   {
     "id": 8578,
@@ -8814,7 +10143,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.4",
+    "published": "2026-02-17",
+    "downloads": 366,
+    "revdeps": 0
   },
   {
     "id": 8619,
@@ -8827,7 +10160,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.0",
+    "published": "2026-10-30",
+    "downloads": 509,
+    "revdeps": 0
   },
   {
     "id": 8620,
@@ -8838,7 +10175,19 @@
     "maintainer": "",
     "url": "https://github.com/RodrigoZepeda/WHOicd",
     "exports": [],
-    "topics": ["api", "epidemiology", "icd", "icd-10", "icd-11", "icd10", "icd11", "r", "rpackage", "who", "world-health-organization"],
+    "topics": [
+      "api",
+      "epidemiology",
+      "icd",
+      "icd-10",
+      "icd-11",
+      "icd10",
+      "icd11",
+      "r",
+      "rpackage",
+      "who",
+      "world-health-organization"
+    ],
     "score": "NA",
     "stars": 8
   },
@@ -8853,7 +10202,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2025-08-26",
+    "downloads": 327,
+    "revdeps": 0
   },
   {
     "id": 8690,
@@ -8866,7 +10219,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2024-08-16",
+    "downloads": 429,
+    "revdeps": 0
   },
   {
     "id": 8729,
@@ -8879,7 +10236,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-04-21",
+    "downloads": 412,
+    "revdeps": 0
   },
   {
     "id": 8731,
@@ -8892,7 +10253,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.5",
+    "published": "2026-07-30",
+    "downloads": 445,
+    "revdeps": 0
   },
   {
     "id": 8774,
@@ -8905,7 +10270,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-09-24",
+    "downloads": 352,
+    "revdeps": 0
   },
   {
     "id": 8844,
@@ -8918,7 +10287,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2025-06-05",
+    "downloads": 670,
+    "revdeps": 0
   },
   {
     "id": 8894,
@@ -8931,7 +10304,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.2",
+    "published": "2024-09-23",
+    "downloads": 763,
+    "revdeps": 0
   },
   {
     "id": 8939,
@@ -8944,7 +10321,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5",
+    "published": "2018-09-25",
+    "downloads": 609,
+    "revdeps": 0
   },
   {
     "id": 8950,
@@ -8957,7 +10338,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.11",
+    "published": "2025-02-06",
+    "downloads": 38956,
+    "revdeps": 23
   },
   {
     "id": 8970,
@@ -8970,7 +10355,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2021-12-15",
+    "downloads": 600,
+    "revdeps": 0
   },
   {
     "id": 8973,
@@ -8983,7 +10372,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.12.1",
+    "published": "2026-12-01",
+    "downloads": 1335,
+    "revdeps": 0
   },
   {
     "id": 9016,
@@ -8996,7 +10389,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2023-11-27",
+    "downloads": 560,
+    "revdeps": 0
   },
   {
     "id": 9018,
@@ -9009,7 +10406,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.0",
+    "published": "2026-10-09",
+    "downloads": 804,
+    "revdeps": 0
   },
   {
     "id": 9074,
@@ -9022,7 +10423,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-10-24",
+    "downloads": 552,
+    "revdeps": 0
   },
   {
     "id": 9078,
@@ -9035,7 +10440,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-10-24",
+    "downloads": 552,
+    "revdeps": 0
   },
   {
     "id": 9083,
@@ -9048,7 +10457,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-08-20",
+    "downloads": 500,
+    "revdeps": 0
   },
   {
     "id": 9184,
@@ -9074,7 +10487,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2024-07-10",
+    "downloads": 480,
+    "revdeps": 0
   },
   {
     "id": 9304,
@@ -9087,7 +10504,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 48
+    "stars": 48,
+    "cran_version": "1.1.0",
+    "published": "2026-01-29",
+    "downloads": 1827,
+    "revdeps": 1
   },
   {
     "id": 9305,
@@ -9100,7 +10521,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 7
+    "stars": 7,
+    "cran_version": "1.1.0",
+    "published": "2026-02-26",
+    "downloads": 1044,
+    "revdeps": 0
   },
   {
     "id": 9345,
@@ -9113,7 +10538,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.1",
+    "published": "2026-08-28",
+    "downloads": 680,
+    "revdeps": 0
   },
   {
     "id": 9377,
@@ -9126,7 +10555,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.0",
+    "published": "2024-10-01",
+    "downloads": 723,
+    "revdeps": 0
   },
   {
     "id": 9432,
@@ -9139,7 +10572,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.0.3",
+    "published": "2025-11-23",
+    "downloads": 591,
+    "revdeps": 0
   },
   {
     "id": 9500,
@@ -9152,7 +10589,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.3",
+    "published": "2025-08-20",
+    "downloads": 1262,
+    "revdeps": 1
   },
   {
     "id": 9546,
@@ -9163,9 +10604,16 @@
     "maintainer": "",
     "url": "https://github.com/Bisaloo/asymptor",
     "exports": [],
-    "topics": ["epidemiology", "r-package"],
+    "topics": [
+      "epidemiology",
+      "r-package"
+    ],
     "score": "NA",
-    "stars": 4
+    "stars": 4,
+    "cran_version": "1.1.0",
+    "published": "2022-10-05",
+    "downloads": 537,
+    "revdeps": 0
   },
   {
     "id": 9567,
@@ -9178,7 +10626,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2021.1.2",
+    "published": "2021-03-30",
+    "downloads": 694,
+    "revdeps": 0
   },
   {
     "id": 9568,
@@ -9189,7 +10641,12 @@
     "maintainer": "",
     "url": "https://github.com/bethatkinson/attribrisk",
     "exports": [],
-    "topics": ["cran", "epidemiology", "r", "statistics"],
+    "topics": [
+      "cran",
+      "epidemiology",
+      "r",
+      "statistics"
+    ],
     "score": "NA",
     "stars": 4
   },
@@ -9204,7 +10661,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.5",
+    "published": "2023-11-17",
+    "downloads": 759,
+    "revdeps": 0
   },
   {
     "id": 9640,
@@ -9217,7 +10678,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.3",
+    "published": "2017-03-21",
+    "downloads": 807,
+    "revdeps": 1
   },
   {
     "id": 9652,
@@ -9228,9 +10693,21 @@
     "maintainer": "",
     "url": "https://github.com/reconhub/aweek",
     "exports": [],
-    "topics": ["date-formatting", "dates", "epidemiology", "r", "r-package", "timeseries", "week"],
+    "topics": [
+      "date-formatting",
+      "dates",
+      "epidemiology",
+      "r",
+      "r-package",
+      "timeseries",
+      "week"
+    ],
     "score": "NA",
-    "stars": 17
+    "stars": 17,
+    "cran_version": "1.0.3",
+    "published": "2022-10-06",
+    "downloads": 1775,
+    "revdeps": 2
   },
   {
     "id": 9706,
@@ -9243,7 +10720,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1",
+    "published": "2025-05-04",
+    "downloads": 601,
+    "revdeps": 0
   },
   {
     "id": 9730,
@@ -9254,7 +10735,12 @@
     "maintainer": "",
     "url": "https://github.com/jackolney/baldr",
     "exports": [],
-    "topics": ["epidemiology", "mathematical-modelling", "r", "shinyapps"],
+    "topics": [
+      "epidemiology",
+      "mathematical-modelling",
+      "r",
+      "shinyapps"
+    ],
     "score": "NA",
     "stars": 4
   },
@@ -9269,7 +10755,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.1",
+    "published": "2026-05-25",
+    "downloads": 629,
+    "revdeps": 0
   },
   {
     "id": 9913,
@@ -9280,7 +10770,12 @@
     "maintainer": "",
     "url": "https://github.com/bcgov/bcEpiRate",
     "exports": [],
-    "topics": ["epidemiology", "hlth", "r", "rstats"],
+    "topics": [
+      "epidemiology",
+      "hlth",
+      "r",
+      "rstats"
+    ],
     "score": "NA",
     "stars": 8
   },
@@ -9295,7 +10790,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2019-12-13",
+    "downloads": 586,
+    "revdeps": 0
   },
   {
     "id": 10020,
@@ -9308,7 +10807,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2020-05-12",
+    "downloads": 538,
+    "revdeps": 0
   },
   {
     "id": 10024,
@@ -9321,7 +10824,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-06-24",
+    "downloads": 472,
+    "revdeps": 0
   },
   {
     "id": 10076,
@@ -9334,7 +10841,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.9",
+    "published": "2026-10-06",
+    "downloads": 810,
+    "revdeps": 0
   },
   {
     "id": 10113,
@@ -9347,7 +10858,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1",
+    "published": "2018-01-27",
+    "downloads": 535,
+    "revdeps": 0
   },
   {
     "id": 10125,
@@ -9360,7 +10875,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3.4",
+    "published": "2026-09-17",
+    "downloads": 630,
+    "revdeps": 0
   },
   {
     "id": 10265,
@@ -9373,7 +10892,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2022-03-28",
+    "downloads": 1559,
+    "revdeps": 2
   },
   {
     "id": 10328,
@@ -9399,7 +10922,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2022-01-30",
+    "downloads": 590,
+    "revdeps": 0
   },
   {
     "id": 10453,
@@ -9410,7 +10937,19 @@
     "maintainer": "",
     "url": "https://github.com/epiforecasts/bpmodels",
     "exports": [],
-    "topics": ["branching-process", "epidemic-dynamics", "epidemic-modelling", "epidemic-simulations", "epidemiology", "epiverse", "outbreak-simulator", "r", "r-package", "transmission-chain", "transmission-chain-reconstruction"],
+    "topics": [
+      "branching-process",
+      "epidemic-dynamics",
+      "epidemic-modelling",
+      "epidemic-simulations",
+      "epidemiology",
+      "epiverse",
+      "outbreak-simulator",
+      "r",
+      "r-package",
+      "transmission-chain",
+      "transmission-chain-reconstruction"
+    ],
     "score": "NA",
     "stars": 7
   },
@@ -9425,7 +10964,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-04-25",
+    "downloads": 524,
+    "revdeps": 0
   },
   {
     "id": 10499,
@@ -9436,7 +10979,16 @@
     "maintainer": "",
     "url": "https://github.com/nfparsons/brfssTools",
     "exports": [],
-    "topics": ["brfss", "cdc", "data-harmonization", "epidemiology", "public-health", "r", "r-package", "survey-data"],
+    "topics": [
+      "brfss",
+      "cdc",
+      "data-harmonization",
+      "epidemiology",
+      "public-health",
+      "r",
+      "r-package",
+      "survey-data"
+    ],
     "score": "NA",
     "stars": 10
   },
@@ -9451,7 +11003,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2021-05-11",
+    "downloads": 537,
+    "revdeps": 0
   },
   {
     "id": 10713,
@@ -9464,7 +11020,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-04-07",
+    "downloads": 549,
+    "revdeps": 0
   },
   {
     "id": 10716,
@@ -9477,7 +11037,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.1.0",
+    "published": "2026-10-27",
+    "downloads": 552,
+    "revdeps": 0
   },
   {
     "id": 10721,
@@ -9490,7 +11054,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-08-26",
+    "downloads": 377,
+    "revdeps": 0
   },
   {
     "id": 10791,
@@ -9501,7 +11069,12 @@
     "maintainer": "",
     "url": "https://github.com/WorldHealthOrganization/casecountapp",
     "exports": [],
-    "topics": ["case-counts", "eios", "r", "visualization"],
+    "topics": [
+      "case-counts",
+      "eios",
+      "r",
+      "visualization"
+    ],
     "score": "NA",
     "stars": 2
   },
@@ -9516,7 +11089,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.6",
+    "published": "2021-02-26",
+    "downloads": 586,
+    "revdeps": 0
   },
   {
     "id": 10917,
@@ -9594,7 +11171,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.2",
+    "published": "2025-05-23",
+    "downloads": 599,
+    "revdeps": 0
   },
   {
     "id": 11046,
@@ -9607,7 +11188,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.5",
+    "published": "2024-05-27",
+    "downloads": 438,
+    "revdeps": 0
   },
   {
     "id": 11095,
@@ -9620,7 +11205,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2023-09-21",
+    "downloads": 521,
+    "revdeps": 0
   },
   {
     "id": 11185,
@@ -9633,7 +11222,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.4",
+    "published": "2026-11-12",
+    "downloads": 672,
+    "revdeps": 0
   },
   {
     "id": 11299,
@@ -9646,7 +11239,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.3",
+    "published": "2026-07-05",
+    "downloads": 558,
+    "revdeps": 0
   },
   {
     "id": 11428,
@@ -9659,7 +11256,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.2",
+    "published": "2025-05-02",
+    "downloads": 548,
+    "revdeps": 0
   },
   {
     "id": 11429,
@@ -9672,7 +11273,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.2-12",
+    "published": "2024-05-19",
+    "downloads": 29304,
+    "revdeps": 25
   },
   {
     "id": 11431,
@@ -9685,7 +11290,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2021-09-04",
+    "downloads": 534,
+    "revdeps": 0
   },
   {
     "id": 11446,
@@ -9698,7 +11307,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.3",
+    "published": "2025-08-20",
+    "downloads": 608,
+    "revdeps": 0
   },
   {
     "id": 11467,
@@ -9711,7 +11324,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7.2",
+    "published": "2025-04-11",
+    "downloads": 1613,
+    "revdeps": 1
   },
   {
     "id": 11492,
@@ -9724,7 +11341,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2023-01-11",
+    "downloads": 552,
+    "revdeps": 1
   },
   {
     "id": 11507,
@@ -9737,7 +11358,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2020-05-18",
+    "downloads": 478,
+    "revdeps": 0
   },
   {
     "id": 11641,
@@ -9750,7 +11375,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.10.4",
+    "published": "2026-09-24",
+    "downloads": 2795,
+    "revdeps": 1
   },
   {
     "id": 11769,
@@ -9761,9 +11390,18 @@
     "maintainer": "",
     "url": "https://github.com/socialcontactdata/contactdata",
     "exports": [],
-    "topics": ["demographics", "epidemiology", "r-package", "social-sciences"],
+    "topics": [
+      "demographics",
+      "epidemiology",
+      "r-package",
+      "social-sciences"
+    ],
     "score": "NA",
-    "stars": 11
+    "stars": 11,
+    "cran_version": "1.1.0",
+    "published": "2024-09-25",
+    "downloads": 726,
+    "revdeps": 0
   },
   {
     "id": 11771,
@@ -9776,7 +11414,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2026-05-08",
+    "downloads": 423,
+    "revdeps": 0
   },
   {
     "id": 11787,
@@ -9789,7 +11431,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-01-20",
+    "downloads": 400,
+    "revdeps": 0
   },
   {
     "id": 11822,
@@ -9802,7 +11448,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2024.7-31",
+    "published": "2024-07-31",
+    "downloads": 486,
+    "revdeps": 0
   },
   {
     "id": 11861,
@@ -9815,7 +11465,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2020-09-23",
+    "downloads": 537,
+    "revdeps": 0
   },
   {
     "id": 11954,
@@ -9828,7 +11482,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.3.3",
+    "published": "2023-10-15",
+    "downloads": 783,
+    "revdeps": 0
   },
   {
     "id": 11957,
@@ -9841,7 +11499,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2020-08-26",
+    "downloads": 580,
+    "revdeps": 0
   },
   {
     "id": 11958,
@@ -9854,7 +11516,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2020-04-14",
+    "downloads": 546,
+    "revdeps": 0
   },
   {
     "id": 11959,
@@ -9867,7 +11533,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.4",
+    "published": "2021-10-09",
+    "downloads": 571,
+    "revdeps": 0
   },
   {
     "id": 11960,
@@ -9880,7 +11550,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.1",
+    "published": "2021-07-28",
+    "downloads": 630,
+    "revdeps": 0
   },
   {
     "id": 11961,
@@ -9893,7 +11567,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2021-12-19",
+    "downloads": 615,
+    "revdeps": 0
   },
   {
     "id": 11964,
@@ -9906,7 +11584,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.9",
+    "published": "2022-08-10",
+    "downloads": 635,
+    "revdeps": 0
   },
   {
     "id": 11965,
@@ -9932,7 +11614,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2024.6.24",
+    "published": "2024-06-24",
+    "downloads": 631,
+    "revdeps": 0
   },
   {
     "id": 12149,
@@ -9945,7 +11631,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2026.5.13",
+    "published": "2026-05-13",
+    "downloads": 569,
+    "revdeps": 0
   },
   {
     "id": 12166,
@@ -9958,7 +11648,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2025.10.27",
+    "published": "2025-10-27",
+    "downloads": 688,
+    "revdeps": 1
   },
   {
     "id": 12205,
@@ -9971,7 +11665,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0-1",
+    "published": "2026-10-08",
+    "downloads": 2281,
+    "revdeps": 0
   },
   {
     "id": 12264,
@@ -9984,7 +11682,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.6",
+    "published": "2026-11-27",
+    "downloads": 659,
+    "revdeps": 0
   },
   {
     "id": 12292,
@@ -9997,7 +11699,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-11-07",
+    "downloads": 640,
+    "revdeps": 0
   },
   {
     "id": 12357,
@@ -10010,7 +11716,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2.1000",
+    "published": "2024-09-30",
+    "downloads": 1159,
+    "revdeps": 0
   },
   {
     "id": 12388,
@@ -10021,7 +11731,25 @@
     "maintainer": "",
     "url": "https://github.com/eebrown/data2019nCoV",
     "exports": [],
-    "topics": ["canada", "coronavirus", "covid", "covid-19", "covid-data", "data", "dataset", "epidemiology", "ncov", "ncov-2019", "ontario", "r", "rpackage", "situation-reports", "transcribed-data", "who", "world"],
+    "topics": [
+      "canada",
+      "coronavirus",
+      "covid",
+      "covid-19",
+      "covid-data",
+      "data",
+      "dataset",
+      "epidemiology",
+      "ncov",
+      "ncov-2019",
+      "ontario",
+      "r",
+      "rpackage",
+      "situation-reports",
+      "transcribed-data",
+      "who",
+      "world"
+    ],
     "score": "NA",
     "stars": 41
   },
@@ -10036,7 +11764,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-07-07",
+    "downloads": 499,
+    "revdeps": 0
   },
   {
     "id": 12428,
@@ -10049,7 +11781,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.8.15",
+    "published": "2026-09-22",
+    "downloads": 892,
+    "revdeps": 0
   },
   {
     "id": 12432,
@@ -10062,7 +11798,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-07-23",
+    "downloads": 4300,
+    "revdeps": 0
   },
   {
     "id": 12444,
@@ -10073,9 +11813,21 @@
     "maintainer": "",
     "url": "https://github.com/danicat/datasus",
     "exports": [],
-    "topics": ["brazil", "datasus", "health-informatics", "healthcare", "public-health", "r", "rstats"],
+    "topics": [
+      "brazil",
+      "datasus",
+      "health-informatics",
+      "healthcare",
+      "public-health",
+      "r",
+      "rstats"
+    ],
     "score": "NA",
-    "stars": 117
+    "stars": 117,
+    "cran_version": "0.16.2",
+    "published": "2026-10-06",
+    "downloads": 502,
+    "revdeps": 0
   },
   {
     "id": 12553,
@@ -10088,7 +11840,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.42",
+    "published": "2026-03-20",
+    "downloads": 146497,
+    "revdeps": 116
   },
   {
     "id": 12563,
@@ -10101,7 +11857,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2024-01-10",
+    "downloads": 493,
+    "revdeps": 0
   },
   {
     "id": 12589,
@@ -10114,7 +11874,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2025-12-09",
+    "downloads": 406,
+    "revdeps": 0
   },
   {
     "id": 12678,
@@ -10127,7 +11891,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.1.0",
+    "published": "2026-05-02",
+    "downloads": 666,
+    "revdeps": 0
   },
   {
     "id": 12681,
@@ -10140,7 +11908,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2016-08-01",
+    "downloads": 527,
+    "revdeps": 0
   },
   {
     "id": 12689,
@@ -10166,7 +11938,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2019-12-01",
+    "downloads": 529,
+    "revdeps": 0
   },
   {
     "id": 12776,
@@ -10192,7 +11968,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1",
+    "published": "2016-09-06",
+    "downloads": 493,
+    "revdeps": 0
   },
   {
     "id": 12806,
@@ -10205,7 +11985,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-01-14",
+    "downloads": 387,
+    "revdeps": 0
   },
   {
     "id": 12890,
@@ -10218,7 +12002,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7.0",
+    "published": "2026-07-14",
+    "downloads": 3023,
+    "revdeps": 1
   },
   {
     "id": 12899,
@@ -10231,7 +12019,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.1",
+    "published": "2026-04-27",
+    "downloads": 700,
+    "revdeps": 0
   },
   {
     "id": 12924,
@@ -10244,7 +12036,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.6",
+    "published": "2024-02-09",
+    "downloads": 798,
+    "revdeps": 0
   },
   {
     "id": 13000,
@@ -10257,7 +12053,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.1",
+    "published": "2023-11-12",
+    "downloads": 700,
+    "revdeps": 0
   },
   {
     "id": 13084,
@@ -10283,7 +12083,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-10-07",
+    "downloads": 421,
+    "revdeps": 0
   },
   {
     "id": 13231,
@@ -10296,7 +12100,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-04-29",
+    "downloads": 474,
+    "revdeps": 0
   },
   {
     "id": 13253,
@@ -10309,7 +12117,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.1",
+    "published": "2026-11-23",
+    "downloads": 111569,
+    "revdeps": 67
   },
   {
     "id": 13303,
@@ -10322,7 +12134,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.2",
+    "published": "2026-04-30",
+    "downloads": 498,
+    "revdeps": 0
   },
   {
     "id": 13346,
@@ -10335,7 +12151,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.2",
+    "published": "2021-12-10",
+    "downloads": 538,
+    "revdeps": 0
   },
   {
     "id": 13416,
@@ -10348,7 +12168,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2026-08-24",
+    "downloads": 384,
+    "revdeps": 0
   },
   {
     "id": 13553,
@@ -10361,7 +12185,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.0",
+    "published": "2026-09-24",
+    "downloads": 418,
+    "revdeps": 0
   },
   {
     "id": 13660,
@@ -10374,7 +12202,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5",
+    "published": "2025-11-06",
+    "downloads": 472,
+    "revdeps": 0
   },
   {
     "id": 13673,
@@ -10385,7 +12217,11 @@
     "maintainer": "The package maintainer <yourself@somewhere.net>",
     "url": "https://github.com/denisecammarota/endemic.channels",
     "exports": [],
-    "topics": ["endemic-channels", "epidemiology", "infectious-disease"],
+    "topics": [
+      "endemic-channels",
+      "epidemiology",
+      "infectious-disease"
+    ],
     "score": "NA",
     "stars": 1
   },
@@ -10400,7 +12236,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.30",
+    "published": "2026-12-02",
+    "downloads": 529,
+    "revdeps": 0
   },
   {
     "id": 13739,
@@ -10411,7 +12251,13 @@
     "maintainer": "",
     "url": "https://github.com/bcgov/epi.branch.sim",
     "exports": [],
-    "topics": ["branching-process", "epidemiology", "hlth", "simulations", "stochastic-processes"],
+    "topics": [
+      "branching-process",
+      "epidemiology",
+      "hlth",
+      "simulations",
+      "stochastic-processes"
+    ],
     "score": "NA",
     "stars": 11
   },
@@ -10426,7 +12272,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.7.0.0",
+    "published": "2026-02-19",
+    "downloads": 4617,
+    "revdeps": 2
   },
   {
     "id": 13744,
@@ -10439,7 +12289,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.0.2",
+    "published": "2026-12-03",
+    "downloads": 17711,
+    "revdeps": 7
   },
   {
     "id": 13747,
@@ -10452,7 +12306,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.5",
+    "published": "2018-11-19",
+    "downloads": 759,
+    "revdeps": 0
   },
   {
     "id": 13749,
@@ -10465,7 +12323,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2026-09-09",
+    "downloads": 471,
+    "revdeps": 0
   },
   {
     "id": 13750,
@@ -10478,7 +12340,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2023-03-22",
+    "downloads": 526,
+    "revdeps": 0
   },
   {
     "id": 13755,
@@ -10491,7 +12357,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.4.0",
+    "published": "2026-09-21",
+    "downloads": 753,
+    "revdeps": 0
   },
   {
     "id": 13758,
@@ -10504,7 +12374,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-08-07",
+    "downloads": 407,
+    "revdeps": 0
   },
   {
     "id": 13759,
@@ -10517,7 +12391,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-01-20",
+    "downloads": 447,
+    "revdeps": 1
   },
   {
     "id": 13761,
@@ -10530,7 +12408,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.6",
+    "published": "2026-02-25",
+    "downloads": 629,
+    "revdeps": 0
   },
   {
     "id": 13762,
@@ -10543,7 +12425,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-04-12",
+    "downloads": 854,
+    "revdeps": 0
   },
   {
     "id": 13767,
@@ -10556,7 +12442,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.16.1",
+    "published": "2026-11-21",
+    "downloads": 600,
+    "revdeps": 0
   },
   {
     "id": 13768,
@@ -10582,7 +12472,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2025-11-05",
+    "downloads": 1208,
+    "revdeps": 2
   },
   {
     "id": 13771,
@@ -10595,7 +12489,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.6-5",
+    "published": "2020-01-25",
+    "downloads": 631,
+    "revdeps": 0
   },
   {
     "id": 13772,
@@ -10608,7 +12506,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1-1",
+    "published": "2026-03-31",
+    "downloads": 610,
+    "revdeps": 0
   },
   {
     "id": 13775,
@@ -10621,7 +12523,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.11",
+    "published": "2023-11-29",
+    "downloads": 663,
+    "revdeps": 0
   },
   {
     "id": 13781,
@@ -10634,7 +12540,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.0",
+    "published": "2023-11-16",
+    "downloads": 685,
+    "revdeps": 0
   },
   {
     "id": 13785,
@@ -10645,9 +12555,21 @@
     "maintainer": "",
     "url": "https://github.com/dhaine/episensr",
     "exports": [],
-    "topics": ["bias", "cran", "epidemiology", "r", "r-package", "sensitivity-analysis", "statistics"],
+    "topics": [
+      "bias",
+      "cran",
+      "epidemiology",
+      "r",
+      "r-package",
+      "sensitivity-analysis",
+      "statistics"
+    ],
     "score": "NA",
-    "stars": 14
+    "stars": 14,
+    "cran_version": "2.2.0",
+    "published": "2026-08-28",
+    "downloads": 918,
+    "revdeps": 1
   },
   {
     "id": 13786,
@@ -10658,7 +12580,18 @@
     "maintainer": "",
     "url": "https://github.com/epiverse-trace/episoap",
     "exports": [],
-    "topics": ["automated-report", "decision-support", "epidemiology", "epiverse", "literate-programming", "outbreak-analysis", "pipelines", "r", "r-package", "rmarkdown-templates"],
+    "topics": [
+      "automated-report",
+      "decision-support",
+      "epidemiology",
+      "epiverse",
+      "literate-programming",
+      "outbreak-analysis",
+      "pipelines",
+      "r",
+      "r-package",
+      "rmarkdown-templates"
+    ],
     "score": "NA",
     "stars": 4
   },
@@ -10673,7 +12606,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2018-07-04",
+    "downloads": 587,
+    "revdeps": 0
   },
   {
     "id": 13792,
@@ -10686,7 +12623,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-11-13",
+    "downloads": 442,
+    "revdeps": 1
   },
   {
     "id": 13793,
@@ -10712,7 +12653,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.0",
+    "published": "2025-09-14",
+    "downloads": 472,
+    "revdeps": 0
   },
   {
     "id": 13795,
@@ -10723,9 +12668,17 @@
     "maintainer": "",
     "url": "https://github.com/reconhub/epitrix",
     "exports": [],
-    "topics": ["epidemiology", "r", "r-package"],
+    "topics": [
+      "epidemiology",
+      "r",
+      "r-package"
+    ],
     "score": "NA",
-    "stars": 12
+    "stars": 12,
+    "cran_version": "0.4.1",
+    "published": "2025-07-25",
+    "downloads": 928,
+    "revdeps": 0
   },
   {
     "id": 13802,
@@ -10736,9 +12689,28 @@
     "maintainer": "",
     "url": "https://github.com/UofUEpiBio/epiworldR",
     "exports": [],
-    "topics": ["abm", "agent-based-modeling", "covid-19", "epidemics", "epidemiology", "r-package", "r-programming", "rpack", "rpkg", "seir", "seir-model", "simulation", "sir", "sir-model"],
+    "topics": [
+      "abm",
+      "agent-based-modeling",
+      "covid-19",
+      "epidemics",
+      "epidemiology",
+      "r-package",
+      "r-programming",
+      "rpack",
+      "rpkg",
+      "seir",
+      "seir-model",
+      "simulation",
+      "sir",
+      "sir-model"
+    ],
     "score": "NA",
-    "stars": 14
+    "stars": 14,
+    "cran_version": "0.14.0.0",
+    "published": "2026-03-28",
+    "downloads": 825,
+    "revdeps": 2
   },
   {
     "id": 13803,
@@ -10751,7 +12723,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.3",
+    "published": "2025-05-14",
+    "downloads": 553,
+    "revdeps": 0
   },
   {
     "id": 13805,
@@ -10764,7 +12740,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.0",
+    "published": "2026-09-28",
+    "downloads": 475,
+    "revdeps": 0
   },
   {
     "id": 13813,
@@ -10777,7 +12757,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2025-10-28",
+    "downloads": 540,
+    "revdeps": 0
   },
   {
     "id": 13862,
@@ -10790,7 +12774,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.2",
+    "published": "2025-01-16",
+    "downloads": 516,
+    "revdeps": 0
   },
   {
     "id": 13871,
@@ -10803,7 +12791,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-02-19",
+    "downloads": 414,
+    "revdeps": 0
   },
   {
     "id": 13908,
@@ -10814,7 +12806,11 @@
     "maintainer": "",
     "url": "https://github.com/covid-19-Re/estimateR",
     "exports": [],
-    "topics": ["covid-19", "epidemiology", "outbreaks"],
+    "topics": [
+      "covid-19",
+      "epidemiology",
+      "outbreaks"
+    ],
     "score": "NA",
     "stars": 12
   },
@@ -10829,7 +12825,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.4.0",
+    "published": "2026-11-16",
+    "downloads": 769,
+    "revdeps": 0
   },
   {
     "id": 13923,
@@ -10842,7 +12842,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2025-04-12",
+    "downloads": 11356,
+    "revdeps": 2
   },
   {
     "id": 13963,
@@ -10855,7 +12859,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.4.5",
+    "published": "2025-03-03",
+    "downloads": 639,
+    "revdeps": 0
   },
   {
     "id": 14022,
@@ -10868,7 +12876,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.8.2",
+    "published": "2025-12-05",
+    "downloads": 607,
+    "revdeps": 0
   },
   {
     "id": 14166,
@@ -10881,7 +12893,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.3",
+    "published": "2026-09-29",
+    "downloads": 427,
+    "revdeps": 0
   },
   {
     "id": 14211,
@@ -10894,7 +12910,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1",
+    "published": "2018-12-21",
+    "downloads": 478,
+    "revdeps": 0
   },
   {
     "id": 14271,
@@ -10907,7 +12927,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.1",
+    "published": "2025-10-26",
+    "downloads": 512,
+    "revdeps": 0
   },
   {
     "id": 14502,
@@ -10920,7 +12944,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2026-11-22",
+    "downloads": 654,
+    "revdeps": 0
   },
   {
     "id": 14503,
@@ -10959,7 +12987,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.6",
+    "published": "2026-08-28",
+    "downloads": 623,
+    "revdeps": 0
   },
   {
     "id": 14794,
@@ -10972,7 +13004,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.0",
+    "published": "2026-11-15",
+    "downloads": 612,
+    "revdeps": 0
   },
   {
     "id": 14881,
@@ -10985,7 +13021,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.1",
+    "published": "2026-10-09",
+    "downloads": 625,
+    "revdeps": 0
   },
   {
     "id": 14896,
@@ -10996,9 +13036,19 @@
     "maintainer": "Brad Cannell <brad.cannell@gmail.com>",
     "url": "https://github.com/brad-cannell/freqtables",
     "exports": [],
-    "topics": ["categorical-data", "data-analysis", "descriptive-statistics", "epidemiology", "r"],
+    "topics": [
+      "categorical-data",
+      "data-analysis",
+      "descriptive-statistics",
+      "epidemiology",
+      "r"
+    ],
     "score": "NA",
-    "stars": 15
+    "stars": 15,
+    "cran_version": "0.1.1",
+    "published": "2022-04-03",
+    "downloads": 771,
+    "revdeps": 0
   },
   {
     "id": 14923,
@@ -11011,7 +13061,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.5",
+    "published": "2023-02-09",
+    "downloads": 656,
+    "revdeps": 0
   },
   {
     "id": 15024,
@@ -11024,7 +13078,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.63",
+    "published": "2026-12-01",
+    "downloads": 1069,
+    "revdeps": 2
   },
   {
     "id": 15127,
@@ -11037,7 +13095,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.15.3",
+    "published": "2026-10-26",
+    "downloads": 34899,
+    "revdeps": 5
   },
   {
     "id": 15179,
@@ -11050,7 +13112,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.1",
+    "published": "2026-11-30",
+    "downloads": 574,
+    "revdeps": 0
   },
   {
     "id": 15258,
@@ -11063,7 +13129,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2021-07-12",
+    "downloads": 564,
+    "revdeps": 0
   },
   {
     "id": 15281,
@@ -11076,7 +13146,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.0",
+    "published": "2026-08-01",
+    "downloads": 393,
+    "revdeps": 0
   },
   {
     "id": 15294,
@@ -11089,7 +13163,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.8",
+    "published": "2026-07-27",
+    "downloads": 748,
+    "revdeps": 2
   },
   {
     "id": 15345,
@@ -11100,7 +13178,10 @@
     "maintainer": "",
     "url": "https://github.com/WorldHealthOrganization/geocard",
     "exports": [],
-    "topics": ["case-counts", "eios"],
+    "topics": [
+      "case-counts",
+      "eios"
+    ],
     "score": "NA",
     "stars": 1
   },
@@ -11113,7 +13194,11 @@
     "maintainer": "",
     "url": "https://github.com/WorldHealthOrganization/geoutils",
     "exports": [],
-    "topics": ["eios", "geography", "r"],
+    "topics": [
+      "eios",
+      "geography",
+      "r"
+    ],
     "score": "NA",
     "stars": 4
   },
@@ -11128,7 +13213,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2021-05-09",
+    "downloads": 610,
+    "revdeps": 0
   },
   {
     "id": 15570,
@@ -11141,7 +13230,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-10-06",
+    "downloads": 435,
+    "revdeps": 0
   },
   {
     "id": 15754,
@@ -11152,9 +13245,21 @@
     "maintainer": "",
     "url": "https://github.com/biostats-dev/ggsurveillance",
     "exports": [],
-    "topics": ["epidemiology", "infectious-disease-surveillance", "infectious-diseases", "outbreaks", "r", "r-package", "rstats"],
+    "topics": [
+      "epidemiology",
+      "infectious-disease-surveillance",
+      "infectious-diseases",
+      "outbreaks",
+      "r",
+      "r-package",
+      "rstats"
+    ],
     "score": "NA",
-    "stars": 12
+    "stars": 12,
+    "cran_version": "0.5.2",
+    "published": "2025-11-27",
+    "downloads": 615,
+    "revdeps": 0
   },
   {
     "id": 15879,
@@ -11167,7 +13272,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2026-09-09",
+    "downloads": 489,
+    "revdeps": 0
   },
   {
     "id": 15930,
@@ -11204,7 +13313,13 @@
     "maintainer": "The WHO Go.Data Team <godata@who.int>",
     "url": "https://github.com/WorldHealthOrganization/godataR",
     "exports": [],
-    "topics": ["api", "covid19", "epidemiology", "godata", "r-analytics"],
+    "topics": [
+      "api",
+      "covid19",
+      "epidemiology",
+      "godata",
+      "r-analytics"
+    ],
     "score": "NA",
     "stars": 13
   },
@@ -11219,7 +13334,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.4",
+    "published": "2026-08-24",
+    "downloads": 372,
+    "revdeps": 0
   },
   {
     "id": 16169,
@@ -11232,7 +13351,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.8.0",
+    "published": "2026-09-22",
+    "downloads": 419,
+    "revdeps": 0
   },
   {
     "id": 16235,
@@ -11245,7 +13368,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3.1",
+    "published": "2026-09-08",
+    "downloads": 516,
+    "revdeps": 0
   },
   {
     "id": 16280,
@@ -11258,7 +13385,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.5",
+    "published": "2020-06-08",
+    "downloads": 519,
+    "revdeps": 0
   },
   {
     "id": 16307,
@@ -11271,7 +13402,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-09-02",
+    "downloads": 392,
+    "revdeps": 0
   },
   {
     "id": 16354,
@@ -11284,7 +13419,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.5",
+    "published": "2026-06-02",
+    "downloads": 540,
+    "revdeps": 0
   },
   {
     "id": 16442,
@@ -11295,7 +13434,11 @@
     "maintainer": "",
     "url": "https://github.com/CDCgov/hazprox",
     "exports": [],
-    "topics": ["geospatial-data", "public-health", "r"],
+    "topics": [
+      "geospatial-data",
+      "public-health",
+      "r"
+    ],
     "score": "NA",
     "stars": 3
   },
@@ -11310,7 +13453,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.9.4",
+    "published": "2026-06-26",
+    "downloads": 816,
+    "revdeps": 1
   },
   {
     "id": 16496,
@@ -11323,7 +13470,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.0",
+    "published": "2026-09-07",
+    "downloads": 572,
+    "revdeps": 0
   },
   {
     "id": 16498,
@@ -11336,7 +13487,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.1",
+    "published": "2026-05-26",
+    "downloads": 610,
+    "revdeps": 0
   },
   {
     "id": 16593,
@@ -11349,7 +13504,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3.3",
+    "published": "2026-04-08",
+    "downloads": 437,
+    "revdeps": 0
   },
   {
     "id": 16594,
@@ -11362,7 +13521,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.13.4",
+    "published": "2024-10-07",
+    "downloads": 1788,
+    "revdeps": 0
   },
   {
     "id": 16606,
@@ -11375,7 +13538,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2025-01-10",
+    "downloads": 426,
+    "revdeps": 0
   },
   {
     "id": 16655,
@@ -11401,7 +13568,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2024-11-13",
+    "downloads": 588,
+    "revdeps": 0
   },
   {
     "id": 16693,
@@ -11414,7 +13585,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2025-07-21",
+    "downloads": 453,
+    "revdeps": 0
   },
   {
     "id": 16704,
@@ -11427,7 +13602,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.42",
+    "published": "2026-12-02",
+    "downloads": 516,
+    "revdeps": 0
   },
   {
     "id": 16707,
@@ -11440,7 +13619,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-11-25",
+    "downloads": 171,
+    "revdeps": 0
   },
   {
     "id": 16733,
@@ -11453,7 +13636,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2020-01-21",
+    "downloads": 513,
+    "revdeps": 0
   },
   {
     "id": 16778,
@@ -11466,7 +13653,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 2
+    "stars": 2,
+    "cran_version": "1.0.0",
+    "published": "2025-05-23",
+    "downloads": 587,
+    "revdeps": 1
   },
   {
     "id": 16806,
@@ -11479,7 +13670,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.8",
+    "published": "2025-04-19",
+    "downloads": 580,
+    "revdeps": 0
   },
   {
     "id": 16886,
@@ -11492,7 +13687,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.5",
+    "published": "2023-12-13",
+    "downloads": 544,
+    "revdeps": 0
   },
   {
     "id": 16896,
@@ -11505,7 +13704,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.0.2",
+    "published": "2025-07-30",
+    "downloads": 16168,
+    "revdeps": 3
   },
   {
     "id": 16950,
@@ -11518,7 +13721,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2016-11-16",
+    "downloads": 527,
+    "revdeps": 0
   },
   {
     "id": 16967,
@@ -11531,7 +13738,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2018-05-23",
+    "downloads": 587,
+    "revdeps": 0
   },
   {
     "id": 16969,
@@ -11544,7 +13755,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2024-08-20",
+    "downloads": 407,
+    "revdeps": 0
   },
   {
     "id": 16971,
@@ -11557,7 +13772,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2022-03-12",
+    "downloads": 543,
+    "revdeps": 0
   },
   {
     "id": 16972,
@@ -11570,7 +13789,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.2",
+    "published": "2026-11-01",
+    "downloads": 516,
+    "revdeps": 0
   },
   {
     "id": 17017,
@@ -11596,7 +13819,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2020-01-14",
+    "downloads": 510,
+    "revdeps": 0
   },
   {
     "id": 17167,
@@ -11609,7 +13836,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.4",
+    "published": "2025-10-14",
+    "downloads": 557,
+    "revdeps": 0
   },
   {
     "id": 17168,
@@ -11622,7 +13853,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.15",
+    "published": "2019-11-07",
+    "downloads": 665,
+    "revdeps": 0
   },
   {
     "id": 17190,
@@ -11635,7 +13870,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2026-11-01",
+    "downloads": 543,
+    "revdeps": 0
   },
   {
     "id": 17192,
@@ -11648,7 +13887,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-11-28",
+    "downloads": 53,
+    "revdeps": 0
   },
   {
     "id": 17193,
@@ -11661,7 +13904,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2025-11-09",
+    "downloads": 1896,
+    "revdeps": 0
   },
   {
     "id": 17225,
@@ -11672,7 +13919,14 @@
     "maintainer": "Mamadou Ndiaye <epinotes@gmail.com>",
     "url": "https://github.com/epinotes/injurymatrix",
     "exports": [],
-    "topics": ["icd", "injury", "injury-matrix", "public-health", "r", "surveillance"],
+    "topics": [
+      "icd",
+      "injury",
+      "injury-matrix",
+      "public-health",
+      "r",
+      "surveillance"
+    ],
     "score": "NA",
     "stars": 4
   },
@@ -11685,7 +13939,12 @@
     "maintainer": "Fabian Schwendinger <fabian.schwendinger@unibas.ch>",
     "url": "https://github.com/FSchwendinger/interpretablePA",
     "exports": [],
-    "topics": ["accelerometer", "human-movement", "physical-activity", "public-health"],
+    "topics": [
+      "accelerometer",
+      "human-movement",
+      "physical-activity",
+      "public-health"
+    ],
     "score": "NA",
     "stars": 8
   },
@@ -11700,7 +13959,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2026-09-11",
+    "downloads": 465,
+    "revdeps": 0
   },
   {
     "id": 17565,
@@ -11713,7 +13976,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.4",
+    "published": "2026-11-03",
+    "downloads": 639,
+    "revdeps": 1
   },
   {
     "id": 17566,
@@ -11726,7 +13993,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-02-25",
+    "downloads": 442,
+    "revdeps": 0
   },
   {
     "id": 17591,
@@ -11739,7 +14010,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2026-08-19",
+    "downloads": 400,
+    "revdeps": 0
   },
   {
     "id": 17598,
@@ -11765,7 +14040,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2024.2026.18",
+    "published": "2026-05-17",
+    "downloads": 525,
+    "revdeps": 0
   },
   {
     "id": 17694,
@@ -11791,7 +14070,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.2",
+    "published": "2025-08-28",
+    "downloads": 382,
+    "revdeps": 0
   },
   {
     "id": 17764,
@@ -11804,7 +14087,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7",
+    "published": "2015-08-28",
+    "downloads": 504,
+    "revdeps": 0
   },
   {
     "id": 17835,
@@ -11815,7 +14102,12 @@
     "maintainer": "",
     "url": "https://github.com/Kent-PHO/kphotools",
     "exports": [],
-    "topics": ["epidemiology", "health-intelligence", "public-health", "r"],
+    "topics": [
+      "epidemiology",
+      "health-intelligence",
+      "public-health",
+      "r"
+    ],
     "score": "NA",
     "stars": 3
   },
@@ -11828,7 +14120,12 @@
     "maintainer": "The WHO Go.Data Team <godata@who.int>",
     "url": "https://github.com/WorldHealthOrganization/lab2godata",
     "exports": [],
-    "topics": ["godata", "laboratory-automation", "r", "rshiny-application"],
+    "topics": [
+      "godata",
+      "laboratory-automation",
+      "r",
+      "rshiny-application"
+    ],
     "score": "NA",
     "stars": 2
   },
@@ -11843,7 +14140,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2023-01-15",
+    "downloads": 499,
+    "revdeps": 0
   },
   {
     "id": 17905,
@@ -11854,7 +14155,19 @@
     "maintainer": "",
     "url": "https://github.com/YisaAdeniyiAbolade/lad-seir-calibration",
     "exports": [],
-    "topics": ["epidemic-forecasting", "epidemiology", "least-absolute-deviations", "predictive-intervals", "r-package", "reproducible-research", "robust-statistics", "rstats", "seir-model", "shiny", "simulation"],
+    "topics": [
+      "epidemic-forecasting",
+      "epidemiology",
+      "least-absolute-deviations",
+      "predictive-intervals",
+      "r-package",
+      "reproducible-research",
+      "robust-statistics",
+      "rstats",
+      "seir-model",
+      "shiny",
+      "simulation"
+    ],
     "score": "NA",
     "stars": 11
   },
@@ -11869,7 +14182,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2026-05-28",
+    "downloads": 545,
+    "revdeps": 0
   },
   {
     "id": 17922,
@@ -11882,7 +14199,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.2",
+    "published": "2026-11-10",
+    "downloads": 562,
+    "revdeps": 0
   },
   {
     "id": 17936,
@@ -11895,7 +14216,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.5.3",
+    "published": "2026-01-07",
+    "downloads": 896,
+    "revdeps": 0
   },
   {
     "id": 18012,
@@ -11908,7 +14233,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2024-03-09",
+    "downloads": 592,
+    "revdeps": 0
   },
   {
     "id": 18057,
@@ -11934,7 +14263,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.29.1",
+    "published": "2019-10-02",
+    "downloads": 537,
+    "revdeps": 0
   },
   {
     "id": 18079,
@@ -11945,7 +14278,19 @@
     "maintainer": "",
     "url": "https://github.com/steno-aarhus/legliv",
     "exports": [],
-    "topics": ["cancer-research", "data-analysis", "epidemiology", "nutritional-epidemiology", "nutritional-science", "open-science", "reproducibility", "reproducible-research", "research-project", "rstats", "ukbiobank"],
+    "topics": [
+      "cancer-research",
+      "data-analysis",
+      "epidemiology",
+      "nutritional-epidemiology",
+      "nutritional-science",
+      "open-science",
+      "reproducibility",
+      "reproducible-research",
+      "research-project",
+      "rstats",
+      "ukbiobank"
+    ],
     "score": "NA",
     "stars": 5
   },
@@ -11960,7 +14305,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-07-21",
+    "downloads": 349,
+    "revdeps": 0
   },
   {
     "id": 18180,
@@ -11973,7 +14322,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.12",
+    "published": "2023-08-07",
+    "downloads": 599,
+    "revdeps": 0
   },
   {
     "id": 18204,
@@ -11986,7 +14339,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2024-05-03",
+    "downloads": 561,
+    "revdeps": 0
   },
   {
     "id": 18225,
@@ -11999,7 +14356,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-12-15",
+    "downloads": 376,
+    "revdeps": 0
   },
   {
     "id": 18342,
@@ -12012,7 +14373,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-10-16",
+    "downloads": 459,
+    "revdeps": 0
   },
   {
     "id": 18494,
@@ -12025,7 +14390,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-10-24",
+    "downloads": 430,
+    "revdeps": 0
   },
   {
     "id": 18783,
@@ -12038,7 +14407,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2020-02-21",
+    "downloads": 689,
+    "revdeps": 1
   },
   {
     "id": 18870,
@@ -12051,7 +14424,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2025-11-13",
+    "downloads": 379,
+    "revdeps": 0
   },
   {
     "id": 18878,
@@ -12062,7 +14439,14 @@
     "maintainer": "Monica Gerber <mwgerber@gmail.com>",
     "url": "https://github.com/ropensci-archive/mchtoolbox",
     "exports": [],
-    "topics": ["public-health", "r", "r-package", "rstats", "unconf", "unconf18"],
+    "topics": [
+      "public-health",
+      "r",
+      "r-package",
+      "rstats",
+      "unconf",
+      "unconf18"
+    ],
     "score": "NA",
     "stars": 13
   },
@@ -12077,7 +14461,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.2",
+    "published": "2020-06-15",
+    "downloads": 509,
+    "revdeps": 0
   },
   {
     "id": 18943,
@@ -12088,9 +14476,17 @@
     "maintainer": "Brad Cannell <brad.cannell@gmail.com>",
     "url": "https://github.com/brad-cannell/meantables",
     "exports": [],
-    "topics": ["descriptive-statistics", "epidemiology", "r"],
+    "topics": [
+      "descriptive-statistics",
+      "epidemiology",
+      "r"
+    ],
     "score": "NA",
-    "stars": 8
+    "stars": 8,
+    "cran_version": "0.1.2",
+    "published": "2022-03-19",
+    "downloads": 557,
+    "revdeps": 0
   },
   {
     "id": 18944,
@@ -12103,7 +14499,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-03-31",
+    "downloads": 495,
+    "revdeps": 0
   },
   {
     "id": 18967,
@@ -12116,7 +14516,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.5.1",
+    "published": "2025-06-07",
+    "downloads": 16781,
+    "revdeps": 6
   },
   {
     "id": 18970,
@@ -12129,7 +14533,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.10.0",
+    "published": "2026-10-03",
+    "downloads": 585,
+    "revdeps": 0
   },
   {
     "id": 18992,
@@ -12142,7 +14550,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.19",
+    "published": "2025-07-25",
+    "downloads": 927,
+    "revdeps": 1
   },
   {
     "id": 18993,
@@ -12155,7 +14567,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.16",
+    "published": "2023-06-20",
+    "downloads": 744,
+    "revdeps": 0
   },
   {
     "id": 18994,
@@ -12168,7 +14584,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.4",
+    "published": "2025-08-24",
+    "downloads": 691,
+    "revdeps": 0
   },
   {
     "id": 19041,
@@ -12181,7 +14601,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.0",
+    "published": "2026-07-20",
+    "downloads": 770,
+    "revdeps": 1
   },
   {
     "id": 19063,
@@ -12194,7 +14618,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2023-10-10",
+    "downloads": 549,
+    "revdeps": 0
   },
   {
     "id": 19140,
@@ -12207,7 +14635,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4-5",
+    "published": "2023-07-16",
+    "downloads": 639,
+    "revdeps": 3
   },
   {
     "id": 19187,
@@ -12220,7 +14652,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2-4",
+    "published": "2025-05-30",
+    "downloads": 6752,
+    "revdeps": 0
   },
   {
     "id": 19264,
@@ -12233,7 +14669,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.0.0",
+    "published": "2026-07-29",
+    "downloads": 1369,
+    "revdeps": 1
   },
   {
     "id": 19271,
@@ -12259,7 +14699,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.9",
+    "published": "2026-11-01",
+    "downloads": 668,
+    "revdeps": 0
   },
   {
     "id": 19455,
@@ -12272,7 +14716,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.1",
+    "published": "2025-03-05",
+    "downloads": 420,
+    "revdeps": 0
   },
   {
     "id": 19542,
@@ -12285,7 +14733,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-01-08",
+    "downloads": 405,
+    "revdeps": 0
   },
   {
     "id": 19553,
@@ -12298,7 +14750,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "10.8-1",
+    "published": "2025-04-30",
+    "downloads": 744,
+    "revdeps": 1
   },
   {
     "id": 19583,
@@ -12311,7 +14767,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.9",
+    "published": "2023-01-25",
+    "downloads": 472,
+    "revdeps": 0
   },
   {
     "id": 19620,
@@ -12324,7 +14784,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1-3",
+    "published": "2023-09-07",
+    "downloads": 467,
+    "revdeps": 0
   },
   {
     "id": 19786,
@@ -12337,7 +14801,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2025-02-11",
+    "downloads": 450,
+    "revdeps": 0
   },
   {
     "id": 19846,
@@ -12350,7 +14818,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.9.1",
+    "published": "2024-01-23",
+    "downloads": 530,
+    "revdeps": 0
   },
   {
     "id": 19884,
@@ -12363,7 +14835,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.3",
+    "published": "2024-07-11",
+    "downloads": 17417,
+    "revdeps": 13
   },
   {
     "id": 19909,
@@ -12376,7 +14852,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7.8",
+    "published": "2026-10-02",
+    "downloads": 416,
+    "revdeps": 0
   },
   {
     "id": 19972,
@@ -12389,7 +14869,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.0",
+    "published": "2026-10-26",
+    "downloads": 461,
+    "revdeps": 0
   },
   {
     "id": 19978,
@@ -12402,7 +14886,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2026-09-18",
+    "downloads": 410,
+    "revdeps": 0
   },
   {
     "id": 20130,
@@ -12415,7 +14903,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.5",
+    "published": "2026-09-02",
+    "downloads": 363,
+    "revdeps": 1
   },
   {
     "id": 20150,
@@ -12428,7 +14920,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1",
+    "published": "2022-05-13",
+    "downloads": 466,
+    "revdeps": 0
   },
   {
     "id": 20229,
@@ -12441,7 +14937,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.0",
+    "published": "2025-05-14",
+    "downloads": 642,
+    "revdeps": 0
   },
   {
     "id": 20251,
@@ -12452,7 +14952,13 @@
     "maintainer": "",
     "url": "https://github.com/CDCgov/nchsdata",
     "exports": [],
-    "topics": ["data", "public-health", "r", "survey", "survey-data"],
+    "topics": [
+      "data",
+      "public-health",
+      "r",
+      "survey",
+      "survey-data"
+    ],
     "score": "NA",
     "stars": 4
   },
@@ -12467,7 +14973,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.49",
+    "published": "2026-11-16",
+    "downloads": 798,
+    "revdeps": 1
   },
   {
     "id": 20324,
@@ -12480,7 +14990,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.25.1",
+    "published": "2026-10-22",
+    "downloads": 911,
+    "revdeps": 0
   },
   {
     "id": 20349,
@@ -12493,7 +15007,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2022-08-28",
+    "downloads": 758,
+    "revdeps": 2
   },
   {
     "id": 20418,
@@ -12506,7 +15024,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.4.1",
+    "published": "2025-10-14",
+    "downloads": 2770,
+    "revdeps": 1
   },
   {
     "id": 20486,
@@ -12519,7 +15041,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.2",
+    "published": "2026-01-18",
+    "downloads": 813,
+    "revdeps": 0
   },
   {
     "id": 20548,
@@ -12532,7 +15058,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2023-12-19",
+    "downloads": 519,
+    "revdeps": 0
   },
   {
     "id": 20597,
@@ -12545,7 +15075,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.0",
+    "published": "2026-11-15",
+    "downloads": 556,
+    "revdeps": 0
   },
   {
     "id": 20626,
@@ -12558,7 +15092,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2024-02-09",
+    "downloads": 573,
+    "revdeps": 0
   },
   {
     "id": 20660,
@@ -12571,7 +15109,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2026-04-24",
+    "downloads": 402,
+    "revdeps": 0
   },
   {
     "id": 20679,
@@ -12584,7 +15126,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.5",
+    "published": "2020-01-13",
+    "downloads": 561,
+    "revdeps": 0
   },
   {
     "id": 20747,
@@ -12597,7 +15143,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.3",
+    "published": "2024-06-21",
+    "downloads": 542,
+    "revdeps": 0
   },
   {
     "id": 20748,
@@ -12610,7 +15160,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.1",
+    "published": "2025-06-06",
+    "downloads": 482,
+    "revdeps": 0
   },
   {
     "id": 20756,
@@ -12623,7 +15177,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.0",
+    "published": "2024-03-13",
+    "downloads": 461,
+    "revdeps": 0
   },
   {
     "id": 20761,
@@ -12636,7 +15194,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2023-01-06",
+    "downloads": 459,
+    "revdeps": 0
   },
   {
     "id": 20818,
@@ -12660,7 +15222,12 @@
     "maintainer": "The package maintainer is <georgina.anderson@phe.gov.uk>",
     "url": "https://github.com/simonthelwall/odsR",
     "exports": [],
-    "topics": ["nhs-digital", "public-health", "public-health-england", "r"],
+    "topics": [
+      "nhs-digital",
+      "public-health",
+      "public-health-england",
+      "r"
+    ],
     "score": "NA",
     "stars": 2
   },
@@ -12675,7 +15242,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2026-08-26",
+    "downloads": 352,
+    "revdeps": 0
   },
   {
     "id": 20848,
@@ -12688,7 +15259,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2026-03-09",
+    "downloads": 538,
+    "revdeps": 0
   },
   {
     "id": 20875,
@@ -12701,7 +15276,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.8.0",
+    "published": "2020-10-08",
+    "downloads": 604,
+    "revdeps": 0
   },
   {
     "id": 20901,
@@ -12712,7 +15291,19 @@
     "maintainer": "",
     "url": "https://github.com/andrew-farrey/onepagr",
     "exports": [],
-    "topics": ["accessibility", "pdf", "pdf-ua", "public-health", "quarto", "r", "r-package", "reporting", "rstats", "typst", "wcag"],
+    "topics": [
+      "accessibility",
+      "pdf",
+      "pdf-ua",
+      "public-health",
+      "quarto",
+      "r",
+      "r-package",
+      "reporting",
+      "rstats",
+      "typst",
+      "wcag"
+    ],
     "score": "NA",
     "stars": 1
   },
@@ -12727,7 +15318,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2020-01-13",
+    "downloads": 485,
+    "revdeps": 0
   },
   {
     "id": 21141,
@@ -12740,7 +15335,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.1",
+    "published": "2026-05-23",
+    "downloads": 544,
+    "revdeps": 0
   },
   {
     "id": 21157,
@@ -12753,7 +15352,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.4",
+    "published": "2025-12-17",
+    "downloads": 705,
+    "revdeps": 1
   },
   {
     "id": 21158,
@@ -12764,7 +15367,14 @@
     "maintainer": "",
     "url": "https://github.com/outbreak-info/R-outbreak-info",
     "exports": [],
-    "topics": ["epidemiology", "genomics", "genomics-data", "genomics-visualization", "rstats", "rstats-package"],
+    "topics": [
+      "epidemiology",
+      "genomics",
+      "genomics-data",
+      "genomics-visualization",
+      "rstats",
+      "rstats-package"
+    ],
     "score": "NA",
     "stars": 21
   },
@@ -12779,7 +15389,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2026-10-19",
+    "downloads": 563,
+    "revdeps": 1
   },
   {
     "id": 21215,
@@ -12792,7 +15406,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.0",
+    "published": "2024-04-02",
+    "downloads": 447,
+    "revdeps": 0
   },
   {
     "id": 21353,
@@ -12803,7 +15421,12 @@
     "maintainer": "",
     "url": "https://github.com/BIOSECURE-EU/parametra",
     "exports": [],
-    "topics": ["compartmental-models", "disease-modeling", "epidemiology", "veterinary-epidemiology"],
+    "topics": [
+      "compartmental-models",
+      "disease-modeling",
+      "epidemiology",
+      "veterinary-epidemiology"
+    ],
     "score": "NA",
     "stars": 1
   },
@@ -12818,7 +15441,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.7",
+    "published": "2026-11-06",
+    "downloads": 633,
+    "revdeps": 1
   },
   {
     "id": 21541,
@@ -12831,7 +15458,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.3",
+    "published": "2026-07-02",
+    "downloads": 575,
+    "revdeps": 0
   },
   {
     "id": 21547,
@@ -12857,7 +15488,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.1.0",
+    "published": "2026-03-24",
+    "downloads": 758,
+    "revdeps": 0
   },
   {
     "id": 21568,
@@ -12870,7 +15505,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "4.1",
+    "published": "2025-09-08",
+    "downloads": 630,
+    "revdeps": 0
   },
   {
     "id": 21585,
@@ -12883,7 +15522,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2023-10-09",
+    "downloads": 458,
+    "revdeps": 0
   },
   {
     "id": 21597,
@@ -12896,7 +15539,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.4",
+    "published": "2026-09-08",
+    "downloads": 439,
+    "revdeps": 0
   },
   {
     "id": 21605,
@@ -12907,7 +15554,13 @@
     "maintainer": "",
     "url": "https://github.com/ericmshearer/people",
     "exports": [],
-    "topics": ["api", "census", "epidemiology", "public-health", "r"],
+    "topics": [
+      "api",
+      "census",
+      "epidemiology",
+      "public-health",
+      "r"
+    ],
     "score": "NA",
     "stars": 2
   },
@@ -12922,7 +15575,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3",
+    "published": "2023-09-05",
+    "downloads": 668,
+    "revdeps": 0
   },
   {
     "id": 21643,
@@ -12935,7 +15592,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.0",
+    "published": "2023-08-16",
+    "downloads": 440,
+    "revdeps": 0
   },
   {
     "id": 21716,
@@ -12948,7 +15609,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2022-01-15",
+    "downloads": 529,
+    "revdeps": 0
   },
   {
     "id": 21733,
@@ -12961,7 +15626,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.5",
+    "published": "2026-03-03",
+    "downloads": 530,
+    "revdeps": 0
   },
   {
     "id": 21781,
@@ -12974,7 +15643,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.1",
+    "published": "2015-11-17",
+    "downloads": 478,
+    "revdeps": 0
   },
   {
     "id": 21788,
@@ -12985,9 +15658,18 @@
     "maintainer": "Justin Lessler <jlessler@unc.edu>",
     "url": "https://github.com/HopkinsIDD/phylosamp",
     "exports": [],
-    "topics": ["package", "phylogenetics", "r", "sampling"],
+    "topics": [
+      "package",
+      "phylogenetics",
+      "r",
+      "sampling"
+    ],
     "score": "NA",
-    "stars": 15
+    "stars": 15,
+    "cran_version": "1.0.1",
+    "published": "2023-05-23",
+    "downloads": 493,
+    "revdeps": 0
   },
   {
     "id": 21940,
@@ -13000,7 +15682,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.3",
+    "published": "2026-06-09",
+    "downloads": 479,
+    "revdeps": 0
   },
   {
     "id": 21954,
@@ -13013,7 +15699,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2026.9.23",
+    "published": "2026-09-23",
+    "downloads": 721,
+    "revdeps": 0
   },
   {
     "id": 22041,
@@ -13026,7 +15716,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.4",
+    "published": "2026-04-03",
+    "downloads": 474,
+    "revdeps": 0
   },
   {
     "id": 22148,
@@ -13037,9 +15731,22 @@
     "maintainer": "",
     "url": "https://github.com/FinnishCancerRegistry/popEpi",
     "exports": [],
-    "topics": ["adjust-estimates", "age-adjusting", "direct-adjusting", "epidemiology", "indirect-adjusting", "r", "r-package", "survival"],
+    "topics": [
+      "adjust-estimates",
+      "age-adjusting",
+      "direct-adjusting",
+      "epidemiology",
+      "indirect-adjusting",
+      "r",
+      "r-package",
+      "survival"
+    ],
     "score": "NA",
-    "stars": 9
+    "stars": 9,
+    "cran_version": "0.5.0",
+    "published": "2026-07-01",
+    "downloads": 3804,
+    "revdeps": 1
   },
   {
     "id": 22168,
@@ -13052,7 +15759,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7.1",
+    "published": "2024-03-01",
+    "downloads": 492,
+    "revdeps": 0
   },
   {
     "id": 22190,
@@ -13065,7 +15776,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2019-04-07",
+    "downloads": 430,
+    "revdeps": 0
   },
   {
     "id": 22219,
@@ -13078,7 +15793,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.5",
+    "published": "2025-06-22",
+    "downloads": 1703,
+    "revdeps": 2
   },
   {
     "id": 22228,
@@ -13091,7 +15810,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.6",
+    "published": "2022-05-19",
+    "downloads": 462,
+    "revdeps": 0
   },
   {
     "id": 22269,
@@ -13104,7 +15827,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.2",
+    "published": "2026-06-19",
+    "downloads": 484,
+    "revdeps": 0
   },
   {
     "id": 22276,
@@ -13115,7 +15842,11 @@
     "maintainer": "",
     "url": "https://github.com/ernestguevarra/practical-r-for-epidemiologists",
     "exports": [],
-    "topics": ["bookdown", "epidemiology", "r"],
+    "topics": [
+      "bookdown",
+      "epidemiology",
+      "r"
+    ],
     "score": "NA",
     "stars": 9
   },
@@ -13154,7 +15885,16 @@
     "maintainer": "Alex Marshall <a.marshall.1@research.gla.ac.uk>",
     "url": "https://github.com/amarshall1/prescribeR",
     "exports": [],
-    "topics": ["big-data", "data-cleaning", "epidemiology", "exposure", "pharmacology", "pharmacovigilance", "public-health", "r"],
+    "topics": [
+      "big-data",
+      "data-cleaning",
+      "epidemiology",
+      "exposure",
+      "pharmacology",
+      "pharmacovigilance",
+      "public-health",
+      "r"
+    ],
     "score": "NA",
     "stars": 4
   },
@@ -13169,7 +15909,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-01-22",
+    "downloads": 425,
+    "revdeps": 0
   },
   {
     "id": 22347,
@@ -13182,7 +15926,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.0",
+    "published": "2026-09-21",
+    "downloads": 437,
+    "revdeps": 0
   },
   {
     "id": 22355,
@@ -13195,7 +15943,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "5.0.0",
+    "published": "2023-05-15",
+    "downloads": 621,
+    "revdeps": 0
   },
   {
     "id": 22357,
@@ -13208,7 +15960,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.12.2",
+    "published": "2026-10-31",
+    "downloads": 1549,
+    "revdeps": 1
   },
   {
     "id": 22359,
@@ -13221,7 +15977,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.12.1",
+    "published": "2026-09-03",
+    "downloads": 487,
+    "revdeps": 1
   },
   {
     "id": 22441,
@@ -13234,7 +15994,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-10-22",
+    "downloads": 472,
+    "revdeps": 0
   },
   {
     "id": 22449,
@@ -13247,7 +16011,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.6.1",
+    "published": "2024-12-06",
+    "downloads": 691,
+    "revdeps": 1
   },
   {
     "id": 22771,
@@ -13271,7 +16039,12 @@
     "maintainer": "",
     "url": "https://github.com/jrgant/quickdag",
     "exports": [],
-    "topics": ["causal-inference", "diagrams", "directed-acyclic-graphs", "epidemiology"],
+    "topics": [
+      "causal-inference",
+      "diagrams",
+      "directed-acyclic-graphs",
+      "epidemiology"
+    ],
     "score": "NA",
     "stars": 6
   },
@@ -13286,7 +16059,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.3",
+    "published": "2026-11-11",
+    "downloads": 760,
+    "revdeps": 0
   },
   {
     "id": 23049,
@@ -13299,7 +16076,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2021-11-04",
+    "downloads": 502,
+    "revdeps": 0
   },
   {
     "id": 23257,
@@ -13312,7 +16093,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.3",
+    "published": "2026-07-04",
+    "downloads": 603,
+    "revdeps": 0
   },
   {
     "id": 23395,
@@ -13325,7 +16110,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.5.1",
+    "published": "2026-10-30",
+    "downloads": 491,
+    "revdeps": 0
   },
   {
     "id": 23480,
@@ -13338,7 +16127,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.1",
+    "published": "2023-09-02",
+    "downloads": 833,
+    "revdeps": 2
   },
   {
     "id": 23667,
@@ -13351,7 +16144,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2021-01-14",
+    "downloads": 454,
+    "revdeps": 0
   },
   {
     "id": 23777,
@@ -13364,7 +16161,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2021-11-11",
+    "downloads": 480,
+    "revdeps": 0
   },
   {
     "id": 23922,
@@ -13375,9 +16176,19 @@
     "maintainer": "",
     "url": "https://github.com/stopsack/rifttable",
     "exports": [],
-    "topics": ["descriptive-statistics", "epidemiology", "epidemiology-analysis", "epidemiology-models", "tables"],
+    "topics": [
+      "descriptive-statistics",
+      "epidemiology",
+      "epidemiology-analysis",
+      "epidemiology-models",
+      "tables"
+    ],
     "score": "NA",
-    "stars": 4
+    "stars": 4,
+    "cran_version": "0.7.3",
+    "published": "2026-10-31",
+    "downloads": 606,
+    "revdeps": 0
   },
   {
     "id": 23948,
@@ -13390,7 +16201,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.1",
+    "published": "2022-05-31",
+    "downloads": 823,
+    "revdeps": 0
   },
   {
     "id": 23954,
@@ -13403,7 +16218,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.4.1",
+    "published": "2024-01-18",
+    "downloads": 521,
+    "revdeps": 0
   },
   {
     "id": 23957,
@@ -13414,9 +16233,18 @@
     "maintainer": "",
     "url": "https://github.com/stopsack/risks",
     "exports": [],
-    "topics": ["binomial", "biostatistics", "epidemiology", "regression-models"],
+    "topics": [
+      "binomial",
+      "biostatistics",
+      "epidemiology",
+      "regression-models"
+    ],
     "score": "NA",
-    "stars": 8
+    "stars": 8,
+    "cran_version": "0.4.3",
+    "published": "2025-05-30",
+    "downloads": 713,
+    "revdeps": 2
   },
   {
     "id": 23962,
@@ -13429,7 +16257,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.6.0",
+    "published": "2026-11-30",
+    "downloads": 635,
+    "revdeps": 0
   },
   {
     "id": 24083,
@@ -13442,7 +16274,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7.0",
+    "published": "2025-07-16",
+    "downloads": 644,
+    "revdeps": 2
   },
   {
     "id": 24122,
@@ -13455,7 +16291,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2025-02-10",
+    "downloads": 610,
+    "revdeps": 0
   },
   {
     "id": 24190,
@@ -13468,7 +16308,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-05-05",
+    "downloads": 333,
+    "revdeps": 0
   },
   {
     "id": 24197,
@@ -13481,7 +16325,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.3.1",
+    "published": "2026-10-28",
+    "downloads": 473,
+    "revdeps": 0
   },
   {
     "id": 24288,
@@ -13494,7 +16342,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2024-07-17",
+    "downloads": 495,
+    "revdeps": 0
   },
   {
     "id": 24399,
@@ -13507,7 +16359,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2024-05-06",
+    "downloads": 425,
+    "revdeps": 0
   },
   {
     "id": 24435,
@@ -13520,7 +16376,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.5",
+    "published": "2026-09-07",
+    "downloads": 469,
+    "revdeps": 0
   },
   {
     "id": 24459,
@@ -13533,7 +16393,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2026-03-11",
+    "downloads": 524,
+    "revdeps": 0
   },
   {
     "id": 24550,
@@ -13546,7 +16410,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.5.0",
+    "published": "2026-09-09",
+    "downloads": 341,
+    "revdeps": 0
   },
   {
     "id": 24619,
@@ -13559,7 +16427,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.3",
+    "published": "2025-05-07",
+    "downloads": 586,
+    "revdeps": 0
   },
   {
     "id": 24692,
@@ -13572,7 +16444,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0.0",
+    "published": "2021-05-28",
+    "downloads": 734,
+    "revdeps": 0
   },
   {
     "id": 24720,
@@ -13596,7 +16472,22 @@
     "maintainer": "",
     "url": "https://github.com/seandavi/sars2pack",
     "exports": [],
-    "topics": ["biomedical-data", "coronavirus", "coronavirus-tracking", "covid-19", "data-science", "data-visualization", "datascience", "datasets", "epidemics", "epidemiology", "geospatial", "public-health", "rstats", "rstats-package"],
+    "topics": [
+      "biomedical-data",
+      "coronavirus",
+      "coronavirus-tracking",
+      "covid-19",
+      "data-science",
+      "data-visualization",
+      "datascience",
+      "datasets",
+      "epidemics",
+      "epidemiology",
+      "geospatial",
+      "public-health",
+      "rstats",
+      "rstats-package"
+    ],
     "score": "NA",
     "stars": 61
   },
@@ -13611,7 +16502,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2025-05-08",
+    "downloads": 511,
+    "revdeps": 0
   },
   {
     "id": 24852,
@@ -13624,7 +16519,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2025-10-16",
+    "downloads": 631,
+    "revdeps": 0
   },
   {
     "id": 25021,
@@ -13637,7 +16536,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-04-28",
+    "downloads": 359,
+    "revdeps": 0
   },
   {
     "id": 25078,
@@ -13650,7 +16553,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-04-09",
+    "downloads": 408,
+    "revdeps": 0
   },
   {
     "id": 25079,
@@ -13663,7 +16570,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1",
+    "published": "2022-05-20",
+    "downloads": 473,
+    "revdeps": 0
   },
   {
     "id": 25203,
@@ -13687,9 +16598,20 @@
     "maintainer": "",
     "url": "https://github.com/UCD-SERG/serocalculator",
     "exports": [],
-    "topics": ["epidemiology", "incidence-estimation", "r", "r-package", "rstats", "seroepidemiology"],
+    "topics": [
+      "epidemiology",
+      "incidence-estimation",
+      "r",
+      "r-package",
+      "rstats",
+      "seroepidemiology"
+    ],
     "score": "NA",
-    "stars": 8
+    "stars": 8,
+    "cran_version": "1.4.1",
+    "published": "2026-03-25",
+    "downloads": 740,
+    "revdeps": 1
   },
   {
     "id": 25206,
@@ -13702,7 +16624,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.3",
+    "published": "2025-03-31",
+    "downloads": 473,
+    "revdeps": 0
   },
   {
     "id": 25207,
@@ -13726,7 +16652,14 @@
     "maintainer": "",
     "url": "https://github.com/seroanalytics/serosim",
     "exports": [],
-    "topics": ["antibodies", "infectious-disease-epidemiology", "serological-surveys", "serology", "serosurvey", "simulation-framework"],
+    "topics": [
+      "antibodies",
+      "infectious-disease-epidemiology",
+      "serological-surveys",
+      "serology",
+      "serosurvey",
+      "simulation-framework"
+    ],
     "score": "NA",
     "stars": 7
   },
@@ -13754,7 +16687,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3.0",
+    "published": "2026-04-07",
+    "downloads": 590,
+    "revdeps": 0
   },
   {
     "id": 25212,
@@ -13780,7 +16717,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-07-30",
+    "downloads": 319,
+    "revdeps": 0
   },
   {
     "id": 25539,
@@ -13793,7 +16734,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.7.2",
+    "published": "2026-10-11",
+    "downloads": 742,
+    "revdeps": 1
   },
   {
     "id": 25583,
@@ -13806,7 +16751,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-04-24",
+    "downloads": 474,
+    "revdeps": 0
   },
   {
     "id": 25619,
@@ -13830,9 +16779,19 @@
     "maintainer": "",
     "url": "https://github.com/R4EPI/sitrep",
     "exports": [],
-    "topics": ["epidemiology", "msf", "outbreaks", "r-package", "report-generator"],
+    "topics": [
+      "epidemiology",
+      "msf",
+      "outbreaks",
+      "r-package",
+      "report-generator"
+    ],
     "score": "NA",
-    "stars": 47
+    "stars": 47,
+    "cran_version": "0.4.1",
+    "published": "2026-02-24",
+    "downloads": 416,
+    "revdeps": 0
   },
   {
     "id": 25795,
@@ -13845,7 +16804,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2022-08-27",
+    "downloads": 616,
+    "revdeps": 0
   },
   {
     "id": 25831,
@@ -13858,7 +16821,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-05-19",
+    "downloads": 391,
+    "revdeps": 0
   },
   {
     "id": 25875,
@@ -13869,7 +16836,12 @@
     "maintainer": "Mohamed A. Yusuf <myusuf@appliedhealthanalytics.org>",
     "url": "https://github.com/ahadi-analytics/sntutils",
     "exports": [],
-    "topics": ["data-science", "epidemiology", "malaria", "public-health"],
+    "topics": [
+      "data-science",
+      "epidemiology",
+      "malaria",
+      "public-health"
+    ],
     "score": "NA",
     "stars": 6
   },
@@ -13884,7 +16856,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2018-11-05",
+    "downloads": 476,
+    "revdeps": 0
   },
   {
     "id": 26055,
@@ -13897,7 +16873,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2025-09-09",
+    "downloads": 442,
+    "revdeps": 0
   },
   {
     "id": 26094,
@@ -13923,7 +16903,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.2",
+    "published": "2025-02-10",
+    "downloads": 473,
+    "revdeps": 0
   },
   {
     "id": 26377,
@@ -13949,7 +16933,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2020-06-23",
+    "downloads": 463,
+    "revdeps": 0
   },
   {
     "id": 26449,
@@ -13962,7 +16950,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.0",
+    "published": "2026-11-24",
+    "downloads": 486,
+    "revdeps": 0
   },
   {
     "id": 26450,
@@ -13975,7 +16967,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2020-04-10",
+    "downloads": 459,
+    "revdeps": 0
   },
   {
     "id": 26553,
@@ -14001,7 +16997,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-05-11",
+    "downloads": 398,
+    "revdeps": 0
   },
   {
     "id": 26673,
@@ -14014,7 +17014,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.6",
+    "published": "2026-10-23",
+    "downloads": 553,
+    "revdeps": 0
   },
   {
     "id": 26750,
@@ -14027,7 +17031,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0-1",
+    "published": "2020-11-10",
+    "downloads": 484,
+    "revdeps": 0
   },
   {
     "id": 26758,
@@ -14040,7 +17048,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.2.1",
+    "published": "2026-11-22",
+    "downloads": 700,
+    "revdeps": 1
   },
   {
     "id": 26775,
@@ -14053,7 +17065,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.5",
+    "published": "2026-06-09",
+    "downloads": 2028,
+    "revdeps": 1
   },
   {
     "id": 26799,
@@ -14066,7 +17082,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.0.0",
+    "published": "2026-06-19",
+    "downloads": 553,
+    "revdeps": 1
   },
   {
     "id": 26815,
@@ -14079,7 +17099,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.3.3",
+    "published": "2026-12-01",
+    "downloads": 576,
+    "revdeps": 1
   },
   {
     "id": 26900,
@@ -14092,7 +17116,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "3.1.0",
+    "published": "2026-11-28",
+    "downloads": 623,
+    "revdeps": 0
   },
   {
     "id": 26969,
@@ -14105,7 +17133,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.2.1",
+    "published": "2026-09-04",
+    "downloads": 387,
+    "revdeps": 0
   },
   {
     "id": 27141,
@@ -14118,7 +17150,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.4",
+    "published": "2026-06-25",
+    "downloads": 607,
+    "revdeps": 0
   },
   {
     "id": 27167,
@@ -14131,7 +17167,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0",
+    "published": "2023-04-13",
+    "downloads": 481,
+    "revdeps": 0
   },
   {
     "id": 27400,
@@ -14144,7 +17184,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.2",
+    "published": "2026-04-09",
+    "downloads": 4947,
+    "revdeps": 2
   },
   {
     "id": 27469,
@@ -14157,7 +17201,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.2",
+    "published": "2026-10-13",
+    "downloads": 555,
+    "revdeps": 0
   },
   {
     "id": 27593,
@@ -14170,7 +17218,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.2",
+    "published": "2024-02-06",
+    "downloads": 738,
+    "revdeps": 0
   },
   {
     "id": 27801,
@@ -14183,7 +17235,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2023-06-06",
+    "downloads": 457,
+    "revdeps": 0
   },
   {
     "id": 27876,
@@ -14209,7 +17265,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2026-10-15",
+    "downloads": 399,
+    "revdeps": 0
   },
   {
     "id": 27977,
@@ -14220,9 +17280,20 @@
     "maintainer": "",
     "url": "https://github.com/adbecker/tsiR",
     "exports": [],
-    "topics": ["difference-equations", "epidemic-model", "epidemics", "infectious-disease", "model-fitting", "sir-model"],
+    "topics": [
+      "difference-equations",
+      "epidemic-model",
+      "epidemics",
+      "infectious-disease",
+      "model-fitting",
+      "sir-model"
+    ],
     "score": "NA",
-    "stars": 9
+    "stars": 9,
+    "cran_version": "0.4.3",
+    "published": "2021-01-20",
+    "downloads": 551,
+    "revdeps": 0
   },
   {
     "id": 28013,
@@ -14235,7 +17306,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.1.5",
+    "published": "2026-08-20",
+    "downloads": 420,
+    "revdeps": 0
   },
   {
     "id": 28017,
@@ -14261,7 +17336,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.0.3",
+    "published": "2025-12-19",
+    "downloads": 325,
+    "revdeps": 0
   },
   {
     "id": 28196,
@@ -14274,7 +17353,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.2",
+    "published": "2026-05-28",
+    "downloads": 392,
+    "revdeps": 0
   },
   {
     "id": 28299,
@@ -14287,7 +17370,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "2.2",
+    "published": "2026-03-20",
+    "downloads": 440,
+    "revdeps": 0
   },
   {
     "id": 28305,
@@ -14300,7 +17387,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.4",
+    "published": "2016-08-09",
+    "downloads": 500,
+    "revdeps": 0
   },
   {
     "id": 28306,
@@ -14313,7 +17404,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.5",
+    "published": "2018-08-29",
+    "downloads": 519,
+    "revdeps": 0
   },
   {
     "id": 28374,
@@ -14326,7 +17421,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.0",
+    "published": "2025-09-15",
+    "downloads": 438,
+    "revdeps": 0
   },
   {
     "id": 28634,
@@ -14339,7 +17438,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "0.1.1",
+    "published": "2026-10-02",
+    "downloads": 467,
+    "revdeps": 0
   },
   {
     "id": 28644,
@@ -14350,7 +17453,11 @@
     "maintainer": "Mikhail Churakov <mikhail.churakov@gmail.com>",
     "url": "https://github.com/mc30/wasp",
     "exports": [],
-    "topics": ["disease-modeling", "spatial-analysis", "wavelet-analysis"],
+    "topics": [
+      "disease-modeling",
+      "spatial-analysis",
+      "wavelet-analysis"
+    ],
     "score": "NA",
     "stars": 0
   },
@@ -14378,7 +17485,11 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "cran_version": "1.0.0",
+    "published": "2018-11-02",
+    "downloads": 412,
+    "revdeps": 0
   },
   {
     "id": 29137,
@@ -14391,6 +17502,10 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 2
+    "stars": 2,
+    "cran_version": "1.0.2",
+    "published": "2025-03-06",
+    "downloads": 833,
+    "revdeps": 0
   }
 ]
