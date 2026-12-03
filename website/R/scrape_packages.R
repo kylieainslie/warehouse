@@ -89,7 +89,8 @@ GITHUB_ORGS <- c(
   "ecdc",                     # European CDC
   "WorldHealthOrganization",  # WHO
   "covid-projections",
-  "metrumresearchgroup"       # pharmacometrics
+  "metrumresearchgroup",      # pharmacometrics
+  "numbats"                   # Monash NUMBATs (e.g. ozcrime, cassowaryr, woylier)
 )
 
 # Null coalescing operator
