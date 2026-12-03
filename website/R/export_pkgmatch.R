@@ -66,7 +66,7 @@ pkgmatch_homepage_url <- function(p) {
   if (source %in% c("bioconductor", "bioc")) return(paste0("https://bioconductor.org/packages/", name))
   # Other sources without a prefix ("mrc-ide", "mlr-org", ...) are R-universe universes
   if (grepl("^[a-z0-9][a-z0-9._-]*$", source) &&
-      !source %in% c("r-forge", "submitted", "biocstaging")) {
+      !source %in% c("r-forge", "submitted", "biocstaging", "topic-search")) {
     return(paste0("https://", source, ".r-universe.dev/", name))
   }
   NA_character_

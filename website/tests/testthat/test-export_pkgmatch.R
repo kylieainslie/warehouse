@@ -69,6 +69,7 @@ test_that("homepage URL falls back from url to repository to CRAN/Bioconductor p
     "https://mrc-ide.r-universe.dev/EpiEstim")
   expect_true(is.na(pkgmatch_homepage_url(list(package_name = "x", source_universe = "r-forge"))))
   expect_true(is.na(pkgmatch_homepage_url(list(package_name = "x", source_universe = "github-topic:stats"))))
+  expect_true(is.na(pkgmatch_homepage_url(list(package_name = "x", source_universe = "topic-search"))))
 })
 
 test_that("package details turn empty values and 'NA' into NA", {

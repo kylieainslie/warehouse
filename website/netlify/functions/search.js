@@ -470,7 +470,7 @@ function homepageUrl(pkg) {
     return `https://bioconductor.org/packages/${name}`;
   }
   // Other sources without a prefix ("mrc-ide", "mlr-org", ...) are R-universe universes
-  if (/^[a-z0-9][a-z0-9._-]*$/.test(source) && !['r-forge', 'submitted', 'biocstaging'].includes(source)) {
+  if (/^[a-z0-9][a-z0-9._-]*$/.test(source) && !['r-forge', 'submitted', 'biocstaging', 'topic-search'].includes(source)) {
     return `https://${source}.r-universe.dev/${name}`;
   }
   return null;

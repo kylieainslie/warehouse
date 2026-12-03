@@ -85,6 +85,7 @@ describe('homepageUrl', () => {
       .toBe('https://mrc-ide.r-universe.dev/EpiEstim');
     expect(homepageUrl({ package_name: 'x', source_universe: 'github-topic:statistics' })).toBeNull();
     expect(homepageUrl({ package_name: 'x', source_universe: 'submitted' })).toBeNull();
+    expect(homepageUrl({ package_name: 'x', source_universe: 'topic-search' })).toBeNull();
   });
   test('returns null when no link is known', () => {
     expect(homepageUrl(fixture[4])).toBeNull();
