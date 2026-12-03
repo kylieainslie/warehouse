@@ -26,6 +26,11 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          # The latest main, not the commit from when the label was added:
+          # a queued second run must see the first run's commit, or its
+          # "already processed" check compares against a stale file
+          ref: ${{ github.event.repository.default_branch }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v7
