@@ -362,13 +362,44 @@ function searchPackages(packages, searchTerms, limit = 50) {
     .map(s => s.pkg.package_name);
 }
 
+// Reciprocal rank fusion constant: the usual value. Larger values flatten
+// the difference between ranks.
+const RRF_K = 60;
+
+/**
+ * Combine several ranked lists of package names with reciprocal rank fusion:
+ * each list gives a package 1 / (RRF_K + rank), and the scores are summed.
+ * Packages ranked well in several lists come first, and no single list can
+ * push all the others down.
+ * @param {string[][]} rankings - Ranked lists of package names (best first)
+ * @param {number} limit - Maximum number of names to return
+ * @returns {string[]} Fused ranking
+ */
+function fuseRankings(rankings, limit = 100) {
+  const scores = new Map();
+  const bestRank = new Map();
+  for (const list of rankings) {
+    const seen = new Set();
+    list.forEach((name, i) => {
+      if (seen.has(name)) return; // count each package once per list
+      seen.add(name);
+      scores.set(name, (scores.get(name) || 0) + 1 / (RRF_K + i + 1));
+      bestRank.set(name, Math.min(bestRank.get(name) ?? Infinity, i));
+    });
+  }
+  return [...scores.keys()]
+    .sort((a, b) => (scores.get(b) - scores.get(a)) || (bestRank.get(a) - bestRank.get(b)))
+    .slice(0, limit);
+}
+
 // System prompt - Claude recommends packages based on its knowledge
 const SEARCH_PROMPT = `You are an expert R programmer. A user wants to find R packages for a specific task.
 
 Based on your knowledge of R packages, suggest packages that can accomplish their goal. Think about:
 - What methodology or functionality they need
 - Which R packages implement that functionality
-- Both specialized packages AND general-purpose packages that include the feature
+- Packages made specifically for the user's topic come first (for "crime": crime data and crime analysis packages)
+- General-purpose packages only if they directly do the task, after the specific ones
 
 Return a JSON object with:
 - "packages": array of R package names (most relevant first, up to 20)
@@ -707,35 +738,23 @@ exports.handler = withAuditLog('search', async function(event, context) {
 
     console.log(`Filtered to ${filteredTerms.length} specific terms: ${filteredTerms.join(', ')}`);
 
-    // Search database and combine results with Claude suggestions
+    // Three rankings, fused so no single one dominates:
+    // 1. keyword matches for what the user typed (finds packages that are
+    //    literally about the topic, e.g. "crime" -> crimedata, ozcrime)
+    // 2. Claude's suggestions (finds well-known packages that don't use the
+    //    user's words)
+    // 3. keyword matches for the query plus Claude's extra terms
     const MAX_RESULTS = 100;
-    const allTerms = [query.trim(), ...filteredTerms];
-    const dbMatches = searchPackages(packages, allTerms, MAX_RESULTS);
+    const directMatches = searchPackages(packages, [query.trim()], MAX_RESULTS);
+    const dbMatches = searchPackages(packages, [query.trim(), ...filteredTerms], MAX_RESULTS);
 
-    // Combine: Claude's suggestions first, then DB matches
-    const packageSet = new Set();
-    const finalResults = [];
+    // Claude's suggestions that exist in our database, with our spelling
+    const byLowerName = new Map(packages.map(p => [p.package_name.toLowerCase(), p.package_name]));
+    const aiMatches = aiPackages
+      .map(name => byLowerName.get(String(name).toLowerCase()))
+      .filter(Boolean);
 
-    // Add Claude's suggestions that exist in our database
-    for (const name of aiPackages) {
-      if (finalResults.length >= MAX_RESULTS) break;
-      const found = packages.find(p =>
-        p.package_name.toLowerCase() === name.toLowerCase()
-      );
-      if (found && !packageSet.has(found.package_name)) {
-        packageSet.add(found.package_name);
-        finalResults.push(found.package_name);
-      }
-    }
-
-    // Add database search results
-    for (const name of dbMatches) {
-      if (finalResults.length >= MAX_RESULTS) break;
-      if (!packageSet.has(name)) {
-        packageSet.add(name);
-        finalResults.push(name);
-      }
-    }
+    const finalResults = fuseRankings([directMatches, aiMatches, dbMatches], MAX_RESULTS);
 
     return {
       statusCode: 200,
@@ -775,6 +794,7 @@ module.exports.calculateIDF = calculateIDF;
 module.exports.buildDocumentIndex = buildDocumentIndex;
 module.exports.calculateFieldBM25 = calculateFieldBM25;
 module.exports.searchPackages = searchPackages;
+module.exports.fuseRankings = fuseRankings;
 module.exports.loadPackages = loadPackages;
 module.exports.parseAIResponse = parseAIResponse;
 module.exports.homepageUrl = homepageUrl;
