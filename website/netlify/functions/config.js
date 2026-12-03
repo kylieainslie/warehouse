@@ -25,7 +25,9 @@ module.exports = {
   // Response limits
   limits: {
     maxTokens: {
-      search: 500,
+      // Typical search replies use 250-350 tokens, but specialised queries
+      // can run past 500, which cut the JSON off and lost every suggestion
+      search: 1024,
       chat: 1024
     }
   }

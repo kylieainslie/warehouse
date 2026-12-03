@@ -22,6 +22,11 @@ package = "@netlify/plugin-functions-install-core"
   # Directory containing serverless functions
   directory = "netlify/functions"
 
+# Bundle the search index with the search function so cold starts read it
+# from disk instead of downloading it from the site
+[functions.search]
+  included_files = ["data/packages-search.json"]
+
 # Redirect API calls to functions
 [[redirects]]
   from = "/api/*"

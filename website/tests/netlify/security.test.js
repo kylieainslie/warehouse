@@ -26,6 +26,9 @@ jest.mock('../../netlify/functions/config', () => ({
   limits: { maxTokens: { search: 1024, chat: 1024 } }
 }));
 
+// Don't read the real bundled index; tests supply packages via mocked fetch
+process.env.SEARCH_INDEX_PATH = '/nonexistent/packages-search.json';
+
 // Mock fetch globally
 global.fetch = jest.fn().mockResolvedValue({
   ok: true,
