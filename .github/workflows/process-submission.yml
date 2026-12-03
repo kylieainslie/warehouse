@@ -117,11 +117,31 @@ jobs:
             }
 
             // Check for duplicates
-            const exists = submitted.packages.some(p =>
+            const existing = submitted.packages.find(p =>
               p.package_name.toLowerCase() === packageData.package_name.toLowerCase()
             );
+            const exists = Boolean(existing);
+
+            // Set outputs for later steps
+            core.exportVariable('PACKAGE_NAME', packageData.package_name);
+            core.exportVariable('ISSUE_NUMBER', issue.number);
 
             if (exists) {
+              // Keep the original submission date when re-processing
+              packageData.submitted_at = existing.submitted_at || packageData.submitted_at;
+
+              // Same content as already stored (e.g. a second run for the same
+              // issue): leave the file and its timestamps alone, so there is
+              // nothing to commit and no second comment
+              const unchanged = Object.keys(packageData).every(k =>
+                JSON.stringify(existing[k]) === JSON.stringify(packageData[k])
+              );
+              if (unchanged) {
+                console.log(`${packageData.package_name} is already stored with the same details; nothing to do`);
+                core.exportVariable('ALREADY_PROCESSED', 'true');
+                return;
+              }
+
               console.log('Package already exists, updating...');
               submitted.packages = submitted.packages.map(p =>
                 p.package_name.toLowerCase() === packageData.package_name.toLowerCase()
@@ -145,10 +165,6 @@ jobs:
 
             console.log(`Added package: ${packageData.package_name}`);
             console.log(`Total submitted packages: ${submitted.packages.length}`);
-
-            // Set outputs for later steps
-            core.exportVariable('PACKAGE_NAME', packageData.package_name);
-            core.exportVariable('ISSUE_NUMBER', issue.number);
 
       - name: Commit changes
         run: |
