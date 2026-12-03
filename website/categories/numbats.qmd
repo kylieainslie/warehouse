@@ -84,6 +84,36 @@ document.addEventListener('DOMContentLoaded', function() {
     return 'https://r-universe.dev/' + name + '/logo/small';
   }
 
+  // Logos to try in order: R-universe, the repo's hex logo
+  // (man/figures/logo.png), then the GitHub org's picture
+  var COLLECTION_ORG = 'numbats';
+
+  function githubRepo(pkg) {
+    var url = pkg.url || '';
+    var m = url.match(/github\.com\/([^\/\s,]+)\/([^\/\s,#?]+)/i) ||
+            url.match(/([a-z0-9-]+)\.github\.io\/([^\/\s,#?]+)/i);
+    if (m) return { owner: m[1], repo: m[2].replace(/\.git$/, '') };
+    // No link: assume the package's repo is in the collection's org
+    return COLLECTION_ORG ? { owner: COLLECTION_ORG, repo: pkg.package_name } : null;
+  }
+
+  function logoCandidates(pkg) {
+    var urls = [getLogoUrl(pkg)];
+    var gh = githubRepo(pkg);
+    if (gh) urls.push('https://raw.githubusercontent.com/' + gh.owner + '/' + gh.repo + '/HEAD/man/figures/logo.png');
+    var owner = gh ? gh.owner : COLLECTION_ORG;
+    if (owner) urls.push('https://github.com/' + owner + '.png?size=64');
+    return urls;
+  }
+
+  // onerror: move on to the next logo, or hide the image when none is left
+  window.nextLogo = function(img) {
+    var rest = (img.getAttribute('data-fallbacks') || '').split('|').filter(Boolean);
+    if (!rest.length) { img.style.display = 'none'; return; }
+    img.setAttribute('data-fallbacks', rest.slice(1).join('|'));
+    img.src = rest[0];
+  };
+
   function escapeHtml(text) {
     if (!text) return '';
     return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -137,14 +167,14 @@ document.addEventListener('DOMContentLoaded', function() {
     var html = '<p class="results-count">Found ' + list.length + ' packages</p><div class="package-list">';
     for (var i = 0; i < Math.min(list.length, 50); i++) {
       var pkg = list[i];
-      var logoUrl = getLogoUrl(pkg);
+      var logos = logoCandidates(pkg);
       var desc = escapeHtml(pkg.description || pkg.title || 'No description');
       var stats = getPackageReviewStats(pkg.package_name);
 
       html += '<div class="package-card">';
       html += '<div class="package-header">';
       html += '<h3 class="package-title">';
-      html += '<img src="' + logoUrl + '" class="package-logo" onerror="this.style.display=\'none\'" alt="" />';
+      html += '<img src="' + escapeHtml(logos[0]) + '" data-fallbacks="' + escapeHtml(logos.slice(1).join('|')) + '" class="package-logo" onerror="nextLogo(this)" alt="" />';
       html += '<a href="/packages/' + encodeURIComponent(pkg.package_name) + '">' + pkg.package_name + '</a>';
       html += '</h3>';
       html += '<span class="package-score">' + (typeof pkg.score === 'number' ? pkg.score.toFixed(1) : 'N/A') + '</span>';
