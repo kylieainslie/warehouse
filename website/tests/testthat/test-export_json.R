@@ -82,6 +82,38 @@ test_that("a collection named like a primary category is skipped", {
   expect_false(file.exists(file.path(out_dir, "tidyverse.json")))
 })
 
+test_that("collections can match packages by website", {
+  pkgs <- data.frame(
+    package_name = c("gert", "sodium", "ropensci-fan", "dplyr"),
+    url = c("https://docs.ropensci.org/gert/, https://ropensci.r-universe.dev/gert",
+            "https://docs.ropensci.org/sodium/ https://github.com/r-lib/sodium",
+            "https://notdocs.ropensci.org.example.com/x",
+            "https://dplyr.tidyverse.org"),
+    repository = NA, bug_reports = NA,
+    source_universe = c("r-lib", "r-lib", "cran-direct", "tidyverse")
+  )
+  members <- ej$collection_members(pkgs, ej$COLLECTIONS$ropensci)
+  expect_equal(pkgs$package_name[members], c("gert", "sodium"))
+})
+
+test_that("a collection may replace a primary category, and skip logos", {
+  db_path <- create_test_db()
+  on.exit(cleanup_test_db(db_path))
+  con <- dbConnect(RSQLite::SQLite(), db_path)
+  dbWriteTable(con, "packages", collection_fixture())
+  dbDisconnect(con)
+  out_dir <- withr::local_tempdir()
+
+  tidy <- list(tidyverse = list(universes = "tidyverse", github_orgs = "tidyverse",
+                                replaces_category = TRUE, logos = FALSE))
+  suppressMessages(ej$export_collection_json(
+    db_path, out_dir, collections = tidy,
+    logo_finder = function(...) stop("logos = FALSE shouldn't look up logos")))
+  out <- jsonlite::fromJSON(file.path(out_dir, "tidyverse.json"))
+  expect_equal(out$package_name, "dplyr")
+  expect_null(out$logo)
+})
+
 test_that("every collection has a page and a browse entry", {
   meta <- jsonlite::fromJSON(file.path(WEBSITE_DIR, "data", "categories-meta.json"),
                              simplifyVector = FALSE)
