@@ -247,15 +247,36 @@ github_repo_of <- function(pkg, default_org = NULL) {
 #' @return The image's src (relative or absolute), or NA
 readme_logo <- function(readme) {
   src_of <- function(lines) {
-    html <- regmatches(lines, regexpr("<img[^>]*src=['\"][^'\"]+['\"]", lines))
-    md <- regmatches(lines, regexpr("!\\[[^]]*\\]\\([^) ]+", lines))
-    src <- c(sub(".*src=['\"]([^'\"]+)['\"]$", "\\1", html),
-             sub(".*\\(", "", md))
+    # <img src="..."> and ![](...) images, in the order they appear
+    tags <- as.character(unlist(regmatches(lines, gregexpr(
+      "<img[^>]*src=['\"][^'\"]+['\"]|!\\[[^]]*\\]\\([^) ]+", lines))))
+    src <- ifelse(startsWith(tags, "<img"),
+                  sub(".*src=['\"]([^'\"]+)['\"]$", "\\1", tags),
+                  sub(".*\\(", "", tags))
+    src <- src[!is_badge(src)]
     if (length(src)) src[[1]] else NA_character_
   }
   title <- src_of(grep("^#[^#]", readme, value = TRUE))
   if (!is.na(title)) return(title)
   src_of(grep("<img[^>]*(logo|hex|sticker)", readme, value = TRUE, ignore.case = TRUE))
+}
+
+#' Is an image a status badge (CI, coverage, CRAN version...) rather than a logo?
+#'
+#' Judged by the image's host and file name only, so a logo whose path merely
+#' mentions e.g. "badge" (a repo called badgecreatr) isn't skipped.
+is_badge <- function(src) {
+  path <- sub("[?#].*$", "", src)
+  host <- ifelse(grepl("^https?://", path), sub("^https?://([^/]+).*$", "\\1", path), "")
+  file <- basename(path)
+  badge_hosts <- paste0("(^|\\.)(shields\\.io|codecov\\.io|coveralls\\.io|travis-ci\\.(org|com)|",
+                        "appveyor\\.com|cranlogs\\.r-pkg\\.org|r-pkg\\.org|zenodo\\.org|",
+                        "badge\\.fury\\.io)$")
+  grepl(badge_hosts, host, ignore.case = TRUE) |
+    # Sites that serve logos too (Bioconductor, R-universe) keep badges here
+    (nzchar(host) & grepl("/(badges?|shields)/", path, ignore.case = TRUE)) |
+    grepl("badge", file, ignore.case = TRUE) |
+    grepl("^lifecycle-", file, ignore.case = TRUE)
 }
 
 #' Read lines from a URL, or character(0) if it can't be read
@@ -272,8 +293,8 @@ url_exists <- function(u) {
   tryCatch(identical(attr(curlGetHeaders(u), "status"), 200L), error = function(e) FALSE)
 }
 
-#' URL of a GitHub package's hex logo: the image in its README title, or
-#' else man/figures/logo.png. NA if there's neither.
+#' URL of a GitHub package's hex logo: the image in its README title (or
+#' tagged as a logo), or else man/figures/logo.png. NA if there's neither.
 #' @param owner,repo GitHub repository
 #' @param read_lines,exists Functions to read and check URLs (for tests)
 github_logo <- function(owner, repo, read_lines = read_url_lines, exists = url_exists) {
