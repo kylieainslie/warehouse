@@ -188,10 +188,13 @@ category_package_list <- function(packages) {
 # Curated collections defined by who makes the packages (a GitHub org /
 # R-universe), whatever their primary category. A package belongs to a
 # collection if it was scraped from one of `universes`, or its URL, repository
-# or bug-report link is on one of the `github_orgs`. The link check also finds
-# the org's packages that were scraped from CRAN (e.g. numbats' cassowaryr).
+# or bug-report link is on one of the `github_orgs` or `sites`. The link check
+# also finds the org's packages that were scraped from CRAN (e.g. numbats'
+# cassowaryr), and `sites` finds packages kept in another org (e.g. gert is
+# in r-lib but documented on docs.ropensci.org).
 # Each id needs a matching categories/<id>.qmd page and an entry in
-# data/categories-meta.json.
+# data/categories-meta.json. An id that is also a primary category (from
+# PRIORITY_UNIVERSES) is only written if `replaces_category = TRUE`.
 COLLECTIONS <- list(
   "epiverse-trace" = list(
     universes = c("epiverse-trace"),
@@ -200,6 +203,13 @@ COLLECTIONS <- list(
   numbats = list(
     universes = c("numbats", "github:numbats"),
     github_orgs = c("numbats")
+  ),
+  ropensci = list(
+    universes = c("ropensci", "ropensci-review-tools"),
+    github_orgs = c("ropensci", "ropensci-review-tools"),
+    sites = c("docs.ropensci.org", "ropensci.r-universe.dev"),
+    replaces_category = TRUE,
+    logos = FALSE  # ~380 packages; the page uses R-universe logos
   )
 )
 
@@ -217,7 +227,14 @@ collection_members <- function(packages, collection) {
                          paste(collection$github_orgs, collapse = "|"))
   on_org <- grepl(org_pattern, links, ignore.case = TRUE)
 
-  from_universe | on_org
+  on_site <- rep(FALSE, nrow(packages))
+  if (length(collection$sites)) {
+    site_pattern <- sprintf("(^|[/.\\s])(%s)(/|\\s|,|$)",
+                            gsub(".", "\\.", paste(collection$sites, collapse = "|"), fixed = TRUE))
+    on_site <- grepl(site_pattern, links, ignore.case = TRUE)
+  }
+
+  from_universe | on_org | on_site
 }
 
 #' GitHub owner and repo of a package
@@ -337,16 +354,18 @@ export_collection_json <- function(db_path = DB_PATH,
   dir.create(output_dir, showWarnings = FALSE, recursive = TRUE)
 
   for (id in names(collections)) {
-    # A primary category of the same name already wrote this file
-    if (id %in% categories) {
+    # A primary category of the same name already wrote this file; only
+    # replace it when the collection says so
+    if (id %in% categories && !isTRUE(collections[[id]]$replaces_category)) {
       warning(sprintf("Collection '%s' clashes with a primary category; skipped", id))
       next
     }
     members <- packages[collection_members(packages, collections[[id]]), , drop = FALSE]
     packages_list <- category_package_list(members)
 
-    # Hex logos (collections are small, so a couple of requests per package is fine)
-    for (i in seq_along(packages_list)) {
+    # Hex logos: a couple of requests per package, so a large collection
+    # whose page gets logos elsewhere can turn this off with `logos = FALSE`
+    for (i in seq_along(packages_list)[!isFALSE(collections[[id]]$logos)]) {
       gh <- github_repo_of(members[i, ], collections[[id]]$github_orgs[1])
       logo <- if (is.null(gh)) NA else logo_finder(gh$owner, gh$repo)
       if (!is.na(logo)) packages_list[[i]]$logo <- logo
