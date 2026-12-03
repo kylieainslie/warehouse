@@ -451,6 +451,74 @@ function parseAIResponse(responseText) {
   return { packages, terms, salvaged: true };
 }
 
+/**
+ * Best link for a package: its first listed URL, else its repository, else
+ * its CRAN, Bioconductor or R-universe page.
+ * @param {Object} pkg - Package record from the search index
+ * @returns {string|null} URL, or null if none is known
+ */
+function homepageUrl(pkg) {
+  const first = s => (s || '').split(/[\s,]+/).find(u => /^https?:\/\//i.test(u));
+  const url = first(pkg.url) || first(pkg.repository);
+  if (url) return url;
+  const source = String(pkg.source_universe || '').toLowerCase();
+  const name = encodeURIComponent(pkg.package_name);
+  if (source === 'cran-direct' || source === 'cran') {
+    return `https://CRAN.R-project.org/package=${name}`;
+  }
+  if (source === 'bioconductor' || source === 'bioc') {
+    return `https://bioconductor.org/packages/${name}`;
+  }
+  // Other sources without a prefix ("mrc-ide", "mlr-org", ...) are R-universe universes
+  if (/^[a-z0-9][a-z0-9._-]*$/.test(source) && !['r-forge', 'submitted', 'biocstaging'].includes(source)) {
+    return `https://${source}.r-universe.dev/${name}`;
+  }
+  return null;
+}
+
+/**
+ * Details returned for each result when a client asks for them
+ * (`details: true`), e.g. the rwarehouse R package.
+ * @param {Object} pkg - Package record from the search index
+ * @returns {Object} Package details
+ */
+function packageDetails(pkg) {
+  const number = x => (Number.isFinite(Number(x)) && x !== '' && x !== null ? Number(x) : null);
+  return {
+    package: pkg.package_name,
+    title: pkg.title || null,
+    description: pkg.description ? String(pkg.description).replace(/\s+/g, ' ').trim() : null,
+    version: pkg.version || null,
+    url: homepageUrl(pkg),
+    warehouse_url: `https://rwarehouse.netlify.app/packages/${encodeURIComponent(pkg.package_name)}`,
+    category: pkg.primary_category || null,
+    source: pkg.source_universe || null,
+    stars: number(pkg.stars)
+  };
+}
+
+/**
+ * Add a `results` array of package details to a response, if requested.
+ * The `packages` array of names is always kept for existing clients.
+ * @param {Object} payload - Response body
+ * @param {Object} options - { details: boolean, limit: number|undefined }
+ * @param {Array<Object>} packages - All packages, for looking up details
+ * @returns {Object} The payload, with `results` added when requested
+ */
+function addDetails(payload, { details, limit }, packages) {
+  if (Number.isInteger(limit) && limit > 0) {
+    payload.packages = payload.packages.slice(0, limit);
+  }
+  if (details) {
+    const byName = new Map(packages.map(p => [p.package_name, p]));
+    payload.results = payload.packages
+      .map(name => byName.get(name))
+      .filter(Boolean)
+      .map(packageDetails);
+  }
+  return payload;
+}
+
 // Allowed origins for CORS
 const ALLOWED_ORIGINS = [
   'https://rwarehouse.netlify.app',
@@ -527,6 +595,11 @@ exports.handler = withAuditLog('search', async function(event, context) {
 
     const body = JSON.parse(event.body);
     const { query } = body;
+    // Optional, for API clients such as the rwarehouse R package
+    const responseOptions = {
+      details: body.details === true,
+      limit: Number.isInteger(body.limit) && body.limit > 0 ? Math.min(body.limit, 100) : undefined
+    };
 
     const MAX_QUERY_LENGTH = 500;
     if (!query || typeof query !== 'string' || query.trim().length < 2 || query.trim().length > MAX_QUERY_LENGTH) {
@@ -561,7 +634,7 @@ exports.handler = withAuditLog('search', async function(event, context) {
       return {
         statusCode: 200,
         headers,
-        body: JSON.stringify({
+        body: JSON.stringify(addDetails({
           packages: [exactMatch.package_name],
           query: query.trim(),
           ai_suggestions: 0,
@@ -571,7 +644,7 @@ exports.handler = withAuditLog('search', async function(event, context) {
             input_tokens: 0,
             output_tokens: 0
           }
-        })
+        }, responseOptions, packages))
       };
     }
 
@@ -667,7 +740,7 @@ exports.handler = withAuditLog('search', async function(event, context) {
     return {
       statusCode: 200,
       headers,
-      body: JSON.stringify({
+      body: JSON.stringify(addDetails({
         packages: finalResults,
         query: query.trim(),
         ai_suggestions: aiPackages.length,
@@ -676,7 +749,7 @@ exports.handler = withAuditLog('search', async function(event, context) {
           input_tokens: response.usage.input_tokens,
           output_tokens: response.usage.output_tokens
         }
-      })
+      }, responseOptions, packages))
     };
 
   } catch (error) {
@@ -704,6 +777,9 @@ module.exports.calculateFieldBM25 = calculateFieldBM25;
 module.exports.searchPackages = searchPackages;
 module.exports.loadPackages = loadPackages;
 module.exports.parseAIResponse = parseAIResponse;
+module.exports.homepageUrl = homepageUrl;
+module.exports.packageDetails = packageDetails;
+module.exports.addDetails = addDetails;
 module.exports.localIndexPaths = localIndexPaths;
 module.exports.BM25_K1 = BM25_K1;
 module.exports.BM25_B = BM25_B;
