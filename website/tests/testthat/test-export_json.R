@@ -165,3 +165,17 @@ test_that("github_logo uses the README image, else logo.png", {
                paste0(base, "man/figures/logo.png"))
   expect_true(is.na(ej$github_logo("numbats", "ozcrime", readme("# ozcrime"), exists = function(u) FALSE)))
 })
+
+test_that("category counts match the number of packages in each file", {
+  dir <- withr::local_tempdir()
+  jsonlite::write_json(list(list(package_name = "a"), list(package_name = "b")),
+                       file.path(dir, "numbats.json"), auto_unbox = TRUE)
+  jsonlite::write_json(list(), file.path(dir, "empty.json"))
+  writeLines("not json", file.path(dir, "broken.json"))
+  out <- file.path(withr::local_tempdir(), "category-counts.json")
+
+  suppressMessages(ej$export_category_counts(dir, out))
+
+  counts <- jsonlite::fromJSON(out)
+  expect_equal(counts, list(empty = 0L, numbats = 2L))
+})

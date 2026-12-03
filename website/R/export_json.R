@@ -360,6 +360,25 @@ export_collection_json <- function(db_path = DB_PATH,
   invisible(output_dir)
 }
 
+#' Count the packages on each category and collection page
+#'
+#' Writes `{"<id>": <number of packages>, ...}`, read by the Browse page, so
+#' each card shows the same number as its page.
+#' @param categories_dir Folder of category JSON files
+#' @param json_path Path for the output JSON file
+export_category_counts <- function(categories_dir = file.path(getwd(), "data", "categories"),
+                                   json_path = file.path(getwd(), "data", "category-counts.json")) {
+  files <- list.files(categories_dir, pattern = "\\.json$", full.names = TRUE)
+  counts <- lapply(files, function(f) {
+    tryCatch(length(fromJSON(f, simplifyVector = FALSE)), error = function(e) NULL)
+  })
+  names(counts) <- sub("\\.json$", "", basename(files))
+  counts <- Filter(Negate(is.null), counts)
+  write_json(counts[order(names(counts))], json_path, pretty = TRUE, auto_unbox = TRUE)
+  message(sprintf("Exported package counts for %d categories", length(counts)))
+  invisible(json_path)
+}
+
 #' Export a compact summary for the chatbot context
 #' @param db_path Path to the SQLite database file
 #' @param json_path Path for the output JSON file
@@ -533,6 +552,7 @@ export_all <- function(db_path = DB_PATH) {
   export_lightweight_index(db_path)   # Lightweight index (for client-side search)
   export_category_json(db_path)
   export_collection_json(db_path)     # After categories: org-based collections
+  export_category_counts()            # After both: counts for the Browse page
   export_chatbot_context(db_path)
 
   message("\nAll exports complete!")
