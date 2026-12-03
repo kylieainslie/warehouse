@@ -173,7 +173,49 @@
       "submitted_at": "2026-12-03T06:27:11.226Z",
       "score": null,
       "stars": 0
+    },
+    {
+      "id": "submitted-85",
+      "package_name": "housepi",
+      "title": "Bayesian modelling, inference and simulation of infectious disease transmission within households",
+      "description": "housepi is an R package from Institut Pasteur (Mathematical Modelling of Infectious Diseases unit) for the statistical analysis and modelling of infectious disease transmission within households. Household transmission models are specified declaratively, either from built-in templates (such as final-size and case-ascertained designs) or from custom scripts, then fitted to data with Bayesian MCMC (multi-threaded, compiled C++) and used to simulate outbreaks.\n\nIt supports Bayesian data augmentation for unobserved variables such as infection times, infectivity profiles, and individual-level group and contact rates. It also covers the full Bayesian workflow: prior and posterior predictive checks, performance checks and simulation-based calibration. Posterior draws work with the posterior and bayesplot packages. Example datasets are included, such as the 1918 influenza outbreak in Frederick, USA.\n\nPreprint: Camaglia F, Cristancho-Fajardo L, Cortier T, Tsang TK, Bosetti P, Brault A, Cowling BJ, Cauchemez S (2026). Seamless household epidemiological modelling with housepi. HAL pasteur-05869643, https://pasteur.hal.science/pasteur-05869643",
+      "url": "https://gitlab.pasteur.fr/mmmi-pasteur/housepi",
+      "primary_category": "epidemiology",
+      "keywords": [
+        "household transmission",
+        "secondary attack rate",
+        "infectious disease",
+        "outbreak",
+        "transmission model",
+        "Bayesian inference",
+        "MCMC",
+        "data augmentation",
+        "final size",
+        "case-ascertained study",
+        "infectivity profile",
+        "simulation-based calibration",
+        "epidemic simulation"
+      ],
+      "use_cases": "- Estimate within-household and community transmission rates from household study data\n- Fit final-size models to household outbreak data\n- Analyse case-ascertained household studies where infection times are unobserved, using data augmentation\n- Simulate household outbreaks under a specified transmission model\n- Model heterogeneity in infectivity and susceptibility by individual group or contact rates\n- Validate a model with prior/posterior predictive checks and simulation-based calibration",
+      "docs_url": "https://mmmi-pasteur.pages.pasteur.fr/housepi",
+      "paper_doi": "",
+      "install_command": "```r\n# requires a C++17 toolchain\ninstall.packages(\"remotes\")\nremotes::install_gitlab(\"mmmi-pasteur/housepi\", host = \"gitlab.pasteur.fr\")\n```",
+      "quality_indicators": [
+        "Has automated tests",
+        "Has CI/CD (GitHub Actions, etc.)",
+        "Has vignettes or tutorials",
+        "Has pkgdown documentation site"
+      ],
+      "submitter_relationship": "Other",
+      "submitter_name": "",
+      "similar_packages": "",
+      "unique_features": "A complete household-transmission modelling toolkit: declarative model specification with templates, compiled multi-threaded MCMC, data augmentation for unobserved infection times, and built-in Bayesian workflow validation (predictive checks, simulation-based calibration). Hosted on Institut Pasteur's GitLab, not GitHub or CRAN.",
+      "source_universe": "submitted",
+      "github_issue": 85,
+      "submitted_at": "2026-12-03T11:31:29.960Z",
+      "score": null,
+      "stars": 0
     }
   ],
-  "updated_at": "2026-12-03T06:27:11.232Z"
+  "updated_at": "2026-12-03T11:31:30.014Z"
 }
