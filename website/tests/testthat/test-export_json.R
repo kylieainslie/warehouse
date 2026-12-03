@@ -128,6 +128,27 @@ test_that("badges in the README title are skipped", {
   expect_true(is.na(ej$readme_logo("# RCT2 [![Build](https://travis-ci.org/k/RCT2.svg?branch=master)](x)")))
   expect_true(is.na(ej$readme_logo(
     "# pkg ![](https://img.shields.io/badge/lifecycle-experimental-orange.svg)")))
+  expect_true(all(ej$is_badge(c(
+    "https://codecov.io/gh/o/pkg/graph/badge.svg?token=x",
+    "https://o.r-universe.dev/badges/pkg",
+    "https://bioconductor.org/shields/build/release/bioc/pkg.svg",
+    "man/figures/lifecycle-stable.svg"))))
+})
+
+test_that("logos aren't mistaken for badges", {
+  # Only the host and file name count, not words elsewhere in the path
+  expect_false(any(ej$is_badge(c(
+    "man/figures/logo.png",
+    "https://github.com/o/badgecreatr/blob/main/man/figures/logo.png?raw=true",
+    "https://raw.githubusercontent.com/r-lib/lifecycle/HEAD/man/figures/logo.png",
+    "https://o.r-universe.dev/pkg/logo",
+    "https://bioconductor.org/images/logo.png"))))
+})
+
+test_that("README images are tried in the order they appear", {
+  expect_equal(ej$readme_logo("# pkg ![hex](man/figures/hex.png) <img src='photo.png'>"),
+               "man/figures/hex.png")
+  expect_equal(ej$readme_logo("# pkg <img src='a.png'> ![b](b.png)"), "a.png")
 })
 
 test_that("github_logo uses the README image, else logo.png", {
