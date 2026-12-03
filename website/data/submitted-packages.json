@@ -133,7 +133,47 @@
       "submitted_at": "2026-08-27T00:27:34.718Z",
       "score": null,
       "stars": 0
+    },
+    {
+      "id": "submitted-80",
+      "package_name": "ozcrime",
+      "title": "Tidy Australian crime statistics from the ABS, with ANZSOC offence classification lookup tables",
+      "description": "ozcrime provides tidy datasets of Australian crime statistics from the Australian Bureau of Statistics (ABS) publication 'Recorded Crime – Offenders', with offender counts and rates by principal offence, sex, age and state or territory (2008–09 to 2024–25). The datasets are tibbles that keep the title, source and footnotes of the original ABS tables; show_notes() extracts the footnotes, and printing with show_notes = TRUE shows footnote markers alongside the data.\n\nIt also includes lookup tables for the Australian and New Zealand Standard Offence Classification (ANZSOC), 2011 and 2023, with concordances between them. Developed by the NUMBATs group at Monash University; the idea grew out of OceaniaR 2026.",
+      "url": "https://github.com/numbats/ozcrime",
+      "primary_category": "other",
+      "keywords": [
+        "Australia",
+        "crime",
+        "crime statistics",
+        "offenders",
+        "ABS",
+        "Australian Bureau of Statistics",
+        "ANZSOC",
+        "offence classification",
+        "criminology",
+        "official statistics",
+        "tidy data",
+        "datasets"
+      ],
+      "use_cases": "- Analyse offender counts and rates in Australia by offence type, sex, age and state or territory\n- Track trends in recorded crime from 2008–09 to 2024–25\n- Map offences between ANZSOC 2011 and ANZSOC 2023 codes\n- Use ABS crime tables in R without manual spreadsheet cleaning, keeping the original footnotes\n- Teaching data analysis with real Australian public data",
+      "docs_url": "https://numbats.github.io/ozcrime/",
+      "paper_doi": "",
+      "install_command": "```r\n# install.packages(\"pak\")\npak::pak(\"numbats/ozcrime\")\n```",
+      "quality_indicators": [
+        "Has automated tests",
+        "Has vignettes or tutorials",
+        "Has pkgdown documentation site"
+      ],
+      "submitter_relationship": "Other",
+      "submitter_name": "",
+      "similar_packages": "",
+      "unique_features": "Ready-to-use tidy versions of the ABS Recorded Crime – Offenders tables that keep each table's title, source and footnotes, plus ANZSOC 2011/2023 offence code concordances.",
+      "source_universe": "submitted",
+      "github_issue": 80,
+      "submitted_at": "2026-12-03T06:27:11.226Z",
+      "score": null,
+      "stars": 0
     }
   ],
-  "updated_at": "2026-08-27T00:27:34.719Z"
+  "updated_at": "2026-12-03T06:27:11.232Z"
 }
