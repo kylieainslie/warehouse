@@ -24,6 +24,9 @@ suppressMessages({
 # Path to fixtures directory
 FIXTURES_DIR <- "tests/fixtures"
 
+# Website folder (test_dir() runs the tests from tests/testthat)
+WEBSITE_DIR <- getwd()
+
 #' Load a fixture file
 #' @param filename Name of the fixture file
 #' @return Contents of the fixture file as a character string

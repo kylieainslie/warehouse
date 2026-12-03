@@ -149,31 +149,113 @@ export_category_json <- function(db_path = DB_PATH,
       ORDER BY score DESC
     ", params = list(cat))
 
-    # Parse JSON fields
-    packages_list <- lapply(seq_len(nrow(packages)), function(i) {
-      row <- packages[i, ]
-
-      exports <- tryCatch(fromJSON(row$exports), error = function(e) character(0))
-      topics <- tryCatch(fromJSON(row$topics), error = function(e) character(0))
-
-      list(
-        id = row$id,
-        package_name = row$package_name,
-        title = row$title %||% "",
-        description = row$description %||% "",
-        version = row$version %||% "",
-        maintainer = row$maintainer %||% "",
-        url = row$url %||% "",
-        exports = if (is.character(exports)) exports else character(0),
-        topics = if (is.character(topics)) topics else character(0),
-        score = row$score,
-        stars = row$stars %||% 0
-      )
-    })
+    packages_list <- category_package_list(packages)
 
     json_path <- file.path(output_dir, sprintf("%s.json", cat))
     write_json(packages_list, json_path, pretty = TRUE, auto_unbox = TRUE)
     message(sprintf("Exported %d packages for category: %s", length(packages_list), cat))
+  }
+
+  invisible(output_dir)
+}
+
+#' Turn rows of the packages table into the list written to a category file
+#' @param packages Data frame of packages (one row per package)
+category_package_list <- function(packages) {
+  lapply(seq_len(nrow(packages)), function(i) {
+    row <- packages[i, ]
+
+    # Parse JSON fields
+    exports <- tryCatch(fromJSON(row$exports), error = function(e) character(0))
+    topics <- tryCatch(fromJSON(row$topics), error = function(e) character(0))
+
+    list(
+      id = row$id,
+      package_name = row$package_name,
+      title = row$title %||% "",
+      description = row$description %||% "",
+      version = row$version %||% "",
+      maintainer = row$maintainer %||% "",
+      url = row$url %||% "",
+      exports = if (is.character(exports)) exports else character(0),
+      topics = if (is.character(topics)) topics else character(0),
+      score = row$score,
+      stars = row$stars %||% 0
+    )
+  })
+}
+
+# Curated collections defined by who makes the packages (a GitHub org /
+# R-universe), whatever their primary category. A package belongs to a
+# collection if it was scraped from one of `universes`, or its URL, repository
+# or bug-report link is on one of the `github_orgs`. The link check also finds
+# the org's packages that were scraped from CRAN (e.g. numbats' cassowaryr).
+# Each id needs a matching categories/<id>.qmd page and an entry in
+# data/categories-meta.json.
+COLLECTIONS <- list(
+  "epiverse-trace" = list(
+    universes = c("epiverse-trace"),
+    github_orgs = c("epiverse-trace")
+  ),
+  numbats = list(
+    universes = c("numbats", "github:numbats"),
+    github_orgs = c("numbats")
+  )
+)
+
+#' Which packages belong to a collection
+#' @param packages Data frame with source_universe, url, repository and
+#'   bug_reports columns
+#' @param collection One entry of COLLECTIONS
+#' @return Logical vector, one per package
+collection_members <- function(packages, collection) {
+  from_universe <- !is.na(packages$source_universe) &
+    packages$source_universe %in% collection$universes
+
+  links <- paste(packages$url, packages$repository, packages$bug_reports)
+  org_pattern <- sprintf("github\\.com/(%s)(/|\\s|$)",
+                         paste(collection$github_orgs, collapse = "|"))
+  on_org <- grepl(org_pattern, links, ignore.case = TRUE)
+
+  from_universe | on_org
+}
+
+#' Export curated collection JSON files (see COLLECTIONS)
+#' @param db_path Path to the SQLite database file
+#' @param output_dir Directory for category JSON files
+#' @param collections Named list of collection definitions
+export_collection_json <- function(db_path = DB_PATH,
+                                   output_dir = file.path(getwd(), "data", "categories"),
+                                   collections = COLLECTIONS) {
+  con <- dbConnect(RSQLite::SQLite(), db_path)
+  on.exit(dbDisconnect(con))
+
+  packages <- dbGetQuery(con, "
+    SELECT
+      id, package_name, title, description, version,
+      maintainer, url, repository, bug_reports, source_universe,
+      exports, topics, score, stars
+    FROM packages
+    ORDER BY score DESC
+  ")
+  categories <- dbGetQuery(con, "
+    SELECT DISTINCT primary_category FROM packages WHERE primary_category IS NOT NULL
+  ")$primary_category
+
+  dir.create(output_dir, showWarnings = FALSE, recursive = TRUE)
+
+  for (id in names(collections)) {
+    # A primary category of the same name already wrote this file
+    if (id %in% categories) {
+      warning(sprintf("Collection '%s' clashes with a primary category; skipped", id))
+      next
+    }
+    members <- packages[collection_members(packages, collections[[id]]), , drop = FALSE]
+    packages_list <- category_package_list(members)
+
+    json_path <- file.path(output_dir, sprintf("%s.json", id))
+    write_json(packages_list, json_path, pretty = TRUE, auto_unbox = TRUE)
+    message(sprintf("Exported %d packages for collection: %s", length(packages_list), id))
   }
 
   invisible(output_dir)
@@ -351,6 +433,7 @@ export_all <- function(db_path = DB_PATH) {
   export_search_index(db_path)        # Full index (for detail pages)
   export_lightweight_index(db_path)   # Lightweight index (for client-side search)
   export_category_json(db_path)
+  export_collection_json(db_path)     # After categories: org-based collections
   export_chatbot_context(db_path)
 
   message("\nAll exports complete!")
