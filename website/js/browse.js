@@ -17,6 +17,8 @@ async function initBrowsePage() {
 
     // Load package data for logo lookups
     await loadPackageData();
+    // Then the exact count for each category and collection page
+    await loadCategoryCounts();
 
     // Render the browse page
     await renderBrowsePage();
@@ -46,6 +48,22 @@ async function loadSubcategories(categoryId) {
   } catch (err) {
     console.error(`Failed to load subcategories for ${categoryId}:`, err);
     return [];
+  }
+}
+
+// Package counts per category page, from the weekly export
+// (data/category-counts.json). Unlike counting primary categories, this also
+// covers collections, which group packages by organisation.
+async function loadCategoryCounts() {
+  try {
+    const response = await fetch('/data/category-counts.json');
+    if (!response.ok) return;
+    const counts = await response.json();
+    for (const [id, n] of Object.entries(counts)) {
+      if (typeof n === 'number') packageCounts[id] = n;
+    }
+  } catch (error) {
+    console.warn('Failed to load category counts:', error);
   }
 }
 
