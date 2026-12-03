@@ -84,8 +84,8 @@ document.addEventListener('DOMContentLoaded', function() {
     return 'https://r-universe.dev/' + name + '/logo/small';
   }
 
-  // Logos to try in order: R-universe, the repo's hex logo
-  // (man/figures/logo.png), then the GitHub org's picture
+  // Logos to try in order: the hex logo found by the weekly export
+  // (pkg.logo), R-universe, then the GitHub org's picture
   var COLLECTION_ORG = 'numbats';
 
   function githubRepo(pkg) {
@@ -98,9 +98,8 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   function logoCandidates(pkg) {
-    var urls = [getLogoUrl(pkg)];
+    var urls = pkg.logo ? [pkg.logo, getLogoUrl(pkg)] : [getLogoUrl(pkg)];
     var gh = githubRepo(pkg);
-    if (gh) urls.push('https://raw.githubusercontent.com/' + gh.owner + '/' + gh.repo + '/HEAD/man/figures/logo.png');
     var owner = gh ? gh.owner : COLLECTION_ORG;
     if (owner) urls.push('https://github.com/' + owner + '.png?size=64');
     return urls;

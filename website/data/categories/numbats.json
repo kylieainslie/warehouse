@@ -10,7 +10,8 @@
     "exports": [],
     "topics": [],
     "score": 8.3603,
-    "stars": 0
+    "stars": 0,
+    "logo": "https://raw.githubusercontent.com/numbats/cassowaryr/HEAD/man/figures/logo.png"
   },
   {
     "id": 9117,
@@ -23,7 +24,8 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 1
+    "stars": 1,
+    "logo": "https://raw.githubusercontent.com/numbats/airpurifyr/HEAD/man/figures/logo.png"
   },
   {
     "id": 9573,
@@ -101,7 +103,8 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "logo": "https://raw.githubusercontent.com/numbats/olympics/HEAD/man/figures/logo.png"
   },
   {
     "id": 21191,
@@ -114,7 +117,8 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "logo": "https://raw.githubusercontent.com/numbats/ozcrime/HEAD/man/figures/jimjam.png"
   },
   {
     "id": 21192,
@@ -140,7 +144,8 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 4
+    "stars": 4,
+    "logo": "https://raw.githubusercontent.com/numbats/plotnarrate/HEAD/man/figures/plotnarrate-hex.png"
   },
   {
     "id": 22328,
@@ -153,7 +158,8 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "logo": "https://raw.githubusercontent.com/numbats/prefviz/HEAD/man/figures/prefviz-sticker.png"
   },
   {
     "id": 26213,
@@ -166,7 +172,8 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 1
+    "stars": 1,
+    "logo": "https://raw.githubusercontent.com/numbats/spiderorchid/HEAD/man/figures/spiderorchid-hex.png"
   },
   {
     "id": 26716,
@@ -218,7 +225,8 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "logo": "https://raw.githubusercontent.com/numbats/woylier/HEAD/man/figures/logo.png"
   },
   {
     "id": 28910,
@@ -244,6 +252,7 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 1
+    "stars": 1,
+    "logo": "https://raw.githubusercontent.com/numbats/yowie/HEAD/man/figures/logo.png"
   }
 ]

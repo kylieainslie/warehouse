@@ -10,7 +10,8 @@
     "exports": ["as_epiparameter", "assert_epiparameter", "calc_disc_dist_quantile", "cdf", "convert_params_to_summary_stats", "convert_summary_stats_to_params", "create_citation", "create_metadata", "create_method_assess", "create_prob_distribution", "create_region", "create_summary_stats", "create_uncertainty", "discretise", "discretize", "epiparameter", "epiparameter_db", "extract_param", "generate", "get_citation", "get_parameters", "is_continuous", "is_epiparameter", "is_epiparameter_params", "is_parameterised", "is_parameterized", "is_truncated", "parameter_tbl", "test_epiparameter"],
     "topics": ["data-access", "data-package", "epidemiology", "epiverse", "probability-distribution"],
     "score": 9.913,
-    "stars": 39
+    "stars": 39,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/epiparameter/HEAD/man/figures/logo.png"
   },
   {
     "id": 18203,
@@ -23,7 +24,8 @@
     "exports": ["get_lost_tags_action", "has_tag", "lost_tags_action", "make_linelist", "set_tags", "tags", "tags_defaults", "tags_df", "tags_names", "tags_types", "validate_linelist", "validate_tags", "validate_types"],
     "topics": ["data", "data-structures", "epidemiology", "epiverse", "outbreaks", "sdg-3", "structured-data"],
     "score": 7.8742,
-    "stars": 11
+    "stars": 11,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/linelist/HEAD/man/figures/logo.svg"
   },
   {
     "id": 13748,
@@ -36,7 +38,8 @@
     "exports": ["dborel", "likelihood", "rborel", "rgborel", "simulate_chain_stats", "simulate_chains"],
     "topics": ["branching-processes", "epidemic-dynamics", "epidemic-modelling", "epidemic-simulations", "epidemiology", "epidemiology-models", "outbreak-simulator", "transmission-chain", "transmission-chain-reconstruction"],
     "score": 7.826,
-    "stars": 10
+    "stars": 10,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/epichains/HEAD/man/figures/logo.svg"
   },
   {
     "id": 25656,
@@ -49,7 +52,8 @@
     "exports": ["censor_linelist", "create_config", "messy_linelist", "sim_contacts", "sim_linelist", "sim_outbreak", "truncate_linelist"],
     "topics": ["epidemiology", "epiverse", "linelist", "outbreaks"],
     "score": 7.6293,
-    "stars": 11
+    "stars": 11,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/simulist/HEAD/man/figures/logo.svg"
   },
   {
     "id": 14489,
@@ -62,7 +66,8 @@
     "exports": ["final_size", "lambda_to_r0", "r_eff", "r0_to_lambda"],
     "topics": ["epidemic-modelling", "epidemiology", "epiverse", "outbreak-analysis", "rcpp", "sdg-3", "cpp"],
     "score": 7.4939,
-    "stars": 15
+    "stars": 15,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/finalsize/HEAD/man/figures/logo.svg"
   },
   {
     "id": 11024,
@@ -75,7 +80,8 @@
     "exports": ["cfr_rolling", "cfr_static", "cfr_time_varying", "estimate_ascertainment", "estimate_outcomes", "prepare_data"],
     "topics": ["case-fatality-rate", "epidemic-modelling", "epidemiology", "epiverse", "health-outcomes", "outbreak-analysis", "sdg-3"],
     "score": 7.2553,
-    "stars": 15
+    "stars": 15,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/cfr/HEAD/man/figures/logo.svg"
   },
   {
     "id": 26750,
@@ -88,7 +94,8 @@
     "exports": ["calc_network_R", "dpoislnorm", "dpoisweibull", "ic_tbl", "ppoislnorm", "ppoisweibull", "probability_contain", "probability_emergence", "probability_epidemic", "probability_extinct", "proportion_cluster_size", "proportion_transmission"],
     "topics": ["disease-transmission", "epidemiology", "epiverse"],
     "score": 7.0626,
-    "stars": 5
+    "stars": 5,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/superspreading/HEAD/man/figures/logo.svg"
   },
   {
     "id": 28320,
@@ -101,7 +108,8 @@
     "exports": ["estimate_vaccineff", "get_age_group", "make_vaccineff_data"],
     "topics": ["epidemiology", "epiverse", "vaccine-effectiveness"],
     "score": 6.9628,
-    "stars": 17
+    "stars": 17,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/vaccineff/HEAD/man/figures/logo.png"
   },
   {
     "id": 13754,
@@ -114,7 +122,8 @@
     "exports": ["as.intervention", "as.vaccination", "combine_populations", "epidemic_peak", "epidemic_size", "gravity_contact", "intervention", "is_contacts_intervention", "is_intervention", "is_population", "is_rate_intervention", "is_vaccination", "model_default", "model_diphtheria", "model_ebola", "model_vacamole", "new_infections", "outcomes_averted", "population", "vaccination"],
     "topics": ["decision-support", "epidemic-modelling", "epidemic-simulations", "epidemiology", "epiverse", "infectious-disease-dynamics", "model-library", "non-pharmaceutical-interventions", "rcpp", "rcppeigen", "scenario-analysis", "vaccination"],
     "score": 6.7973,
-    "stars": 19
+    "stars": 19,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/epidemics/HEAD/man/figures/logo.svg"
   },
   {
     "id": 11267,
@@ -127,7 +136,8 @@
     "exports": ["%>%", "add_to_dictionary", "add_to_report", "check_date_sequence", "check_subject_ids", "clean_data", "clean_using_dictionary", "convert_numeric_to_date", "convert_to_numeric", "correct_misspelled_values", "correct_subject_ids", "find_duplicates", "get_default_params", "print_report", "remove_constants", "remove_duplicates", "replace_missing_values", "scan_data", "standardize_column_names", "standardize_dates", "timespan"],
     "topics": ["data-cleaning", "epidemiology", "epiverse"],
     "score": 6.6814,
-    "stars": 14
+    "stars": 14,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/cleanepi/HEAD/inst/extdata/logo.svg"
   },
   {
     "id": 23470,
@@ -140,7 +150,8 @@
     "exports": ["dhis2_login", "get_api_version", "get_data_elements", "get_organisation_units", "get_program_org_units", "get_program_stages", "get_programs", "get_tracked_entities", "login", "read_dhis2", "read_rdbms", "read_sormas", "show_tables", "sormas_get_api_specification", "sormas_get_data_dictionary", "sormas_get_diseases"],
     "topics": ["data-import", "epidemiology", "epiverse", "health-information-systems"],
     "score": 6.3802,
-    "stars": 6
+    "stars": 6,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/readepi/HEAD/man/figures/logo.svg"
   },
   {
     "id": 13777,
@@ -153,7 +164,8 @@
     "exports": [],
     "topics": ["data-package", "epidemiology", "epiverse"],
     "score": 5.9542,
-    "stars": 3
+    "stars": 3,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/epiparameterDB/HEAD/man/figures/logo.svg"
   },
   {
     "id": 1476,
@@ -166,7 +178,8 @@
     "exports": ["aggregate_climate", "code_to_name_dep", "code_to_name_mun", "divipola_table", "download_climate", "download_climate_geom", "download_climate_stations", "download_demographic", "download_geospatial", "download_pop_projections", "geospatial_dictionary", "get_climate_tags", "list_datasets", "look_up", "merge_geo_demographic", "name_to_code_dep", "name_to_code_mun", "name_to_standard_dep", "name_to_standard_mun", "stations_in_roi"],
     "topics": ["climate", "colombia", "data-package", "demographics", "maps"],
     "score": 5.9243,
-    "stars": 12
+    "stars": 12,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/ColOpenData/HEAD/man/figures/logo.svg"
   },
   {
     "id": 13737,
@@ -179,7 +192,8 @@
     "exports": ["age_risk", "describe_ethnicity", "describe_occupation", "endemic_channel", "epi_calendar", "geometric_mean", "geometric_sd", "incidence_rate", "morans_index", "neighborhoods", "population_pyramid"],
     "topics": ["colombia", "decision-support", "demographics", "epiverse", "outbreak-analysis", "sdg-3", "spatio-temporal-analysis", "vector-borne-diseases"],
     "score": 5.8573,
-    "stars": 12
+    "stars": 12,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/epiCo/HEAD/man/figures/logo.svg"
   },
   {
     "id": 25693,
@@ -192,7 +206,8 @@
     "exports": ["agrupar_area_geo", "agrupar_cols_casos", "agrupar_dpto", "agrupar_edad", "agrupar_edad_sex", "agrupar_eventos", "agrupar_fecha_inisintomas", "agrupar_mpio", "agrupar_per_etn", "agrupar_rango_edad", "agrupar_semanaepi", "agrupar_sex", "agrupar_sex_semanaepi", "agrupar_tipo_caso", "agrupar_top_area_geo", "agrupar_years", "calcular_incidencia", "calcular_incidencia_geo", "calcular_incidencia_sex", "convert_edad", "estandarizar_geo_cods", "geo_filtro", "import_data_event", "import_geo_cods", "import_pob_incidencia", "import_pob_proyecciones", "import_pob_riesgo", "limpiar_data_sivigila", "limpiar_edad_event", "limpiar_encabezado", "limpiar_fecha_event", "limpiar_val_atipic", "list_events", "obtener_cond_inciden_event", "obtener_dptos", "obtener_fila_mas_casos", "obtener_info_depts", "obtener_meses_mas_casos", "obtener_nombre_dpto", "obtener_nombre_mpio", "obtener_text_sex", "obtener_tip_ocurren_geo", "obtener_val_config", "plot_area_geo", "plot_dptos", "plot_edad", "plot_edad_sex", "plot_fecha_inisintomas", "plot_map", "plot_mpios", "plot_per_etn", "plot_sex", "plot_sex_semanaepi", "plot_tabla_incidencia_geo", "plot_tabla_incidencia_sex", "plot_tabla_tipos_event", "plot_tipo_caso", "plot_tipo_caso_years", "plot_top_area_geo", "plot_years"],
     "topics": ["colombia", "epidemiological-surveillance", "epiverse", "public-health"],
     "score": 5.2967,
-    "stars": 44
+    "stars": 44,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/sivirep/HEAD/man/figures/logo.svg"
   },
   {
     "id": 20723,
@@ -205,7 +220,8 @@
     "exports": "numberize",
     "topics": "r-programming",
     "score": 4.2553,
-    "stars": 4
+    "stars": 4,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/numberize/HEAD/man/figures/logo.svg"
   },
   {
     "id": 27766,
@@ -231,7 +247,8 @@
     "exports": [],
     "topics": ["automated-report", "decision-support", "epidemiology", "epiverse", "literate-programming", "outbreak-analysis", "pipelines", "r", "r-package", "rmarkdown-templates"],
     "score": "NA",
-    "stars": 4
+    "stars": 4,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/episoap/HEAD/man/figures/logo.svg"
   },
   {
     "id": 24654,
@@ -244,7 +261,8 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/safeframe/HEAD/man/figures/logo.svg"
   },
   {
     "id": 25214,
@@ -257,6 +275,7 @@
     "exports": [],
     "topics": [],
     "score": "NA",
-    "stars": 0
+    "stars": 0,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/serofoi/HEAD/man/figures/logo.png"
   }
 ]

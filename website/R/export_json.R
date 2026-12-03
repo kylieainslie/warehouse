@@ -220,13 +220,84 @@ collection_members <- function(packages, collection) {
   from_universe | on_org
 }
 
+#' GitHub owner and repo of a package
+#'
+#' Taken from its url, repository or bug-report link (github.com/owner/repo or
+#' owner.github.io/repo). Without one, the repo is assumed to be named after
+#' the package in `default_org`.
+#' @param pkg One row of the packages table (a list or 1-row data frame)
+#' @param default_org Org to assume when there's no link, or NULL
+#' @return list(owner, repo), or NULL
+github_repo_of <- function(pkg, default_org = NULL) {
+  links <- paste(pkg$url, pkg$repository, pkg$bug_reports)
+  for (pattern in c("github\\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)",
+                    "([A-Za-z0-9-]+)\\.github\\.io/([A-Za-z0-9_.-]+)")) {
+    m <- regmatches(links, regexec(pattern, links, ignore.case = TRUE))[[1]]
+    if (length(m) == 3) return(list(owner = m[2], repo = sub("\\.git$", "", m[3])))
+  }
+  if (is.null(default_org)) NULL else list(owner = default_org, repo = pkg$package_name)
+}
+
+#' The logo image a README shows
+#'
+#' Packages show their hex logo in the README title, e.g.
+#' `# ozcrime <img src="man/figures/jimjam.png" align="right" />`. Otherwise
+#' the first image whose tag mentions a logo, hex or sticker is used.
+#' @param readme Lines of README.md
+#' @return The image's src (relative or absolute), or NA
+readme_logo <- function(readme) {
+  src_of <- function(lines) {
+    html <- regmatches(lines, regexpr("<img[^>]*src=['\"][^'\"]+['\"]", lines))
+    md <- regmatches(lines, regexpr("!\\[[^]]*\\]\\([^) ]+", lines))
+    src <- c(sub(".*src=['\"]([^'\"]+)['\"]$", "\\1", html),
+             sub(".*\\(", "", md))
+    if (length(src)) src[[1]] else NA_character_
+  }
+  title <- src_of(grep("^#[^#]", readme, value = TRUE))
+  if (!is.na(title)) return(title)
+  src_of(grep("<img[^>]*(logo|hex|sticker)", readme, value = TRUE, ignore.case = TRUE))
+}
+
+#' Read lines from a URL, or character(0) if it can't be read
+read_url_lines <- function(u) {
+  tryCatch({
+    con <- url(u)
+    on.exit(close(con))
+    suppressWarnings(readLines(con, warn = FALSE))
+  }, error = function(e) character(0))
+}
+
+#' Does a URL exist (HTTP 200)?
+url_exists <- function(u) {
+  tryCatch(identical(attr(curlGetHeaders(u), "status"), 200L), error = function(e) FALSE)
+}
+
+#' URL of a GitHub package's hex logo: the image in its README title, or
+#' else man/figures/logo.png. NA if there's neither.
+#' @param owner,repo GitHub repository
+#' @param read_lines,exists Functions to read and check URLs (for tests)
+github_logo <- function(owner, repo, read_lines = read_url_lines, exists = url_exists) {
+  base <- sprintf("https://raw.githubusercontent.com/%s/%s/HEAD/", owner, repo)
+  src <- readme_logo(read_lines(paste0(base, "README.md")))
+  if (!is.na(src)) {
+    if (grepl("^https?://", src)) return(src)
+    return(paste0(base, sub("^\\./", "", src)))
+  }
+  default <- paste0(base, "man/figures/logo.png")
+  if (exists(default)) default else NA_character_
+}
+
 #' Export curated collection JSON files (see COLLECTIONS)
+#'
+#' Each package also gets a `logo` (its hex logo on GitHub) when one is found.
 #' @param db_path Path to the SQLite database file
 #' @param output_dir Directory for category JSON files
 #' @param collections Named list of collection definitions
+#' @param logo_finder Function(owner, repo) returning a logo URL or NA
 export_collection_json <- function(db_path = DB_PATH,
                                    output_dir = file.path(getwd(), "data", "categories"),
-                                   collections = COLLECTIONS) {
+                                   collections = COLLECTIONS,
+                                   logo_finder = github_logo) {
   con <- dbConnect(RSQLite::SQLite(), db_path)
   on.exit(dbDisconnect(con))
 
@@ -252,6 +323,13 @@ export_collection_json <- function(db_path = DB_PATH,
     }
     members <- packages[collection_members(packages, collections[[id]]), , drop = FALSE]
     packages_list <- category_package_list(members)
+
+    # Hex logos (collections are small, so a couple of requests per package is fine)
+    for (i in seq_along(packages_list)) {
+      gh <- github_repo_of(members[i, ], collections[[id]]$github_orgs[1])
+      logo <- if (is.null(gh)) NA else logo_finder(gh$owner, gh$repo)
+      if (!is.na(logo)) packages_list[[i]]$logo <- logo
+    }
 
     json_path <- file.path(output_dir, sprintf("%s.json", id))
     write_json(packages_list, json_path, pretty = TRUE, auto_unbox = TRUE)

@@ -52,12 +52,16 @@ test_that("collection files are written whatever the packages' categories", {
   dbDisconnect(con)
   out_dir <- withr::local_tempdir()
 
-  suppressMessages(ej$export_collection_json(db_path, out_dir))
+  logos <- c(ozcrime = "https://example.org/jimjam.png")
+  fake_logo <- function(owner, repo) if (repo %in% names(logos)) logos[[repo]] else NA
+  suppressMessages(ej$export_collection_json(db_path, out_dir, logo_finder = fake_logo))
 
   numbats <- jsonlite::fromJSON(file.path(out_dir, "numbats.json"))
   # Highest score first; unscored packages last
   expect_equal(numbats$package_name, c("cassowaryr", "ozcrime"))
   expect_equal(numbats$topics[[1]], "visualisation")
+  # Logo only where one was found
+  expect_equal(numbats$logo, c(NA, "https://example.org/jimjam.png"))
   expect_true(file.exists(file.path(out_dir, "epiverse-trace.json")))
 })
 
@@ -71,7 +75,8 @@ test_that("a collection named like a primary category is skipped", {
 
   clash <- list(tidyverse = list(universes = "tidyverse", github_orgs = "tidyverse"))
   expect_warning(
-    suppressMessages(ej$export_collection_json(db_path, out_dir, collections = clash)),
+    suppressMessages(ej$export_collection_json(db_path, out_dir, collections = clash,
+                                               logo_finder = function(...) NA)),
     "clashes"
   )
   expect_false(file.exists(file.path(out_dir, "tidyverse.json")))
@@ -87,4 +92,44 @@ test_that("every collection has a page and a browse entry", {
     expect_true(file.exists(file.path(WEBSITE_DIR, "categories", paste0(id, ".qmd"))), label = id)
     expect_true(id %in% curated_ids, label = id)
   }
+})
+
+test_that("the GitHub repo comes from a package's links, or else the org", {
+  expect_equal(ej$github_repo_of(list(url = "https://github.com/numbats/chunktime", package_name = "chunktiming")),
+               list(owner = "numbats", repo = "chunktime"))
+  expect_equal(ej$github_repo_of(list(url = "https://numbats.github.io/woylier/", package_name = "woylier")),
+               list(owner = "numbats", repo = "woylier"))
+  expect_equal(ej$github_repo_of(list(url = NA, repository = "https://github.com/numbats/olympics.git",
+                                      package_name = "olympics")),
+               list(owner = "numbats", repo = "olympics"))
+  expect_equal(ej$github_repo_of(list(url = "", package_name = "cassowaryr"), "numbats"),
+               list(owner = "numbats", repo = "cassowaryr"))
+  expect_null(ej$github_repo_of(list(url = "", package_name = "x")))
+})
+
+test_that("the logo is the image in the README title", {
+  # Single or double quotes, inside a link, any file name
+  expect_equal(ej$readme_logo(c("", '# ozcrime <img src="man/figures/jimjam.png" align="right" />')),
+               "man/figures/jimjam.png")
+  expect_equal(ej$readme_logo("# yowie <a href='x'><img src='man/figures/logo.png' height=\"138\" /></a>"),
+               "man/figures/logo.png")
+  expect_equal(ej$readme_logo("# pkg ![logo](man/figures/hex.png)"), "man/figures/hex.png")
+  # Badges and plots further down aren't logos
+  expect_true(is.na(ej$readme_logo(c("# pkg", "[![R-CMD-check](https://x/badge.svg)](y)",
+                                      '<img src="man/figures/README-plot-1.png" />'))))
+  expect_equal(ej$readme_logo(c("# pkg", '<p><img src="logo.svg" alt="pkg hex sticker"></p>')), "logo.svg")
+})
+
+test_that("github_logo resolves README logos and falls back to logo.png", {
+  readme <- function(lines) function(u) lines
+  base <- "https://raw.githubusercontent.com/numbats/ozcrime/HEAD/"
+  expect_equal(ej$github_logo("numbats", "ozcrime", readme("# ozcrime <img src='./man/figures/jimjam.png'>"),
+                              exists = function(u) FALSE),
+               paste0(base, "man/figures/jimjam.png"))
+  expect_equal(ej$github_logo("numbats", "ozcrime", readme("# ozcrime <img src='https://cdn.org/a.png'>"),
+                              exists = function(u) FALSE),
+               "https://cdn.org/a.png")
+  expect_equal(ej$github_logo("numbats", "ozcrime", readme(character(0)), exists = function(u) TRUE),
+               paste0(base, "man/figures/logo.png"))
+  expect_true(is.na(ej$github_logo("numbats", "ozcrime", readme("# ozcrime"), exists = function(u) FALSE)))
 })
