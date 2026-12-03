@@ -120,14 +120,25 @@ test_that("the logo is the image in the README title", {
   expect_equal(ej$readme_logo(c("# pkg", '<p><img src="logo.svg" alt="pkg hex sticker"></p>')), "logo.svg")
 })
 
-test_that("github_logo resolves README logos and falls back to logo.png", {
+test_that("badges in the README title are skipped", {
+  expect_equal(ej$readme_logo(paste0(
+    "# pkg [![CRAN](https://www.r-pkg.org/badges/version/pkg)](x) ",
+    "[![R-CMD-check](https://github.com/o/pkg/workflows/R-CMD-check/badge.svg)](y) ",
+    "<img src='man/figures/logo.png' align='right' />")), "man/figures/logo.png")
+  expect_true(is.na(ej$readme_logo("# RCT2 [![Build](https://travis-ci.org/k/RCT2.svg?branch=master)](x)")))
+  expect_true(is.na(ej$readme_logo(
+    "# pkg ![](https://img.shields.io/badge/lifecycle-experimental-orange.svg)")))
+})
+
+test_that("github_logo uses the README image, else logo.png", {
   readme <- function(lines) function(u) lines
+  no_call <- function(...) stop("shouldn't be called")
   base <- "https://raw.githubusercontent.com/numbats/ozcrime/HEAD/"
   expect_equal(ej$github_logo("numbats", "ozcrime", readme("# ozcrime <img src='./man/figures/jimjam.png'>"),
-                              exists = function(u) FALSE),
+                              exists = no_call),
                paste0(base, "man/figures/jimjam.png"))
   expect_equal(ej$github_logo("numbats", "ozcrime", readme("# ozcrime <img src='https://cdn.org/a.png'>"),
-                              exists = function(u) FALSE),
+                              exists = no_call),
                "https://cdn.org/a.png")
   expect_equal(ej$github_logo("numbats", "ozcrime", readme(character(0)), exists = function(u) TRUE),
                paste0(base, "man/figures/logo.png"))
