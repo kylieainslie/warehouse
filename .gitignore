@@ -9,6 +9,9 @@ data/raw/*
 data/processed/*
 !data/**/.gitkeep
 
+# pkgmatch index: published as a GitHub release asset, not committed
+website/data/pkgmatch/
+
 # Quarto
 /.quarto/
 /_site/

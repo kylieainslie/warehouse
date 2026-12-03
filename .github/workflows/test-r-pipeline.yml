@@ -47,7 +47,8 @@ jobs:
             "purrr",
             "stringr",
             "withr",
-            "xml2"
+            "xml2",
+            "pkgmatch"
           ))
         shell: Rscript {0}
 
