@@ -1,6 +1,6 @@
 [
   {
-    "id": 24159,
+    "id": 24165,
     "package_name": "robustbase",
     "title": "Basic Robust Statistics",
     "description": "\"Essential\" Robust Statistics. Tools allowing to analyze\ndata with robust methods.  This includes regression methodology\nincluding model selections and multivariate statistics where we\nstrive to cover the book \"Robust Statistics, Theory and\nMethods\" by 'Maronna, Martin and Yohai'; Wiley 2006.",
@@ -103,11 +103,11 @@
     "topics": [
       ["openblas"]
     ],
-    "score": 13.6994,
+    "score": 13.661,
     "stars": 0
   },
   {
-    "id": 27616,
+    "id": 27632,
     "package_name": "tm",
     "title": "Text Mining Package",
     "description": "A framework for text mining applications within R.",
@@ -198,11 +198,11 @@
     "topics": [
       ["cpp"]
     ],
-    "score": 12.725,
+    "score": 12.7365,
     "stars": 0
   },
   {
-    "id": 20720,
+    "id": 20719,
     "package_name": "numDeriv",
     "title": "Accurate Numerical Derivatives",
     "description": "Methods for calculating (usually) accurate numerical first\nand second order derivatives. Accurate calculations are done\nusing 'Richardson''s' extrapolation or, when applicable, a\ncomplex step derivative is available. A simple difference\nmethod is also provided. Simple difference is (usually) less\naccurate but is much quicker than 'Richardson''s' extrapolation\nand provides a useful cross-check. Methods are provided for\nreal scalar and vector valued functions.",
@@ -220,7 +220,7 @@
     "stars": 1
   },
   {
-    "id": 10740,
+    "id": 10738,
     "package_name": "carData",
     "title": "Companion to Applied Regression Data Sets",
     "description": "Datasets to Accompany J. Fox and S. Weisberg, An R\nCompanion to Applied Regression, Third Edition, Sage (2019).",
@@ -233,7 +233,7 @@
     "stars": 0
   },
   {
-    "id": 11828,
+    "id": 11824,
     "package_name": "copula",
     "title": "Multivariate Dependence with Copulas",
     "description": "Classes (S4) of commonly used elliptical, Archimedean,\nextreme-value and other copula families, as well as their\nrotations, mixtures and asymmetrizations. Nested Archimedean\ncopulas, related tools and special functions. Methods for\ndensity, distribution, random number generation, bivariate\ndependence measures, Rosenblatt transform, Kendall distribution\nfunction, perspective and contour plots. Fitting of copula\nmodels with potentially partly fixed parameters, including\nstandard errors. Serial independence tests, copula\nspecification tests (independence, exchangeability, radial\nsymmetry, extreme-value dependence, goodness-of-fit) and model\nselection based on cross-validation. Empirical copula, smoothed\nversions, and non-parametric estimators of the Pickands\ndependence function.",
@@ -476,37 +476,7 @@
     "stars": 0
   },
   {
-    "id": 4644,
-    "package_name": "MatrixModels",
-    "title": "Modelling with Sparse and Dense Matrices",
-    "description": "Generalized Linear Modelling with sparse and dense\n'Matrix' matrices, using modular prediction and response module\nclasses.",
-    "version": "0.6-0",
-    "maintainer": "Martin Maechler <mmaechler+Matrix@gmail.com>",
-    "url": "https://Matrix.R-forge.R-project.org/,\nhttps://r-forge.r-project.org/R/?group_id=61",
-    "exports": [
-      ["coef"],
-      ["coefficients"],
-      ["fitted"],
-      ["fitted.values"],
-      ["formula"],
-      ["glm4"],
-      ["mkRespMod"],
-      ["model.Matrix"],
-      ["print"],
-      ["resid"],
-      ["residuals"],
-      ["reweightPred"],
-      ["show"],
-      ["solveCoef"],
-      ["updateMu"],
-      ["updateWts"]
-    ],
-    "topics": [],
-    "score": 11.6749,
-    "stars": 1
-  },
-  {
-    "id": 29029,
+    "id": 29049,
     "package_name": "xtable",
     "title": "Export Tables to LaTeX or HTML",
     "description": "Coerce data to LaTeX and HTML tables.",
@@ -549,7 +519,7 @@
     "stars": 0
   },
   {
-    "id": 19352,
+    "id": 19354,
     "package_name": "minqa",
     "title": "Derivative-Free Optimization Algorithms by Quadratic\nApproximation",
     "description": "Derivative-free optimization by quadratic approximation\nbased on an interface to Fortran implementations by M. J. D.\nPowell.",
@@ -568,7 +538,7 @@
     "stars": 1
   },
   {
-    "id": 23185,
+    "id": 23190,
     "package_name": "randtoolbox",
     "title": "Toolbox for Pseudo and Quasi Random Number Generation and Random\nGenerator Tests",
     "description": "Provides (1) pseudo random generators - general linear\ncongruential generators, multiple recursive generators and\ngeneralized feedback shift register (SF-Mersenne Twister\nalgorithm (<doi:10.1007/978-3-540-74496-2_36>) and WELL\n(<doi:10.1145/1132973.1132974>) generators); (2) quasi random\ngenerators - the Torus algorithm, the Sobol sequence, the\nHalton sequence (including the Van der Corput sequence) and (3)\nsome generator tests - the gap test, the serial test, the poker\ntest, see, e.g., Gentle (2003) <doi:10.1007/b97336>. Take a\nlook at the Distribution task view of types and tests of random\nnumber generators. The package can be provided without the\n'rngWELL' dependency on demand. Package in Memoriam of Diethelm\nand Barbara Wuertz.",
@@ -611,7 +581,7 @@
     "stars": 1
   },
   {
-    "id": 26793,
+    "id": 26806,
     "package_name": "surveillance",
     "title": "Temporal and Spatio-Temporal Modeling and Monitoring of Epidemic\nPhenomena",
     "description": "Statistical methods for the modeling and monitoring of\ntime series of counts, proportions and categorical data, as\nwell as for the modeling of continuous-time point processes of\nepidemic phenomena. The monitoring methods focus on aberration\ndetection in count data time series from public health\nsurveillance of communicable diseases, but applications could\njust as well originate from environmetrics, reliability\nengineering, econometrics, or social sciences. The package\nimplements many typical outbreak detection procedures such as\nthe (improved) Farrington algorithm, or the negative binomial\nGLR-CUSUM method of Hoehle and Paul (2008)\n<doi:10.1016/j.csda.2008.02.015>. A novel CUSUM approach\ncombining logistic and multinomial logistic modeling is also\nincluded. The package contains several real-world data sets,\nthe ability to simulate outbreak data, and to visualize the\nresults of the monitoring in a temporal, spatial or\nspatio-temporal fashion. A recent overview of the available\nmonitoring procedures is given by Salmon et al. (2016)\n<doi:10.18637/jss.v070.i10>. For the retrospective analysis of\nepidemic spread, the package provides three endemic-epidemic\nmodeling frameworks with tools for visualization, likelihood\ninference, and simulation. hhh4() estimates models for\n(multivariate) count time series following Paul and Held (2011)\n<doi:10.1002/sim.4177> and Meyer and Held (2014)\n<doi:10.1214/14-AOAS743>. twinSIR() models the\nsusceptible-infectious-recovered (SIR) event history of a fixed\npopulation, e.g, epidemics across farms or networks, as a\nmultivariate point process as proposed by Hoehle (2009)\n<doi:10.1002/bimj.200900050>. twinstim() estimates\nself-exciting point process models for a spatio-temporal point\npattern of infective events, e.g., time-stamped geo-referenced\nsurveillance data, as proposed by Meyer et al. (2012)\n<doi:10.1111/j.1541-0420.2011.01684.x>. A recent overview of\nthe implemented space-time modeling frameworks for epidemic\nphenomena is given by Meyer et al. (2017)\n<doi:10.18637/jss.v077.i11>.",
@@ -847,7 +817,7 @@
     "stars": 2
   },
   {
-    "id": 26797,
+    "id": 26810,
     "package_name": "survey",
     "title": "Analysis of Complex Survey Samples",
     "description": "Summary statistics, two-sample tests, rank tests,\ngeneralised linear models, cumulative link models, Cox models,\nloglinear models, and general maximum pseudolikelihood\nestimation for multistage stratified, cluster-sampled,\nunequally weighted survey samples. Variances by Taylor series\nlinearisation or replicate weights. Post-stratification,\ncalibration, and raking. Two-phase and multiphase subsampling\ndesigns. Graphics. PPS sampling without replacement. Small-area\nestimation. Dual-frame designs.",
@@ -966,7 +936,7 @@
     "stars": 1
   },
   {
-    "id": 6978,
+    "id": 6971,
     "package_name": "Rmpfr",
     "title": "Interface R to MPFR - Multiple Precision Floating-Point Reliable",
     "description": "Arithmetic (via S4 classes and methods) for arbitrary\nprecision floating point numbers, including transcendental\n(\"special\") functions.  To this end, the package interfaces to\nthe 'LGPL' licensed 'MPFR' (Multiple Precision Floating-Point\nReliable) Library which itself is based on the 'GMP' (GNU\nMultiple Precision) Library.",
@@ -1115,7 +1085,7 @@
     "stars": 0
   },
   {
-    "id": 2991,
+    "id": 2990,
     "package_name": "GPArotation",
     "title": "GPA Factor Rotation",
     "description": "Gradient Projection Algorithm Rotation for Factor\nAnalysis. See '?GPArotation.Intro' for more details.",
@@ -1158,7 +1128,7 @@
     "stars": 1
   },
   {
-    "id": 25524,
+    "id": 25532,
     "package_name": "signal",
     "title": "Signal Processing",
     "description": "A set of signal processing functions originally written\nfor 'Matlab' and 'Octave'. Includes filter generation\nutilities, filtering functions, resampling routines, and\nvisualization of filter models. It also includes interpolation\nfunctions.",
@@ -1233,7 +1203,7 @@
     "stars": 0
   },
   {
-    "id": 24532,
+    "id": 24539,
     "package_name": "rversions",
     "title": "Query 'R' Versions, Including 'r-release' and 'r-oldrel'",
     "description": "Query the main 'R' 'SVN' repository to find the versions\n'r-release' and 'r-oldrel' refer to, and also all previous 'R'\nversions and their release dates.",
@@ -1258,7 +1228,7 @@
     "stars": 43
   },
   {
-    "id": 14054,
+    "id": 14049,
     "package_name": "expm",
     "title": "Matrix Exponential, Log, 'etc'",
     "description": "Computation of the matrix exponential, logarithm, sqrt,\nand related quantities, using traditional and modern methods.",
@@ -1286,7 +1256,7 @@
     "stars": 0
   },
   {
-    "id": 5861,
+    "id": 5855,
     "package_name": "Polychrome",
     "title": "Qualitative Palettes with Many Colors",
     "description": "Tools for creating, viewing, and assessing qualitative\npalettes with many (20-30 or more) colors. See Coombes and\ncolleagues (2019) <doi:10.18637/jss.v090.c01>.",
@@ -1331,26 +1301,7 @@
     "stars": 0
   },
   {
-    "id": 26409,
-    "package_name": "stabledist",
-    "title": "Stable Distribution Functions",
-    "description": "Density, Probability and Quantile functions, and random\nnumber generation for (skew) stable distributions, using the\nparametrizations of Nolan.",
-    "version": "0.7-2",
-    "maintainer": "Martin Maechler <maechler@stat.math.ethz.ch>",
-    "url": "https://r-forge.r-project.org/scm/viewvc.php/pkg/stabledist/?root=rmetrics",
-    "exports": [
-      ["dstable"],
-      ["pstable"],
-      ["qstable"],
-      ["rstable"],
-      ["stableMode"]
-    ],
-    "topics": [],
-    "score": 9.3959,
-    "stars": 1
-  },
-  {
-    "id": 21899,
+    "id": 21903,
     "package_name": "pkgsearch",
     "title": "Search and Query CRAN R Packages",
     "description": "Search CRAN metadata about packages by keyword,\npopularity, recent activity, package name and more. Uses the\n'R-hub' search server, see <https://r-pkg.org> and the CRAN\nmetadata database, that contains information about CRAN\npackages. Note that this is _not_ a CRAN project.",
@@ -1375,11 +1326,30 @@
       ["ranking"],
       ["search-engine"]
     ],
-    "score": 9.2926,
+    "score": 9.4091,
     "stars": 110
   },
   {
-    "id": 12037,
+    "id": 26422,
+    "package_name": "stabledist",
+    "title": "Stable Distribution Functions",
+    "description": "Density, Probability and Quantile functions, and random\nnumber generation for (skew) stable distributions, using the\nparametrizations of Nolan.",
+    "version": "0.7-2",
+    "maintainer": "Martin Maechler <maechler@stat.math.ethz.ch>",
+    "url": "https://r-forge.r-project.org/scm/viewvc.php/pkg/stabledist/?root=rmetrics",
+    "exports": [
+      ["dstable"],
+      ["pstable"],
+      ["qstable"],
+      ["rstable"],
+      ["stableMode"]
+    ],
+    "topics": [],
+    "score": 9.3959,
+    "stars": 1
+  },
+  {
+    "id": 12033,
     "package_name": "cranlogs",
     "title": "Download Logs from the 'RStudio' 'CRAN' Mirror",
     "description": "'API' to the database of 'CRAN' package downloads from the\n'RStudio' 'CRAN mirror'. The database itself is at\n<http://cranlogs.r-pkg.org>, see\n<https://github.com/r-hub/cranlogs.app> for the raw 'API'.",
@@ -1396,7 +1366,7 @@
     "stars": 89
   },
   {
-    "id": 26981,
+    "id": 26996,
     "package_name": "systemfit",
     "title": "Estimating Systems of Simultaneous Equations",
     "description": "Econometric estimation of simultaneous systems of linear\nand nonlinear equations using Ordinary Least Squares (OLS),\nWeighted Least Squares (WLS), Seemingly Unrelated Regressions\n(SUR), Two-Stage Least Squares (2SLS), Weighted Two-Stage Least\nSquares (W2SLS), and Three-Stage Least Squares (3SLS) as\nsuggested, e.g., by Zellner (1962) <doi:10.2307/2281644>,\nZellner and Theil (1962) <doi:10.2307/1911287>, and Schmidt\n(1990) <doi:10.1016/0304-4076(90)90127-F>.",
@@ -1417,7 +1387,7 @@
     "stars": 0
   },
   {
-    "id": 21494,
+    "id": 21496,
     "package_name": "pcalg",
     "title": "Methods for Graphical Models and Causal Inference",
     "description": "Functions for causal structure learning and causal\ninference using graphical models. The main algorithms for\ncausal structure learning are PC (for observational data\nwithout hidden variables), FCI and RFCI (for observational data\nwith hidden variables), and GIES (for a mix of data from\nobservational studies (i.e. observational data) and data from\nexperiments involving interventions (i.e. interventional data)\nwithout hidden variables). For causal inference the IDA\nalgorithm, the Generalized Backdoor Criterion (GBC), the\nGeneralized Adjustment Criterion (GAC) and some related\nfunctions are implemented. Functions for incorporating\nbackground knowledge are provided.",
@@ -1529,7 +1499,7 @@
     "stars": 0
   },
   {
-    "id": 3145,
+    "id": 3143,
     "package_name": "GeneralizedHyperbolic",
     "title": "The Generalized Hyperbolic Distribution",
     "description": "Functions for the hyperbolic and related distributions.\nDensity, distribution and quantile functions and random number\ngeneration are provided for the hyperbolic distribution, the\ngeneralized hyperbolic distribution, the generalized inverse\nGaussian distribution and the skew-Laplace distribution.\nAdditional functionality is provided for the hyperbolic\ndistribution, normal inverse Gaussian distribution and\ngeneralized inverse Gaussian distribution, including fitting of\nthese distributions to data. Linear models with hyperbolic\nerrors may be fitted using hyperblmFit.",
@@ -1689,7 +1659,7 @@
     "stars": 1
   },
   {
-    "id": 24673,
+    "id": 24679,
     "package_name": "sampleSelection",
     "title": "Sample Selection Models",
     "description": "Two-step and maximum likelihood estimation of Heckman-type\nsample selection models: standard sample selection models\n(Tobit-2), endogenous switching regression models (Tobit-5),\nsample selection models with binary dependent outcome variable,\ninterval regression with sample selection (only ML estimation),\nand endogenous treatment effects models. These methods are\ndescribed in the three vignettes that are included in this\npackage and in econometric textbooks such as Greene (2011,\nEconometric Analysis, 7th edition, Pearson).",
@@ -1719,7 +1689,7 @@
     "stars": 0
   },
   {
-    "id": 2598,
+    "id": 2597,
     "package_name": "FME",
     "title": "A Flexible Modelling Environment for Inverse Modelling,\nSensitivity, Identifiability and Monte Carlo Analysis",
     "description": "Provides functions to help in fitting models to data, to\nperform Monte Carlo, sensitivity and identifiability analysis.\nIt is intended to work with models be written as a set of\ndifferential equations that are solved either by an integration\nroutine from package 'deSolve', or a steady-state solver from\npackage 'rootSolve'. However, the methods can also be used with\nother types of functions.",
@@ -1748,7 +1718,7 @@
     "stars": 0
   },
   {
-    "id": 1390,
+    "id": 1389,
     "package_name": "ClassDiscovery",
     "title": "Classes and Methods for \"Class Discovery\" with Microarrays or\nProteomics",
     "description": "Defines the classes used for \"class discovery\" problems in\nthe OOMPA project (<http://oompa.r-forge.r-project.org/>).\nClass discovery primarily consists of unsupervised clustering\nmethods with attempts to assess their statistical significance.",
@@ -1792,7 +1762,7 @@
     "stars": 0
   },
   {
-    "id": 8635,
+    "id": 8629,
     "package_name": "WRS2",
     "title": "A Collection of Robust Statistical Methods",
     "description": "A collection of robust statistical methods based on\nWilcox' WRS functions. It implements robust t-tests\n(independent and dependent samples), robust ANOVA (including\nbetween-within subject designs), quantile ANOVA, robust\ncorrelation, robust mediation, and nonparametric ANCOVA models\nbased on robust location measures.",
@@ -1865,7 +1835,7 @@
     "stars": 0
   },
   {
-    "id": 12962,
+    "id": 12959,
     "package_name": "distr",
     "title": "Object Oriented Implementation of Distributions",
     "description": "S4-classes and methods for distributions.",
@@ -2062,7 +2032,7 @@
     "stars": 0
   },
   {
-    "id": 6436,
+    "id": 6430,
     "package_name": "ROI",
     "title": "R Optimization Infrastructure",
     "description": "The R Optimization Infrastructure ('ROI')\n<doi:10.18637/jss.v094.i15> is a sophisticated framework for\nhandling optimization problems in R. Additional information can\nbe found on the 'ROI' homepage\n<http://roi.r-forge.r-project.org/>.",
@@ -2169,7 +2139,7 @@
     "stars": 0
   },
   {
-    "id": 28038,
+    "id": 28054,
     "package_name": "tuneR",
     "title": "Analysis of Music and Speech",
     "description": "Analyze music and speech, extract features like MFCCs,\nhandle wave files and their representation in various ways,\nread mp3, read midi, perform steps of a transcription, ... Also\ncontains functions ported from the 'rastamat' 'Matlab' package.",
@@ -2242,7 +2212,7 @@
     "stars": 0
   },
   {
-    "id": 10976,
+    "id": 10972,
     "package_name": "censReg",
     "title": "Censored Regression (Tobit) Models",
     "description": "Maximum Likelihood estimation of censored regression\n(Tobit) models with cross-sectional and panel data.",
@@ -2396,7 +2366,7 @@
     "stars": 0
   },
   {
-    "id": 23882,
+    "id": 23888,
     "package_name": "rhub",
     "title": "Tools for R Package Developers",
     "description": "R-hub v2 uses GitHub Actions to run 'R CMD check' and\nsimilar package checks. The 'rhub' package helps you set up\nR-hub v2 for your R package, and start running checks.",
@@ -2443,7 +2413,7 @@
     "stars": 368
   },
   {
-    "id": 20602,
+    "id": 20601,
     "package_name": "nor1mix",
     "title": "Normal aka Gaussian 1-d Mixture Models",
     "description": "Onedimensional Normal (i.e. Gaussian) Mixture Models (S3)\nClasses, for, e.g., density estimation or clustering algorithms\nresearch and teaching; providing the widely used Marron-Wand\ndensities.  Efficient random number generation and graphics.\nFitting to data by efficient ML (Maximum Likelihood) or\ntraditional EM estimation.",
@@ -2495,7 +2465,7 @@
     "stars": 0
   },
   {
-    "id": 6920,
+    "id": 6913,
     "package_name": "Rglpk",
     "title": "R/GNU Linear Programming Kit Interface",
     "description": "R interface to the GNU Linear Programming Kit. 'GLPK' is\nopen source software for solving large-scale linear programming\n(LP), mixed integer linear programming ('MILP') and other\nrelated problems.",
@@ -2509,11 +2479,11 @@
     "topics": [
       ["glpk"]
     ],
-    "score": 7.5548,
+    "score": 7.5518,
     "stars": 0
   },
   {
-    "id": 7705,
+    "id": 7699,
     "package_name": "SkewHyperbolic",
     "title": "The Skew Hyperbolic Student t-Distribution",
     "description": "Functions are provided for the density function,\ndistribution function, quantiles and random number generation\nfor the skew hyperbolic t-distribution. There are also\nfunctions that fit the distribution to data. There are\nfunctions for the mean, variance, skewness, kurtosis and mode\nof a given distribution and to calculate moments of any order\nabout any centre. To assess goodness of fit, there are\nfunctions to generate a Q-Q plot, a P-P plot and a tail plot.",
@@ -2562,7 +2532,7 @@
     "stars": 0
   },
   {
-    "id": 17452,
+    "id": 17451,
     "package_name": "isotone",
     "title": "Active Set and Generalized PAVA for Isotone Optimization",
     "description": "Contains two main functions: one for solving general\nisotone regression problems using the pool-adjacent-violators\nalgorithm (PAVA); another one provides a framework for active\nset methods for isotone optimization problems with arbitrary\norder restrictions. Various types of loss functions are\nprespecified.",
@@ -2595,7 +2565,7 @@
     "stars": 0
   },
   {
-    "id": 14127,
+    "id": 14122,
     "package_name": "fExtremes",
     "title": "Rmetrics - Modelling Extreme Events in Finance",
     "description": "Provides functions for analysing and modelling extreme\nevents in financial time Series. The topics include: (i) data\npre-processing, (ii) explorative data analysis, (iii) peak over\nthreshold modelling, (iv) block maxima modelling, (v)\nestimation of VaR and CVaR, and (vi) the computation of the\nextreme index.",
@@ -2672,7 +2642,7 @@
       ["xacfPlot"]
     ],
     "topics": [],
-    "score": 7.1573,
+    "score": 7.1907,
     "stars": 1
   },
   {
@@ -2717,7 +2687,7 @@
     "stars": 0
   },
   {
-    "id": 14137,
+    "id": 14132,
     "package_name": "fPortfolio",
     "title": "Rmetrics - Portfolio Selection and Optimization",
     "description": "A collection of functions to optimize portfolios and to\nanalyze them from different points of view. If the suggested\npackage 'bcp' is not availble from CRAN, it can be installed\nfrom the archive, e.g.\n<https://cran.r-project.org/src/contrib/Archive/bcp/bcp_4.0.3.tar.gz>.",
@@ -3108,7 +3078,7 @@
     "stars": 1
   },
   {
-    "id": 16126,
+    "id": 16125,
     "package_name": "grImport",
     "title": "Importing Vector Graphics",
     "description": "Functions for converting, importing, and drawing\nPostScript pictures in R plots.",
@@ -3135,7 +3105,7 @@
     "stars": 0
   },
   {
-    "id": 29123,
+    "id": 29144,
     "package_name": "zipfR",
     "title": "Statistical Models for Word Frequency Distributions",
     "description": "Statistical models and utilities for the analysis of word\nfrequency distributions. The utilities include functions for\nloading, manipulating and visualizing word frequency data and\nvocabulary growth curves.  The package also implements several\nstatistical models for the distribution of word frequencies in\na population.  (The name of this package derives from the most\nfamous word frequency distribution, Zipf's law.)",
@@ -3215,7 +3185,7 @@
     "stars": 0
   },
   {
-    "id": 5598,
+    "id": 5592,
     "package_name": "POT",
     "title": "Generalized Pareto Distribution and Peaks Over Threshold",
     "description": "Some functions useful to perform a Peak Over Threshold\nanalysis in univariate and bivariate cases, see Beirlant et al.\n(2004) <doi:10.1002/0470012382>. A user guide is available in\nthe vignette.",
@@ -3272,7 +3242,7 @@
     "stars": 0
   },
   {
-    "id": 7709,
+    "id": 7703,
     "package_name": "Sleuth3",
     "title": "Data Sets from Ramsey and Schafer's \"Statistical Sleuth (3rd\nEd)\"",
     "description": "Data sets from Ramsey, F.L. and Schafer, D.W. (2013), \"The\nStatistical Sleuth: A Course in Methods of Data Analysis (3rd\ned)\", Cengage Learning.",
@@ -3287,7 +3257,7 @@
     "stars": 0
   },
   {
-    "id": 15888,
+    "id": 15887,
     "package_name": "glmertree",
     "title": "Generalized Linear Mixed Model Trees",
     "description": "Recursive partitioning based on (generalized) linear mixed\nmodels (GLMMs) combining lmer()/glmer() from 'lme4' and\nlmtree()/glmtree() from 'partykit'. The fitting algorithm is\ndescribed in more detail in Fokkema, Smits, Zeileis, Hothorn &\nKelderman (2018; <DOI:10.3758/s13428-017-0971-x>). For\ndetecting and modeling subgroups in growth curves with GLMM\ntrees see Fokkema & Zeileis (2024;\n<DOI:10.3758/s13428-024-02389-1>).",
@@ -3342,7 +3312,7 @@
     "stars": 0
   },
   {
-    "id": 6308,
+    "id": 6302,
     "package_name": "RHRV",
     "title": "Heart Rate Variability Analysis of ECG Data",
     "description": "Allows users to import data files containing heartbeat\npositions in the most broadly used formats, to remove outliers\nor points with unacceptable physiological values present in the\ntime series, to plot HRV data, and to perform time domain,\nfrequency domain and nonlinear HRV analysis. See Garcia et al.\n(2017) <DOI:10.1007/978-3-319-65355-6>.",
@@ -3436,7 +3406,7 @@
     "stars": 0
   },
   {
-    "id": 12966,
+    "id": 12963,
     "package_name": "distrMod",
     "title": "Object Oriented Implementation of Probability Models",
     "description": "Implements S4 classes for probability models based on\npackages 'distr' and 'distrEx'.",
@@ -3620,7 +3590,7 @@
     "stars": 0
   },
   {
-    "id": 7708,
+    "id": 7702,
     "package_name": "Sleuth2",
     "title": "Data Sets from Ramsey and Schafer's \"Statistical Sleuth (2nd\nEd)\"",
     "description": "Data sets from Ramsey, F.L. and Schafer, D.W. (2002), \"The\nStatistical Sleuth: A Course in Methods of Data Analysis (2nd\ned)\", Duxbury.",
@@ -3635,7 +3605,7 @@
     "stars": 0
   },
   {
-    "id": 12965,
+    "id": 12962,
     "package_name": "distrEx",
     "title": "Extensions of Package 'distr'",
     "description": "Extends package 'distr' by functionals, distances, and\nconditional distributions.",
@@ -3709,7 +3679,7 @@
     "stars": 0
   },
   {
-    "id": 1389,
+    "id": 1388,
     "package_name": "ClassComparison",
     "title": "Classes and Methods for \"Class Comparison\" Problems on\nMicroarrays",
     "description": "Defines the classes used for \"class comparison\" problems\nin the OOMPA project (<http://oompa.r-forge.r-project.org/>).\nClass comparison includes tests for differential expression;\nsee Simon's book for details on typical problem types.",
@@ -3755,7 +3725,7 @@
     "stars": 0
   },
   {
-    "id": 27952,
+    "id": 27967,
     "package_name": "tscount",
     "title": "Analysis of Count Time Series",
     "description": "Likelihood-based methods for model fitting and assessment,\nprediction and intervention analysis of count time series\nfollowing generalized linear models are provided, see Liboschik\net al. (2017) <doi:10.18637/jss.v082.i05>. Models with the\nidentity and with the logarithmic link function are allowed.\nThe conditional distribution can be Poisson or Negative\nBinomial.",
@@ -3792,7 +3762,7 @@
     "stars": 0
   },
   {
-    "id": 8203,
+    "id": 8198,
     "package_name": "TailRank",
     "title": "The Tail-Rank Statistic",
     "description": "Implements the tail-rank statistic for selecting\nbiomarkers from a microarray data set, an efficient\nnonparametric test focused on the distributional tails. See\n<https://gitlab.com/krcoombes/coombeslab/-/blob/master/doc/papers/tolstoy-new.pdf>.",
@@ -3820,7 +3790,7 @@
     "stars": 0
   },
   {
-    "id": 3204,
+    "id": 3202,
     "package_name": "Gifi",
     "title": "Multivariate Analysis with Optimal Scaling",
     "description": "Implements various Gifi methods in a user-friendly way:\ncategorical principal component analysis (princals), multiple\ncorrespondence analysis (homals), monotone regression analysis\n(morals).",
@@ -3840,7 +3810,7 @@
     "stars": 0
   },
   {
-    "id": 25221,
+    "id": 25229,
     "package_name": "setRNG",
     "title": "Set (Normal) Random Number Generator and Seed",
     "description": "Provides utilities to help set and record the setting of\nthe seed and the uniform and normal generators used when a\nrandom experiment is run. The utilities can be used in other\nfunctions that do random experiments to simplify recording\nand/or setting all the necessary information for\nreproducibility. See the vignette and reference manual for\nexamples.",
@@ -3857,7 +3827,7 @@
     "stars": 0
   },
   {
-    "id": 14117,
+    "id": 14112,
     "package_name": "fAssets",
     "title": "Rmetrics - Analysing and Modelling Financial Assets",
     "description": "A collection of functions to manage, to investigate and to\nanalyze data sets of financial assets from different points of\nview.",
@@ -3956,7 +3926,7 @@
     "stars": 0
   },
   {
-    "id": 16127,
+    "id": 16126,
     "package_name": "grImport2",
     "title": "Importing 'SVG' Graphics",
     "description": "Functions for importing external vector images and drawing\nthem as part of 'R' plots.  This package is different from the\n'grImport' package because, where that package imports\n'PostScript' format images, this package imports 'SVG' format\nimages.  Furthermore, this package imports a specific subset of\n'SVG', so external images must be preprocessed using a package\nlike 'rsvg' to produce 'SVG' that this package can import.\n'SVG' features that are not supported by 'R' graphics, e.g.,\ngradient fills, can be imported and then exported via the\n'gridSVG' package.",
@@ -3983,7 +3953,7 @@
     "stars": 0
   },
   {
-    "id": 6096,
+    "id": 6090,
     "package_name": "R2MLwiN",
     "title": "Running 'MLwiN' from Within R",
     "description": "An R command interface to the 'MLwiN' multilevel modelling\nsoftware package.",
@@ -4017,7 +3987,7 @@
     "stars": 0
   },
   {
-    "id": 11913,
+    "id": 11909,
     "package_name": "cotram",
     "title": "Count Transformation Models",
     "description": "Count transformation models featuring parameters\ninterpretable as discrete hazard ratios, odds ratios,\nreverse-time discrete hazard ratios, or transformed\nexpectations. An appropriate data transformation for a count\noutcome and regression coefficients are simultaneously\nestimated by maximising the exact discrete log-likelihood using\nthe computational framework provided in package 'mlt',\ntechnical details are given in Siegfried & Hothorn (2020)\n<DOI:10.1111/2041-210X.13383>. The package also contains an\nexperimental implementation of multivariate count\ntransformation models with an application to multi-species\ndistribution models <DOI:10.48550/arXiv.2201.13095>.",
@@ -4078,7 +4048,7 @@
     "stars": 0
   },
   {
-    "id": 6447,
+    "id": 6441,
     "package_name": "ROI.plugin.glpk",
     "title": "'ROI' Plug-in 'GLPK'",
     "description": "Enhances the 'R' Optimization Infrastructure ('ROI')\npackage by registering the free 'GLPK' solver. It allows for\nsolving mixed integer linear programming ('MILP') problems as\nwell as all variants/combinations of 'LP', 'IP'.",
@@ -4091,7 +4061,53 @@
     "stars": 0
   },
   {
-    "id": 7801,
+    "id": 28892,
+    "package_name": "wordspace",
+    "title": "Distributional Semantic Models in R",
+    "description": "An interactive laboratory for research on distributional\nsemantic models ('DSM', see\n<https://en.wikipedia.org/wiki/Distributional_semantics> for\nmore information).",
+    "version": "0.2-9",
+    "maintainer": "Stephanie Evert <stephanie.evert@fau.de>",
+    "url": "http://wordspace.r-forge.r-project.org/",
+    "exports": [
+      ["as.distmat"],
+      ["as.dsm"],
+      ["check.dsm"],
+      ["colNorms"],
+      ["context.vectors"],
+      ["convert.lemma"],
+      ["dist.matrix"],
+      ["dsm"],
+      ["dsm.canonical.matrix"],
+      ["dsm.is.canonical"],
+      ["dsm.projection"],
+      ["dsm.score"],
+      ["eval.clustering"],
+      ["eval.multiple.choice"],
+      ["eval.similarity.correlation"],
+      ["match.split"],
+      ["nearest.neighbours"],
+      ["normalize.cols"],
+      ["normalize.rows"],
+      ["pair.distances"],
+      ["read.dsm.matrix"],
+      ["read.dsm.triplet"],
+      ["read.dsm.ucs"],
+      ["rowNorms"],
+      ["rsvd"],
+      ["scaleMargins"],
+      ["signcount"],
+      ["wordspace.openmp"],
+      ["write.dsm.matrix"]
+    ],
+    "topics": [
+      ["cpp"],
+      ["openmp"]
+    ],
+    "score": 5.4687,
+    "stars": 0
+  },
+  {
+    "id": 7796,
     "package_name": "SpatialExtremes",
     "title": "Modelling Spatial Extremes",
     "description": "Tools for the statistical modelling of spatial extremes\nusing max-stable processes, copula or Bayesian hierarchical\nmodels. More precisely, this package allows (conditional)\nsimulations from various parametric max-stable models, analysis\nof the extremal spatial dependence, the fitting of such\nprocesses using composite likelihoods or least square (simple\nmax-stable processes only), model checking and selection and\nprediction. Other approaches (although not completely in\nagreement with the extreme value theory) are available such as\nthe use of (spatial) copula and Bayesian hierarchical models\nassuming the so-called conditional assumptions. The latter\napproaches is handled through an (efficient) Gibbs sampler.\nSome key references: Davison et al. (2012)\n<doi:10.1214/11-STS376>, Padoan et al. (2010)\n<doi:10.1198/jasa.2009.tm08577>, Dombry et al. (2013)\n<doi:10.1093/biomet/ass067>.",
@@ -4194,7 +4210,7 @@
     "stars": 0
   },
   {
-    "id": 15312,
+    "id": 15309,
     "package_name": "genoPlotR",
     "title": "Plot Publication-Grade Gene and Genome Maps",
     "description": "Draws gene or genome maps and comparisons between these,\nin a publication-grade manner. Starting from simple, common\nfiles, it will draw postscript or PDF files that can be sent as\nsuch to journals.",
@@ -4243,7 +4259,7 @@
     "stars": 0
   },
   {
-    "id": 28357,
+    "id": 28375,
     "package_name": "variables",
     "title": "Variable Descriptions",
     "description": "Abstract descriptions of (yet) unobserved variables.",
@@ -4268,53 +4284,7 @@
     "stars": 0
   },
   {
-    "id": 28872,
-    "package_name": "wordspace",
-    "title": "Distributional Semantic Models in R",
-    "description": "An interactive laboratory for research on distributional\nsemantic models ('DSM', see\n<https://en.wikipedia.org/wiki/Distributional_semantics> for\nmore information).",
-    "version": "0.2-9",
-    "maintainer": "Stephanie Evert <stephanie.evert@fau.de>",
-    "url": "http://wordspace.r-forge.r-project.org/",
-    "exports": [
-      ["as.distmat"],
-      ["as.dsm"],
-      ["check.dsm"],
-      ["colNorms"],
-      ["context.vectors"],
-      ["convert.lemma"],
-      ["dist.matrix"],
-      ["dsm"],
-      ["dsm.canonical.matrix"],
-      ["dsm.is.canonical"],
-      ["dsm.projection"],
-      ["dsm.score"],
-      ["eval.clustering"],
-      ["eval.multiple.choice"],
-      ["eval.similarity.correlation"],
-      ["match.split"],
-      ["nearest.neighbours"],
-      ["normalize.cols"],
-      ["normalize.rows"],
-      ["pair.distances"],
-      ["read.dsm.matrix"],
-      ["read.dsm.triplet"],
-      ["read.dsm.ucs"],
-      ["rowNorms"],
-      ["rsvd"],
-      ["scaleMargins"],
-      ["signcount"],
-      ["wordspace.openmp"],
-      ["write.dsm.matrix"]
-    ],
-    "topics": [
-      ["cpp"],
-      ["openmp"]
-    ],
-    "score": 5.4176,
-    "stars": 0
-  },
-  {
-    "id": 9466,
+    "id": 9461,
     "package_name": "arrayhelpers",
     "title": "Convenience Functions for Arrays",
     "description": "Some convenient functions to work with arrays.",
@@ -4367,7 +4337,7 @@
     "stars": 0
   },
   {
-    "id": 22829,
+    "id": 22834,
     "package_name": "qualV",
     "title": "Qualitative Validation Methods",
     "description": "Qualitative methods for the validation of dynamic models.\nIt contains (i) an orthogonal set of deviance measures for\nabsolute, relative and ordinal scale and (ii) approaches\naccounting for time shifts. The first approach transforms time\nto take time delays and speed differences into account. The\nsecond divides the time series into interval units according to\ntheir main features and finds the longest common subsequence\n(LCS) using a dynamic programming algorithm.",
@@ -4426,7 +4396,7 @@
     "stars": 1
   },
   {
-    "id": 14139,
+    "id": 14134,
     "package_name": "fRegression",
     "title": "Rmetrics - Regression Based Decision and Prediction",
     "description": "A collection of functions for linear and non-linear\nregression modelling. It implements a wrapper for several\nregression models available in the base and contributed\npackages of R.",
@@ -4463,7 +4433,7 @@
     "stars": 1
   },
   {
-    "id": 1860,
+    "id": 1859,
     "package_name": "DPQ",
     "title": "Density, Probability, Quantile ('DPQ') Computations",
     "description": "Computations for approximations and alternatives for the\n'DPQ' (Density (pdf), Probability (cdf) and Quantile) functions\nfor probability distributions in R. Primary focus is on\n(central and non-central) beta, gamma and related distributions\nsuch as the chi-squared, F, and t. -- For several distribution\nfunctions, provide functions implementing formulas from\nJohnson, Kotz, and Kemp (1992) <doi:10.1002/bimj.4710360207>\nand Johnson, Kotz, and Balakrishnan (1995) for discrete or\ncontinuous distributions respectively. This is for the use of\nresearchers in these numerical approximation implementations,\nnotably for my own use in order to improve standard R pbeta(),\nqgamma(), ..., etc: {'\"dpq\"'-functions}.",
@@ -4749,7 +4719,7 @@
     "stars": 0
   },
   {
-    "id": 6632,
+    "id": 6625,
     "package_name": "RandVar",
     "title": "Implementation of Random Variables",
     "description": "Implements random variables by means of S4 classes and\nmethods.",
@@ -4790,7 +4760,7 @@
     "stars": 0
   },
   {
-    "id": 7085,
+    "id": 7078,
     "package_name": "Rsymphony",
     "title": "SYMPHONY in R",
     "description": "An R interface to the SYMPHONY solver for mixed-integer\nlinear programs.",
@@ -4807,7 +4777,7 @@
     "stars": 0
   },
   {
-    "id": 15419,
+    "id": 15416,
     "package_name": "geostatsp",
     "title": "Geostatistical Modelling with Likelihood and Bayes",
     "description": "Geostatistical modelling facilities using 'SpatRaster' and\n'SpatVector' objects are provided. Non-Gaussian models are fit\nusing 'INLA', and Gaussian geostatistical models use Maximum\nLikelihood Estimation.  For details see Brown (2015)\n<doi:10.18637/jss.v063.i12>. The 'RandomFields' package is\navailable at\n<https://web.archive.org/web/20250719184025/https://www.wim.uni-mannheim.de/schlather/publications/software>\nand <https://github.com/cran/RandomFields>.",
@@ -4853,7 +4823,7 @@
     "stars": 0
   },
   {
-    "id": 8546,
+    "id": 8540,
     "package_name": "VarSelLCM",
     "title": "Variable Selection for Model-Based Clustering of Mixed-Type Data\nSet with Missing Values",
     "description": "Full model selection (detection of the relevant features\nand estimation of the number of clusters) for model-based\nclustering (see reference here\n<doi:10.1007/s11222-016-9670-1>). Data to analyze can be\ncontinuous, categorical, integer or mixed. Moreover, missing\nvalues can occur and do not necessitate any pre-processing.\nShiny application permits an easy interpretation of the\nresults.",
@@ -4886,7 +4856,7 @@
     "stars": 0
   },
   {
-    "id": 5901,
+    "id": 5895,
     "package_name": "PreProcess",
     "title": "Basic Functions for Pre-Processing Microarrays",
     "description": "Provides classes to pre-process microarray gene expression\ndata as part of the OOMPA collection of packages described at\n<http://oompa.r-forge.r-project.org/>.",
@@ -4935,7 +4905,7 @@
     "stars": 0
   },
   {
-    "id": 2972,
+    "id": 2971,
     "package_name": "GNE",
     "title": "Computation of Generalized Nash Equilibria",
     "description": "Compute standard and generalized Nash Equilibria of\nnon-cooperative games. Optimization methods available are\nnonsmooth reformulation, fixed-point formulation, minimization\nproblem and constrained-equation reformulation. See e.g. Kanzow\nand Facchinei (2010), <doi:10.1007/s10479-009-0653-x>.",
@@ -5000,7 +4970,7 @@
     "stars": 1
   },
   {
-    "id": 24157,
+    "id": 24163,
     "package_name": "robustX",
     "title": "'eXtra' / 'eXperimental' Functionality for Robust Statistics",
     "description": "Robustness -- 'eXperimental', 'eXtraneous', or\n'eXtraordinary' Functionality for Robust Statistics.  Hence\nmethods which are not well established, often related to\nmethods in package 'robustbase'.  Amazingly, 'BACON()',\noriginally by Billor, Hadi, and Velleman (2000)\n<doi:10.1016/S0167-9473(99)00101-2> has become established in\nplaces.  The \"barrow wheel\" `rbwheel()` is from Stahel and\nMächler (2009) <doi:10.1111/j.1467-9868.2009.00706.x>.",
@@ -5024,7 +4994,7 @@
     "stars": 0
   },
   {
-    "id": 9087,
+    "id": 9080,
     "package_name": "agrmt",
     "title": "Calculate Concentration and Dispersion in Ordered Rating Scales",
     "description": "Calculates concentration and dispersion in ordered rating\nscales. It implements various measures of concentration and\ndispersion to describe what researchers variably call\nagreement, concentration, consensus, dispersion, or\npolarization among respondents in ordered data. It also\nimplements other related measures to classify distributions. In\naddition to a generic city-block based concentration measure\nand a generic dispersion measure, the package implements\nvarious measures, including van der Eijk's (2001) <DOI:\n10.1023/A:1010374114305> measure of agreement A, measures of\nconcentration by Leik, Tatsle and Wierman, Blair and Lacy,\nKvalseth, Berry and Mielke, Reardon, and Garcia-Montalvo and\nReynal-Querol. Furthermore, the package provides an\nimplementation of Galtungs AJUS-system to classify\ndistributions, as well as a function to identify the position\nof multiple modes.",
@@ -5072,11 +5042,11 @@
       ["var.variance"]
     ],
     "topics": [],
-    "score": 4.7782,
+    "score": 4.7202,
     "stars": 0
   },
   {
-    "id": 6996,
+    "id": 6989,
     "package_name": "RobAStBase",
     "title": "Robust Asymptotic Statistics",
     "description": "Base S4-classes and functions for robust asymptotic\nstatistics.",
@@ -5204,7 +5174,7 @@
     "stars": 0
   },
   {
-    "id": 11845,
+    "id": 11841,
     "package_name": "cordillera",
     "title": "Calculation of the OPTICS Cordillera",
     "description": "Functions for calculating the OPTICS Cordillera. The\nOPTICS Cordillera measures the amount of 'clusteredness' in a\nnumeric data matrix within a distance-density based framework\nfor a given minimum number of points comprising a cluster, as\ndescribed in Rusch, Hornik, Mair (2018)\n<doi:10.1080/10618600.2017.1349664>. We provide an R native\nversion with methods for printing, summarizing, and plotting\nthe result.",
@@ -5219,7 +5189,7 @@
     "stars": 1
   },
   {
-    "id": 6414,
+    "id": 6408,
     "package_name": "RNetLogo",
     "title": "Provides an Interface to the Agent-Based Modelling Platform\n'NetLogo'",
     "description": "Interface to use and access Wilensky's 'NetLogo' (Wilensky\n1999) from R using either headless (no GUI) or interactive GUI\nmode. Provides functions to load models, execute commands, and\nget values from reporters. Mostly analogous to the 'NetLogo'\n'Mathematica' Link\n<https://github.com/NetLogo/Mathematica-Link>.",
@@ -5252,7 +5222,59 @@
     "stars": 0
   },
   {
-    "id": 26599,
+    "id": 27313,
+    "package_name": "tframe",
+    "title": "Time Frame Coding Kernel",
+    "description": "A kernel of functions for programming time series methods\nin a way that is relatively independently of the representation\nof time. Also provides plotting, time windowing, and some other\nutility functions which are specifically intended for time\nseries. See the Guide distributed as a vignette, or\n'?tframe.Intro' for more details. (User utilities are in\npackage 'tfplot'.)",
+    "version": "2019.6-1",
+    "maintainer": "Paul Gilbert <pgilbert.ttv9z@ncf.ca>",
+    "url": "http://tsanalysis.r-forge.r-project.org/",
+    "exports": [
+      ["as.tframe"],
+      ["checktframeConsistent"],
+      ["classed"],
+      ["earliestEnd"],
+      ["earliestEndIndex"],
+      ["earliestStart"],
+      ["earliestStartIndex"],
+      ["is.tframe"],
+      ["is.tframed"],
+      ["latestEnd"],
+      ["latestEndIndex"],
+      ["latestStart"],
+      ["latestStartIndex"],
+      ["nseries"],
+      ["selectSeries"],
+      ["seqN"],
+      ["seriesNames"],
+      ["seriesNames<-"],
+      ["splice"],
+      ["tbind"],
+      ["testEqual"],
+      ["testEqualtframes"],
+      ["tfend"],
+      ["tfExpand"],
+      ["tffrequency"],
+      ["tfL"],
+      ["tfprint"],
+      ["tframe"],
+      ["tframe<-"],
+      ["tframed"],
+      ["tfSet"],
+      ["tfspan"],
+      ["tfstart"],
+      ["tftime"],
+      ["tfTruncate"],
+      ["tfwindow"],
+      ["Tobs"],
+      ["trimNA"]
+    ],
+    "topics": [],
+    "score": 4.3222,
+    "stars": 0
+  },
+  {
+    "id": 26611,
     "package_name": "stops",
     "title": "Structure Optimized Proximity Scaling",
     "description": "Methods that use flexible variants of multidimensional\nscaling (MDS) which incorporate parametric nonlinear distance\ntransformations and trade-off the goodness-of-fit fit with\nstructure considerations to find optimal hyperparameters, also\nknown as structure optimized proximity scaling (STOPS) (Rusch,\nMair & Hornik, 2023,<doi:10.1007/s11222-022-10197-w>). The\npackage contains various functions, wrappers, methods and\nclasses for fitting, plotting and displaying different 1-way\nMDS models with ratio, interval, ordinal optimal scaling in a\nSTOPS framework. These cover essentially the functionality of\nthe package smacofx, including Torgerson (classical) scaling\nwith power transformations of dissimilarities, SMACOF MDS with\npowers of dissimilarities, Sammon mapping with powers of\ndissimilarities, elastic scaling with powers of\ndissimilarities, spherical SMACOF with powers of\ndissimilarities, (ALSCAL) s-stress MDS with powers of\ndissimilarities, r-stress MDS, MDS with powers of\ndissimilarities and configuration distances, elastic scaling\npowers of dissimilarities and configuration distances, Sammon\nmapping powers of dissimilarities and configuration distances,\npower stress MDS (POST-MDS), approximate power stress, Box-Cox\nMDS, local MDS, Isomap, curvilinear component analysis (CLCA),\ncurvilinear distance analysis (CLDA) and sparsified (power)\nmultidimensional scaling and (power) multidimensional distance\nanalysis (experimental models from smacofx influenced by CLCA).\nAll of these models can also be fit by optimizing over\nhyperparameters based on goodness-of-fit fit only (i.e., no\nstructure considerations). The package further contains\nfunctions for optimization, specifically the adaptive\nLuus-Jaakola algorithm and a wrapper for Bayesian optimization\nwith treed Gaussian process with jumps to linear models, and\nfunctions for various c-structuredness indices. Hyperparameter\noptimization can be done with a number of techniques but we\nrecommend either Bayesian optimization or particle swarm. For\nusing \"Kriging\", users need to install a version of the\narchived 'DiceOptim' R package.",
@@ -5316,7 +5338,7 @@
     "stars": 1
   },
   {
-    "id": 8301,
+    "id": 8296,
     "package_name": "TopKLists",
     "title": "Inference, Aggregation and Visualization for Top-K Ranked Lists",
     "description": "For multiple ranked input lists (full or partial)\nrepresenting the same set of N objects, the package TopKLists\noffers (1) statistical inference on the lengths of informative\ntop-k lists, (2) stochastic aggregation of full or partial\nlists, and (3) graphical tools for the statistical exploration\nof input lists, and for the visualization of aggregation\nresults.",
@@ -5354,7 +5376,7 @@
     "stars": 0
   },
   {
-    "id": 27918,
+    "id": 27933,
     "package_name": "trtf",
     "title": "Transformation Trees and Forests",
     "description": "Recursive partytioning of transformation models with\ncorresponding random forest for conditional transformation\nmodels as described in 'Transformation Forests' (Hothorn and\nZeileis, 2021, <doi:10.1080/10618600.2021.1872581>) and\n'Top-Down Transformation Choice' (Hothorn, 2018,\n<DOI:10.1177/1471082X17748081>).",
@@ -5370,7 +5392,7 @@
     "stars": 0
   },
   {
-    "id": 5162,
+    "id": 5156,
     "package_name": "NormalLaplace",
     "title": "The Normal Laplace Distribution",
     "description": "Functions for the normal Laplace distribution.  Currently,\nit provides limited functionality.  Density, distribution and\nquantile functions, random number generation, and moments are\nprovided.",
@@ -5405,7 +5427,7 @@
     "stars": 1
   },
   {
-    "id": 1491,
+    "id": 1490,
     "package_name": "CommonJavaJars",
     "title": "Useful libraries for building a Java based GUI under R",
     "description": "Useful libraries for building a Java based GUI under R",
@@ -5421,7 +5443,7 @@
     "stars": 0
   },
   {
-    "id": 14915,
+    "id": 14911,
     "package_name": "frontier",
     "title": "Stochastic Frontier Analysis",
     "description": "Maximum Likelihood Estimation of Stochastic Frontier\nProduction and Cost Functions. Two specifications are\navailable: the error components specification with time-varying\nefficiencies (Battese and Coelli, 1992,\n<doi:10.1007/BF00158774>) and a model specification in which\nthe firm effects are directly influenced by a number of\nvariables (Battese and Coelli, 1995, <doi:10.1007/BF01205442>).",
@@ -5446,7 +5468,7 @@
     "stars": 0
   },
   {
-    "id": 21945,
+    "id": 21949,
     "package_name": "plgraphics",
     "title": "User Oriented Plotting Functions",
     "description": "Plots with high flexibility and easy handling, including\ninformative regression diagnostics for many models.",
@@ -5575,7 +5597,7 @@
     "stars": 0
   },
   {
-    "id": 2562,
+    "id": 2561,
     "package_name": "FFD",
     "title": "Freedom from Disease",
     "description": "Functions, S4 classes/methods and a graphical user\ninterface (GUI) to design surveys to substantiate freedom from\ndisease using a modified hypergeometric function (see Cameron\nand Baldock, 1997, <doi:10.1016/s0167-5877(97)00081-0>). Herd\nsensitivities are computed according to sampling strategies\n\"individual sampling\" or \"limited sampling\" (see M. Ziller, T.\nSelhorst, J. Teuffert, M. Kramer and H. Schlueter, 2002,\n<doi:10.1016/S0167-5877(01)00245-8>). Methods to compute the\na-posteriori alpha-error are implemented. Risk-based targeted\nsampling is supported.",
@@ -5609,6 +5631,45 @@
     "stars": 0
   },
   {
+    "id": 6994,
+    "package_name": "RobLox",
+    "title": "Optimally Robust Influence Curves and Estimators for Location\nand Scale",
+    "description": "Functions for the determination of optimally robust\ninfluence curves and estimators in case of normal location\nand/or scale (see Chapter 8 in Kohl (2005)\n<https://epub.uni-bayreuth.de/839/2/DissMKohl.pdf>).",
+    "version": "1.2.3",
+    "maintainer": "Matthias Kohl <Matthias.Kohl@stamats.de>",
+    "url": "http://robast.r-forge.r-project.org/",
+    "exports": [
+      ["colRoblox"],
+      ["finiteSampleCorrection"],
+      ["rlOptIC"],
+      ["rlsOptIC.AL"],
+      ["rlsOptIC.An1"],
+      ["rlsOptIC.An2"],
+      ["rlsOptIC.AnMad"],
+      ["rlsOptIC.BM"],
+      ["rlsOptIC.Ha3"],
+      ["rlsOptIC.Ha4"],
+      ["rlsOptIC.HaMad"],
+      ["rlsOptIC.Hu1"],
+      ["rlsOptIC.Hu2"],
+      ["rlsOptIC.Hu2a"],
+      ["rlsOptIC.Hu3"],
+      ["rlsOptIC.HuMad"],
+      ["rlsOptIC.M"],
+      ["rlsOptIC.MM2"],
+      ["rlsOptIC.Tu1"],
+      ["rlsOptIC.Tu2"],
+      ["rlsOptIC.TuMad"],
+      ["roblox"],
+      ["rowRoblox"],
+      ["rsOptIC"],
+      ["showdown"]
+    ],
+    "topics": [],
+    "score": 3.8493,
+    "stars": 0
+  },
+  {
     "id": 20079,
     "package_name": "mvProbit",
     "title": "Multivariate Probit Models",
@@ -5627,7 +5688,7 @@
     "stars": 0
   },
   {
-    "id": 27786,
+    "id": 27801,
     "package_name": "tramME",
     "title": "Transformation Models with Mixed Effects",
     "description": "Likelihood-based estimation of mixed-effects\ntransformation models using the Template Model Builder ('TMB',\nKristensen et al., 2016) <doi:10.18637/jss.v070.i05>. The\ntechnical details of transformation models are given in Hothorn\net al. (2018) <doi:10.1111/sjos.12291>. Likelihood\ncontributions of exact, randomly censored (left, right,\ninterval) and truncated observations are supported. The random\neffects are assumed to be normally distributed on the scale of\nthe transformation function, the marginal likelihood is\nevaluated using the Laplace approximation, and the gradients\nare calculated with automatic differentiation (Tamasi &\nHothorn, 2021) <doi:10.32614/RJ-2021-075>. Penalized smooth\nshift terms can be defined using 'mgcv'.",
@@ -5664,46 +5725,7 @@
     "stars": 0
   },
   {
-    "id": 7001,
-    "package_name": "RobLox",
-    "title": "Optimally Robust Influence Curves and Estimators for Location\nand Scale",
-    "description": "Functions for the determination of optimally robust\ninfluence curves and estimators in case of normal location\nand/or scale (see Chapter 8 in Kohl (2005)\n<https://epub.uni-bayreuth.de/839/2/DissMKohl.pdf>).",
-    "version": "1.2.3",
-    "maintainer": "Matthias Kohl <Matthias.Kohl@stamats.de>",
-    "url": "http://robast.r-forge.r-project.org/",
-    "exports": [
-      ["colRoblox"],
-      ["finiteSampleCorrection"],
-      ["rlOptIC"],
-      ["rlsOptIC.AL"],
-      ["rlsOptIC.An1"],
-      ["rlsOptIC.An2"],
-      ["rlsOptIC.AnMad"],
-      ["rlsOptIC.BM"],
-      ["rlsOptIC.Ha3"],
-      ["rlsOptIC.Ha4"],
-      ["rlsOptIC.HaMad"],
-      ["rlsOptIC.Hu1"],
-      ["rlsOptIC.Hu2"],
-      ["rlsOptIC.Hu2a"],
-      ["rlsOptIC.Hu3"],
-      ["rlsOptIC.HuMad"],
-      ["rlsOptIC.M"],
-      ["rlsOptIC.MM2"],
-      ["rlsOptIC.Tu1"],
-      ["rlsOptIC.Tu2"],
-      ["rlsOptIC.TuMad"],
-      ["roblox"],
-      ["rowRoblox"],
-      ["rsOptIC"],
-      ["showdown"]
-    ],
-    "topics": [],
-    "score": 3.7897,
-    "stars": 0
-  },
-  {
-    "id": 6459,
+    "id": 6453,
     "package_name": "ROI.plugin.symphony",
     "title": "'SYMPHONY' Plug-in for the 'R' Optimization Interface",
     "description": "Enhances the R Optimization Infrastructure ('ROI') package\nby registering the 'SYMPHONY' open-source solver from the\nCOIN-OR suite. It allows for solving mixed integer linear\nprogramming (MILP) problems as well as all\nvariants/combinations of LP, IP.",
@@ -5716,7 +5738,7 @@
     "stars": 0
   },
   {
-    "id": 12036,
+    "id": 12032,
     "package_name": "cranlike",
     "title": "Tools for 'CRAN'-Like Repositories",
     "description": "A set of functions to manage 'CRAN'-like repositories\nefficiently.",
@@ -5738,7 +5760,7 @@
     "stars": 26
   },
   {
-    "id": 12968,
+    "id": 12965,
     "package_name": "distrSim",
     "title": "Simulation Classes Based on Package 'distr'",
     "description": "S4-classes for setting up a coherent framework for\nsimulation within the distr family of packages.",
@@ -5796,7 +5818,7 @@
     "stars": 0
   },
   {
-    "id": 12963,
+    "id": 12960,
     "package_name": "distrDoc",
     "title": "Documentation for 'distr' Family of R Packages",
     "description": "Provides documentation in form of a common vignette to\npackages 'distr', 'distrEx', 'distrMod', 'distrSim',\n'distrTEst', 'distrTeach', and 'distrEllipse'.",
@@ -5838,7 +5860,7 @@
     "stars": 0
   },
   {
-    "id": 25764,
+    "id": 25773,
     "package_name": "smacofx",
     "title": "Flexible Multidimensional Scaling and 'smacof' Extensions",
     "description": "Flexible multidimensional scaling (MDS) methods and\nextensions to the package 'smacof' as described in Rusch, De\nLeeuw, Mair & Hornik (2026) <doi:10.18637/jss.v117.i07>. This\npackage contains various functions, wrappers, methods and\nclasses for fitting, plotting and displaying a large number of\ndifferent flexible MDS models. These are: Torgerson scaling\n(Torgerson, 1958, ISBN:978-0471879459) with powers, Sammon\nmapping (Sammon, 1969, <doi:10.1109/T-C.1969.222678>) with\nratio and interval optimal scaling, Multiscale MDS (Ramsay,\n1977, <doi:10.1007/BF02294052>) with ratio and interval optimal\nscaling, s-stress MDS (ALSCAL; Takane, Young & De Leeuw, 1977,\n<doi:10.1007/BF02293745>) with ratio and interval optimal\nscaling, elastic scaling (McGee, 1966,\n<doi:10.1111/j.2044-8317.1966.tb00367.x>) with ratio and\ninterval optimal scaling, r-stress MDS (De Leeuw, Groenen &\nMair, 2016, <https://rpubs.com/deleeuw/142619>) with ratio,\ninterval, splines and nonmetric optimal scaling, power-stress\nMDS (POST-MDS; Buja & Swayne, 2002\n<doi:10.1007/s00357-001-0031-0>) with ratio and interval\noptimal scaling, restricted power-stress (Rusch, Mair & Hornik,\n2021, <doi:10.1080/10618600.2020.1869027>) with ratio and\ninterval optimal scaling, approximate power-stress with ratio\noptimal scaling (Rusch, Mair & Hornik, 2021,\n<doi:10.1080/10618600.2020.1869027>), Box-Cox MDS (Chen & Buja,\n2013, <https://jmlr.org/papers/v14/chen13a.html>), local MDS\n(Chen & Buja, 2009, <doi:10.1198/jasa.2009.0111>), curvilinear\ncomponent analysis (Demartines & Herault, 1997,\n<doi:10.1109/72.554199>), curvilinear distance analysis (Lee,\nLendasse & Verleysen, 2004,\n<doi:10.1016/j.neucom.2004.01.007>), nonlinear MDS with optimal\ndissimilarity powers functions (De Leeuw, 2024,\n<https://github.com/deleeuw/smacofManual/blob/main/smacofPO(power)/smacofPO.pdf>),\nsparsified (power) MDS and sparsified multidimensional (power)\ndistance analysis aka extended curvilinear (power) component\nanalysis and extended curvilinear (power) distance analysis\n(Rusch, 2025, <doi:10.1002/sta4.70086>). Some functions are\nsuitably flexible to allow any other sensible combination of\nexplicit power transformations for weights, distances and input\nproximities with implicit ratio, interval, splines or nonmetric\noptimal scaling of the input proximities. Most functions use a\nMajorization-Minimization algorithm. Currently the methods are\nonly available for one-mode two-way data (symmetric\ndissimilarity matrices).",
@@ -5919,7 +5941,7 @@
     "stars": 1
   },
   {
-    "id": 2326,
+    "id": 2325,
     "package_name": "Eagle",
     "title": "Multiple Locus Association Mapping on a Genome-Wide Scale",
     "description": "An implementation of multiple-locus association mapping on\na genome-wide scale. 'Eagle' can handle inbred or outbred study\npopulations, populations of arbitrary unknown complexity, and\ndata larger than the memory capacity of the computer. Since\n'Eagle' is based on linear mixed models, it is best suited to\nthe analysis of data on continuous traits. However, it can\ntolerate non-normal data. 'Eagle' reports, as its findings, the\nbest set of snp in strongest association with a trait. To\nperform an analysis, run 'OpenGUI()'. This opens a web browser\nto the menu-driven user interface for the input of data, and\nfor performing genome-wide analysis.",
@@ -5942,59 +5964,7 @@
     "stars": 0
   },
   {
-    "id": 27297,
-    "package_name": "tframe",
-    "title": "Time Frame Coding Kernel",
-    "description": "A kernel of functions for programming time series methods\nin a way that is relatively independently of the representation\nof time. Also provides plotting, time windowing, and some other\nutility functions which are specifically intended for time\nseries. See the Guide distributed as a vignette, or\n'?tframe.Intro' for more details. (User utilities are in\npackage 'tfplot'.)",
-    "version": "2019.6-1",
-    "maintainer": "Paul Gilbert <pgilbert.ttv9z@ncf.ca>",
-    "url": "http://tsanalysis.r-forge.r-project.org/",
-    "exports": [
-      ["as.tframe"],
-      ["checktframeConsistent"],
-      ["classed"],
-      ["earliestEnd"],
-      ["earliestEndIndex"],
-      ["earliestStart"],
-      ["earliestStartIndex"],
-      ["is.tframe"],
-      ["is.tframed"],
-      ["latestEnd"],
-      ["latestEndIndex"],
-      ["latestStart"],
-      ["latestStartIndex"],
-      ["nseries"],
-      ["selectSeries"],
-      ["seqN"],
-      ["seriesNames"],
-      ["seriesNames<-"],
-      ["splice"],
-      ["tbind"],
-      ["testEqual"],
-      ["testEqualtframes"],
-      ["tfend"],
-      ["tfExpand"],
-      ["tffrequency"],
-      ["tfL"],
-      ["tfprint"],
-      ["tframe"],
-      ["tframe<-"],
-      ["tframed"],
-      ["tfSet"],
-      ["tfspan"],
-      ["tfstart"],
-      ["tftime"],
-      ["tfTruncate"],
-      ["tfwindow"],
-      ["Tobs"],
-      ["trimNA"]
-    ],
-    "topics": [],
-    "score": 3.4771,
-    "stars": 0
-  },
-  {
-    "id": 12964,
+    "id": 12961,
     "package_name": "distrEllipse",
     "title": "S4 Classes for Elliptically Contoured Distributions",
     "description": "Distribution (S4-)classes for elliptically contoured\ndistributions (based on package 'distr').",
@@ -6162,7 +6132,7 @@
     "stars": 0
   },
   {
-    "id": 10754,
+    "id": 10752,
     "package_name": "cardidates",
     "title": "Identification of Cardinal Dates in Ecological Time Series",
     "description": "Identification of cardinal dates (begin, time of maximum,\nend of mass developments) in ecological time series using\nfitted Weibull functions.",
@@ -6187,7 +6157,7 @@
     "stars": 0
   },
   {
-    "id": 6473,
+    "id": 6467,
     "package_name": "ROptEst",
     "title": "Optimally Robust Estimation",
     "description": "R infrastructure for optimally robust estimation in\ngeneral smoothly parameterized models using S4 classes and\nmethods as described Kohl, M., Ruckdeschel, P., and Rieder, H.\n(2010), <doi:10.1007/s10260-010-0133-0>, and in Rieder, H.,\nKohl, M., and Ruckdeschel, P. (2008),\n<doi:10.1007/s10260-007-0047-7>.",
@@ -6265,7 +6235,7 @@
     "stars": 0
   },
   {
-    "id": 25665,
+    "id": 25673,
     "package_name": "sirad",
     "title": "Functions for Calculating Daily Solar Radiation and\nEvapotranspiration",
     "description": "Calculating daily global solar radiation at horizontal\nsurface using several well-known models (i.e.\nAngstrom-Prescott, Supit-Van Kappel, Hargreaves, Bristow and\nCampbell, and Mahmood-Hubbard), and model calibration based on\nground-truth data, and (3) model auto-calibration. The FAO\nPenmann-Monteith equation to calculate evapotranspiration is\nalso included.",
@@ -6304,7 +6274,7 @@
     "stars": 0
   },
   {
-    "id": 6998,
+    "id": 6991,
     "package_name": "RobExtremes",
     "title": "Optimally Robust Estimation for Extreme Value Distributions",
     "description": "Optimally robust estimation for extreme value\ndistributions using S4 classes and methods (based on packages\n'distr', 'distrEx', 'distrMod', 'RobAStBase', and 'ROptEst');\nthe underlying theoretic results can be found in Ruckdeschel\nand Horbenko, (2013 and 2012),\n\\doi{10.1080/02331888.2011.628022} and\n\\doi{10.1007/s00184-011-0366-4}.",
@@ -6391,7 +6361,7 @@
     "stars": 0
   },
   {
-    "id": 6030,
+    "id": 6024,
     "package_name": "QSARdata",
     "title": "Quantitative Structure Activity Relationship (QSAR) Data Sets",
     "description": "Molecular descriptors and outcomes for several public\ndomain data sets",
@@ -6404,7 +6374,7 @@
     "stars": 0
   },
   {
-    "id": 11829,
+    "id": 11825,
     "package_name": "copulaData",
     "title": "Data Sets for Copula Modeling",
     "description": "Data sets used for copula modeling in addition to those in\nthe R package 'copula'.  These include a random subsample from\nthe US National Education Longitudinal Study (NELS) of 1988 and\nnursing home data from Wisconsin.",
@@ -6417,7 +6387,7 @@
     "stars": 0
   },
   {
-    "id": 6997,
+    "id": 6990,
     "package_name": "RobAStRDA",
     "title": "Interpolation Grids for Packages of the 'RobASt' - Family of\nPackages",
     "description": "Includes 'sysdata.rda' file for packages of the 'RobASt' -\nfamily of packages; is currently used by package 'RobExtremes'\nonly.",
@@ -6430,7 +6400,7 @@
     "stars": 0
   },
   {
-    "id": 9509,
+    "id": 9504,
     "package_name": "aspect",
     "title": "A General Framework for Multivariate Analysis with Optimal\nScaling",
     "description": "Contains various functions for optimal scaling. One\nfunction performs optimal scaling by maximizing an aspect (i.e.\na target function such as the sum of eigenvalues, sum of\nsquared correlations, squared multiple correlations, etc.) of\nthe corresponding correlation matrix. Another function performs\nimplements the LINEALS approach for optimal scaling by\nminimization of an aspect based on pairwise correlations and\ncorrelation ratios. The resulting correlation matrix and\ncategory scores can be used for further multivariate methods\nsuch as structural equation models.",
@@ -6446,7 +6416,7 @@
     "stars": 0
   },
   {
-    "id": 12969,
+    "id": 12966,
     "package_name": "distrTEst",
     "title": "Estimation and Testing Classes Based on Package 'distr'",
     "description": "Evaluation (S4-)classes based on package distr for\nevaluating procedures (estimators/tests) at data/simulation in\na unified way.",
@@ -6477,7 +6447,7 @@
     "stars": 0
   },
   {
-    "id": 12970,
+    "id": 12967,
     "package_name": "distrTeach",
     "title": "Extensions of Package 'distr' for Teaching\nStochastics/Statistics in Secondary School",
     "description": "Provides flexible examples of LLN and CLT for teaching\npurposes in secondary school.",
@@ -6495,7 +6465,7 @@
     "stars": 0
   },
   {
-    "id": 1862,
+    "id": 1861,
     "package_name": "DPQmpfr",
     "title": "DPQ (Density, Probability, Quantile) Distribution Computations\nusing MPFR",
     "description": "An extension to the 'DPQ' package with computations for\n'DPQ' (Density (pdf), Probability (cdf) and Quantile)\nfunctions, where the functions here partly use the 'Rmpfr'\npackage and hence the underlying 'MPFR' and 'GMP' C libraries.",
@@ -6551,7 +6521,7 @@
     "stars": 0
   },
   {
-    "id": 22006,
+    "id": 22011,
     "package_name": "plugdensity",
     "title": "Plug-in Kernel Density Estimation",
     "description": "Kernel density estimation with global bandwidth selection\nvia \"plug-in\".",
@@ -6564,24 +6534,6 @@
     ],
     "topics": [],
     "score": 2.9031,
-    "stars": 0
-  },
-  {
-    "id": 16212,
-    "package_name": "gridGraphviz",
-    "title": "Drawing Graphs with 'grid'",
-    "description": "Functions for drawing node-and-edge graphs that have been\nlaid out by 'graphviz'.  This provides an alternative rendering\nto that provided by the 'Rgraphviz' package, with two main\nadvantages: the rendering provided by 'gridGraphviz' should be\nmore similar to what 'graphviz' itself would draw; and\nrendering with 'grid' allows for post-hoc customisations using\nthe named viewports and grobs that 'gridGraphviz' produces.",
-    "version": "0.3-2",
-    "maintainer": "Paul Murrell <p.murrell@auckland.ac.nz>",
-    "url": "https://r-forge.r-project.org/projects/gridgraph/",
-    "exports": [
-      ["agopenTrue"],
-      ["graphHeight"],
-      ["graphWidth"],
-      ["grid.graph"]
-    ],
-    "topics": [],
-    "score": 2.7782,
     "stars": 0
   },
   {
@@ -6609,11 +6561,29 @@
       ["VIF"]
     ],
     "topics": [],
-    "score": 2.7559,
+    "score": 2.8195,
     "stars": 0
   },
   {
-    "id": 9248,
+    "id": 16211,
+    "package_name": "gridGraphviz",
+    "title": "Drawing Graphs with 'grid'",
+    "description": "Functions for drawing node-and-edge graphs that have been\nlaid out by 'graphviz'.  This provides an alternative rendering\nto that provided by the 'Rgraphviz' package, with two main\nadvantages: the rendering provided by 'gridGraphviz' should be\nmore similar to what 'graphviz' itself would draw; and\nrendering with 'grid' allows for post-hoc customisations using\nthe named viewports and grobs that 'gridGraphviz' produces.",
+    "version": "0.3-2",
+    "maintainer": "Paul Murrell <p.murrell@auckland.ac.nz>",
+    "url": "https://r-forge.r-project.org/projects/gridgraph/",
+    "exports": [
+      ["agopenTrue"],
+      ["graphHeight"],
+      ["graphWidth"],
+      ["grid.graph"]
+    ],
+    "topics": [],
+    "score": 2.7782,
+    "stars": 0
+  },
+  {
+    "id": 9243,
     "package_name": "anacor",
     "title": "Simple and Canonical Correspondence Analysis",
     "description": "Performs simple and canonical CA (covariates on\nrows/columns) on a two-way frequency table (with missings) by\nmeans of SVD. Different scaling methods (standard, centroid,\nBenzecri, Goodman) as well as various plots including\nconfidence ellipsoids are provided.",
@@ -6631,7 +6601,7 @@
     "stars": 0
   },
   {
-    "id": 11865,
+    "id": 11861,
     "package_name": "corpora",
     "title": "Statistics and Data Sets for Corpus Frequency Data",
     "description": "Utility functions for the statistical analysis of corpus\nfrequency data. This package is a companion to the open-source\ncourse \"Statistical Inference: A Gentle Introduction for\nComputational Linguists and Similar Creatures\" ('SIGIL').",
@@ -6662,11 +6632,11 @@
       ["z.score.pval"]
     ],
     "topics": [],
-    "score": 2.7324,
+    "score": 2.7243,
     "stars": 0
   },
   {
-    "id": 6439,
+    "id": 6433,
     "package_name": "ROI.models.miplib",
     "title": "'ROI' Access to 'MIPLIB' 2010 Benchmark Instances",
     "description": "The mixed integer programming library 'MIPLIB' (see\n<http://miplib.zib.de/>) is commonly used to compare the\nperformance of mixed integer optimization solvers. This package\nprovides functions to access 'MIPLIB' from the 'R' Optimization\nInfrastructure ('ROI'). More information about 'MIPLIB' can be\nfound in the paper by Koch et al. available at\n<http://mpc.zib.de/index.php/MPC/article/viewFile/56/28>. The\n'README.md' file illustrates how to use this package.",
@@ -6684,7 +6654,7 @@
     "stars": 0
   },
   {
-    "id": 12967,
+    "id": 12964,
     "package_name": "distrRmetrics",
     "title": "Distribution Classes for Distributions from Rmetrics",
     "description": "S4-distribution classes based on package distr for\ndistributions from packages 'fBasics' and 'fGarch'.",
@@ -6709,7 +6679,7 @@
     "stars": 0
   },
   {
-    "id": 6457,
+    "id": 6451,
     "package_name": "ROI.plugin.quadprog",
     "title": "'quadprog' Plug-in for the 'R' Optimization Infrastructure",
     "description": "Enhances the R Optimization Infrastructure ('ROI') package\nby registering the 'quadprog' solver. It allows for solving\nquadratic programming (QP) sproblems.",
@@ -6722,7 +6692,7 @@
     "stars": 0
   },
   {
-    "id": 21586,
+    "id": 21588,
     "package_name": "pems.utils",
     "title": "Portable Emissions (and Other Mobile) Measurement System\nUtilities",
     "description": "Utility functions for the handling, analysis and\nvisualisation of data from portable emissions measurement\nsystems ('PEMS') and other similar mobile activity monitoring\ndevices. The package includes a dedicated 'pems' data class\nthat manages many of the quality control, unit handling and\ndata archiving issues that can hinder efforts to standardise\n'PEMS' research.",
@@ -6865,7 +6835,7 @@
     "stars": 0
   },
   {
-    "id": 6449,
+    "id": 6443,
     "package_name": "ROI.plugin.ipop",
     "title": "'ipop' Plug-in for the 'R' Optimization Interface",
     "description": "Enhances the 'R' Optimization Infrastructure ('ROI')\npackage by registering the 'ipop' solver from package\n'kernlab'.",
@@ -6878,7 +6848,7 @@
     "stars": 0
   },
   {
-    "id": 2328,
+    "id": 2327,
     "package_name": "EasyABC",
     "title": "",
     "description": "",
@@ -6891,7 +6861,20 @@
     "stars": 0
   },
   {
-    "id": 6444,
+    "id": 4639,
+    "package_name": "MatrixModels",
+    "title": "",
+    "description": "",
+    "version": "",
+    "maintainer": "Martin Maechler <mmaechler+matrix@gmail.com>",
+    "url": "",
+    "exports": [],
+    "topics": [],
+    "score": "NA",
+    "stars": 0
+  },
+  {
+    "id": 6438,
     "package_name": "ROI.plugin.cplex",
     "title": "",
     "description": "",
@@ -6904,7 +6887,7 @@
     "stars": 0
   },
   {
-    "id": 6721,
+    "id": 6714,
     "package_name": "Rcplex",
     "title": "",
     "description": "",
@@ -6917,7 +6900,7 @@
     "stars": 0
   },
   {
-    "id": 7110,
+    "id": 7103,
     "package_name": "Rwave",
     "title": "",
     "description": "",
@@ -6930,7 +6913,7 @@
     "stars": 0
   },
   {
-    "id": 11473,
+    "id": 11468,
     "package_name": "cobs",
     "title": "",
     "description": "",
@@ -6943,7 +6926,7 @@
     "stars": 0
   },
   {
-    "id": 11827,
+    "id": 11823,
     "package_name": "cops",
     "title": "",
     "description": "",
@@ -6969,7 +6952,7 @@
     "stars": 0
   },
   {
-    "id": 21926,
+    "id": 21930,
     "package_name": "plasma",
     "title": "",
     "description": "",
@@ -6982,7 +6965,7 @@
     "stars": 0
   },
   {
-    "id": 25582,
+    "id": 25590,
     "package_name": "simest",
     "title": "",
     "description": "",
