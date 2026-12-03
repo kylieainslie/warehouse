@@ -362,34 +362,57 @@ function searchPackages(packages, searchTerms, limit = 50) {
     .map(s => s.pkg.package_name);
 }
 
-// Reciprocal rank fusion constant: the usual value. Larger values flatten
-// the difference between ranks.
-const RRF_K = 60;
+// Words ignored when checking whether a package's name/title covers a query
+const TOPIC_STOP_WORDS = new Set(['a', 'an', 'the', 'of', 'for', 'to', 'in', 'on', 'and',
+  'or', 'from', 'with', 'by', 'using', 'into', 'my']);
 
 /**
- * Combine several ranked lists of package names with reciprocal rank fusion:
- * each list gives a package 1 / (RRF_K + rank), and the scores are summed.
- * Packages ranked well in several lists come first, and no single list can
- * push all the others down.
- * @param {string[][]} rankings - Ranked lists of package names (best first)
+ * Packages whose name or title contains every (non-filler) word of the query,
+ * in keyword-search order. These are packages literally about the topic, e.g.
+ * "crime" -> crimedata, ozcrime ("Tidy Australian Crime Data"). Descriptive
+ * queries ("make interactive plots") rarely match any title in full.
+ * @param {Object[]} packages - Package index
+ * @param {string} query - The user's query
  * @param {number} limit - Maximum number of names to return
- * @returns {string[]} Fused ranking
+ * @returns {string[]} Package names
  */
-function fuseRankings(rankings, limit = 100) {
-  const scores = new Map();
-  const bestRank = new Map();
-  for (const list of rankings) {
-    const seen = new Set();
-    list.forEach((name, i) => {
-      if (seen.has(name)) return; // count each package once per list
-      seen.add(name);
-      scores.set(name, (scores.get(name) || 0) + 1 / (RRF_K + i + 1));
-      bestRank.set(name, Math.min(bestRank.get(name) ?? Infinity, i));
-    });
+function topicMatches(packages, query, limit = 10) {
+  const words = stemTokens(tokenize(query).filter(w => !TOPIC_STOP_WORDS.has(w)));
+  if (words.length === 0) return [];
+  const byName = new Map(packages.map(p => [p.package_name, p]));
+  const out = [];
+  for (const name of searchPackages(packages, [query], 200)) {
+    const pkg = byName.get(name);
+    const have = new Set(stemTokens(tokenize(`${pkg.package_name} ${pkg.title || ''}`)));
+    if (words.every(w => have.has(w))) out.push(name);
+    if (out.length >= limit) break;
   }
-  return [...scores.keys()]
-    .sort((a, b) => (scores.get(b) - scores.get(a)) || (bestRank.get(a) - bestRank.get(b)))
-    .slice(0, limit);
+  return out;
+}
+
+// How many topic matches to interleave near the top of the results. Tested
+// on 20 benchmark queries: 2 lifts topic packages (crime -> ozcrime) without
+// pushing out popular packages Claude finds for other queries.
+const TOPIC_SLOTS = 2;
+
+/**
+ * Interleave a few topic matches with the ranked results, after the first:
+ * r1, t1, r2, t2, r3, ... so each one displaces at most one result.
+ * @param {string[]} ranked - Results in order (Claude's suggestions first)
+ * @param {string[]} topics - Topic matches in order
+ * @param {number} slots - How many topic matches to interleave
+ * @returns {string[]} Results without duplicates
+ */
+function interleaveTopics(ranked, topics, slots = TOPIC_SLOTS) {
+  const extra = topics.slice(0, slots);
+  const out = ranked.slice(0, 1);
+  let i = 0;
+  for (const name of ranked.slice(1)) {
+    if (i < extra.length) out.push(extra[i++]);
+    out.push(name);
+  }
+  out.push(...extra.slice(i));
+  return [...new Set(out)];
 }
 
 // System prompt - Claude recommends packages based on its knowledge
@@ -738,23 +761,41 @@ exports.handler = withAuditLog('search', async function(event, context) {
 
     console.log(`Filtered to ${filteredTerms.length} specific terms: ${filteredTerms.join(', ')}`);
 
-    // Three rankings, fused so no single one dominates:
-    // 1. keyword matches for what the user typed (finds packages that are
-    //    literally about the topic, e.g. "crime" -> crimedata, ozcrime)
-    // 2. Claude's suggestions (finds well-known packages that don't use the
-    //    user's words)
-    // 3. keyword matches for the query plus Claude's extra terms
+    // Search database and combine results with Claude suggestions
     const MAX_RESULTS = 100;
-    const directMatches = searchPackages(packages, [query.trim()], MAX_RESULTS);
-    const dbMatches = searchPackages(packages, [query.trim(), ...filteredTerms], MAX_RESULTS);
+    const allTerms = [query.trim(), ...filteredTerms];
+    const dbMatches = searchPackages(packages, allTerms, MAX_RESULTS);
 
-    // Claude's suggestions that exist in our database, with our spelling
-    const byLowerName = new Map(packages.map(p => [p.package_name.toLowerCase(), p.package_name]));
-    const aiMatches = aiPackages
-      .map(name => byLowerName.get(String(name).toLowerCase()))
-      .filter(Boolean);
+    // Combine: Claude's suggestions first, then DB matches
+    const packageSet = new Set();
+    const ranked = [];
 
-    const finalResults = fuseRankings([directMatches, aiMatches, dbMatches], MAX_RESULTS);
+    // Add Claude's suggestions that exist in our database
+    for (const name of aiPackages) {
+      if (ranked.length >= MAX_RESULTS) break;
+      const found = packages.find(p =>
+        p.package_name.toLowerCase() === name.toLowerCase()
+      );
+      if (found && !packageSet.has(found.package_name)) {
+        packageSet.add(found.package_name);
+        ranked.push(found.package_name);
+      }
+    }
+
+    // Add database search results
+    for (const name of dbMatches) {
+      if (ranked.length >= MAX_RESULTS) break;
+      if (!packageSet.has(name)) {
+        packageSet.add(name);
+        ranked.push(name);
+      }
+    }
+
+    // Packages literally about the topic (e.g. "crime" -> crimedata, ozcrime)
+    // can be missing from Claude's suggestions and buried by its extra search
+    // terms; interleave the top ones near the top
+    const finalResults = interleaveTopics(ranked, topicMatches(packages, query.trim()))
+      .slice(0, MAX_RESULTS);
 
     return {
       statusCode: 200,
@@ -794,7 +835,8 @@ module.exports.calculateIDF = calculateIDF;
 module.exports.buildDocumentIndex = buildDocumentIndex;
 module.exports.calculateFieldBM25 = calculateFieldBM25;
 module.exports.searchPackages = searchPackages;
-module.exports.fuseRankings = fuseRankings;
+module.exports.topicMatches = topicMatches;
+module.exports.interleaveTopics = interleaveTopics;
 module.exports.loadPackages = loadPackages;
 module.exports.parseAIResponse = parseAIResponse;
 module.exports.homepageUrl = homepageUrl;
