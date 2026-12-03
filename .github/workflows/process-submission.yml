@@ -6,9 +6,22 @@ on:
 
 jobs:
   process-submission:
-    # Only run when 'approved' label is added to a package submission
-    if: github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'package-submission')
+    # Run when a package submission is approved, whichever label is added last:
+    # - 'approved' is added to an issue labelled 'package-submission' or titled
+    #   "[Package Submission]" (the label can get swapped off when approving), or
+    # - 'package-submission' is added to an issue that is already approved.
+    if: >-
+      (github.event.label.name == 'approved' &&
+        (contains(github.event.issue.labels.*.name, 'package-submission') ||
+         startsWith(github.event.issue.title, '[Package Submission]')))
+      ||
+      (github.event.label.name == 'package-submission' &&
+        contains(github.event.issue.labels.*.name, 'approved'))
     runs-on: ubuntu-latest
+    # Adding both labels at once fires two events; run them one at a time
+    concurrency:
+      group: process-submission-${{ github.event.issue.number }}
+      cancel-in-progress: false
 
     steps:
       - name: Checkout repository
@@ -142,12 +155,21 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add website/data/submitted-packages.json
+          # A second run for the same issue has nothing new to commit
+          if git diff --staged --quiet; then
+            echo "No changes to commit (already processed)"
+            echo "ALREADY_PROCESSED=true" >> "$GITHUB_ENV"
+            exit 0
+          fi
           git commit -m "Add submitted package: $PACKAGE_NAME
 
           From issue #$ISSUE_NUMBER"
+          # Another workflow (e.g. the weekly data update) may have pushed meanwhile
+          git pull --rebase
           git push
 
       - name: Close issue with comment
+        if: env.ALREADY_PROCESSED != 'true'
         uses: actions/github-script@v9
         with:
           script: |
