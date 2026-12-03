@@ -805,6 +805,9 @@ exports.handler = withAuditLog('search', async function(event, context) {
         query: query.trim(),
         ai_suggestions: aiPackages.length,
         db_matches: dbMatches.length,
+        // How the results were built, for debugging and tuning the ranking
+        ai_packages: aiPackages,
+        search_terms: filteredTerms,
         usage: {
           input_tokens: response.usage.input_tokens,
           output_tokens: response.usage.output_tokens
