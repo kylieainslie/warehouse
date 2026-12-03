@@ -51,3 +51,14 @@ test('returns empty lists for unusable replies', () => {
   expect(parseAIResponse('').packages).toEqual([]);
   expect(parseAIResponse(undefined).terms).toEqual([]);
 });
+
+test('brackets inside a truncated term do not end the array early', () => {
+  const r = parseAIResponse('{"packages": ["brms"], "terms": ["credible interval [0,1]", "posterior variance", "unfini');
+  expect(r.packages).toEqual(['brms']);
+  expect(r.terms).toEqual(['credible interval [0,1]', 'posterior variance']);
+});
+
+test('escaped quotes and backslashes in truncated strings are kept and unescaped', () => {
+  const r = parseAIResponse('{"packages": ["a"], "terms": ["the \\"tidy\\" way", "C:\\\\path ]", "cut');
+  expect(r.terms).toEqual(['the "tidy" way', 'C:\\path ]']);
+});

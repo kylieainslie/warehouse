@@ -391,11 +391,31 @@ Return ONLY the JSON object.`;
 function salvageStringArray(text, key) {
   const start = text.search(new RegExp(`"${key}"\\s*:\\s*\\[`));
   if (start === -1) return [];
-  const rest = text.slice(text.indexOf('[', start) + 1);
-  const end = rest.indexOf(']');
-  const body = end === -1 ? rest : rest.slice(0, end);
-  // Only strings with a closing quote count, so a name cut off mid-word is dropped
-  return [...body.matchAll(/"((?:[^"\\]|\\.)*)"/g)].map(m => m[1]);
+  // Walk the array character by character so that brackets and escaped quotes
+  // inside strings (e.g. "credible interval [0,1]") don't end the array early
+  const values = [];
+  let current = null; // raw text of the string being read, or null when outside one
+  for (let i = text.indexOf('[', start) + 1; i < text.length; i++) {
+    const ch = text[i];
+    if (current === null) {
+      if (ch === ']') break;
+      if (ch === '"') current = '';
+    } else if (ch === '\\') {
+      current += ch + (text[i + 1] ?? '');
+      i++;
+    } else if (ch === '"') {
+      // Only strings with a closing quote count, so a name cut off mid-word is dropped
+      try {
+        values.push(JSON.parse(`"${current}"`));
+      } catch (err) {
+        values.push(current);
+      }
+      current = null;
+    } else {
+      current += ch;
+    }
+  }
+  return values;
 }
 
 /**

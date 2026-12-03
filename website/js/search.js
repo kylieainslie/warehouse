@@ -490,6 +490,7 @@ function renderSearchResults(results, containerId = 'search-results', notice = '
   if (results.length === 0) {
     container.innerHTML = `
       <div class="search-results-box search-no-results">
+        ${notice ? `<p class="search-fallback-notice"><i class="bi bi-exclamation-circle"></i> ${escapeHtml(notice)}</p>` : ''}
         <p><strong>No packages found</strong></p>
         <p>Try different keywords or <a href="categories/">browse categories</a>.</p>
       </div>
@@ -921,6 +922,15 @@ const AI_FALLBACK_NOTICES = {
   empty: 'AI search found no matching packages — showing keyword results.'
 };
 
+// Classify a failure while sending the request or reading the response body
+function transportError(error) {
+  if (error.name === 'AbortError') {
+    console.warn('AI search timed out');
+    return new AISearchError('timeout', 'AI search timed out');
+  }
+  return new AISearchError('network', `AI search request failed: ${error.message}`);
+}
+
 // AI-powered semantic search with caching
 async function aiSearch(query) {
   // Check cache first
@@ -945,15 +955,10 @@ async function aiSearch(query) {
         signal: controller.signal
       });
     } catch (error) {
-      if (error.name === 'AbortError') {
-        console.warn('AI search timed out');
-        throw new AISearchError('timeout', 'AI search timed out');
-      }
-      throw new AISearchError('network', `AI search request failed: ${error.message}`);
+      throw transportError(error);
     }
 
-    clearTimeout(timeoutId);
-
+    // The timeout stays active while the body is read (cleared in `finally`)
     if (!response.ok) {
       const errorData = await response.json().catch(() => ({}));
       console.error('AI search returned error:', response.status, errorData);
@@ -963,7 +968,20 @@ async function aiSearch(query) {
       throw new AISearchError(reason, `AI search failed: ${response.status}`);
     }
 
-    const data = await response.json();
+    // Read and parse separately: a connection dropped mid-body is a network
+    // failure (retryable), while a malformed body is a server problem
+    let text;
+    try {
+      text = await response.text();
+    } catch (error) {
+      throw transportError(error);
+    }
+    let data;
+    try {
+      data = JSON.parse(text);
+    } catch (error) {
+      throw new AISearchError('server', `AI search returned invalid JSON: ${error.message}`);
+    }
     console.log('AI search response:', data);
     const packageNames = data.packages || [];
 
