@@ -326,6 +326,13 @@
           "emoji": "📊",
           "description": "Bayesian modeling with Stan and friends",
           "featured": ["rstan", "brms", "rstanarm", "bayesplot", "loo", "posterior"]
+        },
+        {
+          "id": "numbats",
+          "name": "NUMBATs",
+          "emoji": "🦘",
+          "description": "Data, teaching and visualisation tools from Monash University's NUMBATs group",
+          "featured": ["cassowaryr", "ozcrime", "prefviz", "woylier", "teachr", "moodlequiz"]
         }
       ]
     }

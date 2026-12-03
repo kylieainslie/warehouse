@@ -1,0 +1,135 @@
+# test-export_json.R
+# Tests for curated collections in export_json.R
+
+library(DBI)
+library(RSQLite)
+
+# export_json.R defines its own %||%, so load it into its own environment
+# rather than over the one the other pipeline files use
+ej <- new.env()
+suppressMessages(sys.source(file.path(WEBSITE_DIR, "R", "export_json.R"), envir = ej))
+
+collection_fixture <- function() {
+  data.frame(
+    id = paste0("id-", 1:6),
+    package_name = c("ozcrime", "cassowaryr", "epiparameter", "cfr", "numbatsfan", "dplyr"),
+    title = c("Crime", "Scagnostics", "Parameters", "CFR", "Not numbats", "Grammar"),
+    description = "",
+    version = "1.0.0",
+    maintainer = "",
+    url = c("https://github.com/numbats/ozcrime", "https://numbats.github.io/cassowaryr/",
+            "", NA, "https://github.com/numbatsfan/numbatsfan", "https://dplyr.tidyverse.org"),
+    repository = c(NA, "https://github.com/numbats/cassowaryr", NA, NA, NA, NA),
+    bug_reports = c(NA, NA, NA, "https://github.com/epiverse-trace/cfr/issues", NA, NA),
+    source_universe = c("github:numbats", "cran-direct", "epiverse-trace", "cran-direct",
+                        "github:numbatsfan", "tidyverse"),
+    primary_category = c("github", "general", "epidemiology", "general", "github", "tidyverse"),
+    exports = "[]",
+    topics = '["visualisation"]',
+    score = c(NA, 8.4, 9, 7, NA, 10),
+    stars = 0,
+    stringsAsFactors = FALSE
+  )
+}
+
+test_that("collection members are found by universe or GitHub org link", {
+  pkgs <- collection_fixture()
+  numbats <- pkgs$package_name[ej$collection_members(pkgs, ej$COLLECTIONS$numbats)]
+  epiverse <- pkgs$package_name[ej$collection_members(pkgs, ej$COLLECTIONS[["epiverse-trace"]])]
+
+  # cassowaryr was scraped from CRAN but its repository is in the numbats org;
+  # numbatsfan's org name only starts with "numbats"
+  expect_setequal(numbats, c("ozcrime", "cassowaryr"))
+  # cfr is found from its bug-report link
+  expect_setequal(epiverse, c("epiparameter", "cfr"))
+})
+
+test_that("collection files are written whatever the packages' categories", {
+  db_path <- create_test_db()
+  on.exit(cleanup_test_db(db_path))
+  con <- dbConnect(RSQLite::SQLite(), db_path)
+  dbWriteTable(con, "packages", collection_fixture())
+  dbDisconnect(con)
+  out_dir <- withr::local_tempdir()
+
+  logos <- c(ozcrime = "https://example.org/jimjam.png")
+  fake_logo <- function(owner, repo) if (repo %in% names(logos)) logos[[repo]] else NA
+  suppressMessages(ej$export_collection_json(db_path, out_dir, logo_finder = fake_logo))
+
+  numbats <- jsonlite::fromJSON(file.path(out_dir, "numbats.json"))
+  # Highest score first; unscored packages last
+  expect_equal(numbats$package_name, c("cassowaryr", "ozcrime"))
+  expect_equal(numbats$topics[[1]], "visualisation")
+  # Logo only where one was found
+  expect_equal(numbats$logo, c(NA, "https://example.org/jimjam.png"))
+  expect_true(file.exists(file.path(out_dir, "epiverse-trace.json")))
+})
+
+test_that("a collection named like a primary category is skipped", {
+  db_path <- create_test_db()
+  on.exit(cleanup_test_db(db_path))
+  con <- dbConnect(RSQLite::SQLite(), db_path)
+  dbWriteTable(con, "packages", collection_fixture())
+  dbDisconnect(con)
+  out_dir <- withr::local_tempdir()
+
+  clash <- list(tidyverse = list(universes = "tidyverse", github_orgs = "tidyverse"))
+  expect_warning(
+    suppressMessages(ej$export_collection_json(db_path, out_dir, collections = clash,
+                                               logo_finder = function(...) NA)),
+    "clashes"
+  )
+  expect_false(file.exists(file.path(out_dir, "tidyverse.json")))
+})
+
+test_that("every collection has a page and a browse entry", {
+  meta <- jsonlite::fromJSON(file.path(WEBSITE_DIR, "data", "categories-meta.json"),
+                             simplifyVector = FALSE)
+  curated <- Filter(function(s) s$id == "curated-collections", meta$sections)[[1]]
+  curated_ids <- vapply(curated$categories, function(c) c$id, character(1))
+
+  for (id in names(ej$COLLECTIONS)) {
+    expect_true(file.exists(file.path(WEBSITE_DIR, "categories", paste0(id, ".qmd"))), label = id)
+    expect_true(id %in% curated_ids, label = id)
+  }
+})
+
+test_that("the GitHub repo comes from a package's links, or else the org", {
+  expect_equal(ej$github_repo_of(list(url = "https://github.com/numbats/chunktime", package_name = "chunktiming")),
+               list(owner = "numbats", repo = "chunktime"))
+  expect_equal(ej$github_repo_of(list(url = "https://numbats.github.io/woylier/", package_name = "woylier")),
+               list(owner = "numbats", repo = "woylier"))
+  expect_equal(ej$github_repo_of(list(url = NA, repository = "https://github.com/numbats/olympics.git",
+                                      package_name = "olympics")),
+               list(owner = "numbats", repo = "olympics"))
+  expect_equal(ej$github_repo_of(list(url = "", package_name = "cassowaryr"), "numbats"),
+               list(owner = "numbats", repo = "cassowaryr"))
+  expect_null(ej$github_repo_of(list(url = "", package_name = "x")))
+})
+
+test_that("the logo is the image in the README title", {
+  # Single or double quotes, inside a link, any file name
+  expect_equal(ej$readme_logo(c("", '# ozcrime <img src="man/figures/jimjam.png" align="right" />')),
+               "man/figures/jimjam.png")
+  expect_equal(ej$readme_logo("# yowie <a href='x'><img src='man/figures/logo.png' height=\"138\" /></a>"),
+               "man/figures/logo.png")
+  expect_equal(ej$readme_logo("# pkg ![logo](man/figures/hex.png)"), "man/figures/hex.png")
+  # Badges and plots further down aren't logos
+  expect_true(is.na(ej$readme_logo(c("# pkg", "[![R-CMD-check](https://x/badge.svg)](y)",
+                                      '<img src="man/figures/README-plot-1.png" />'))))
+  expect_equal(ej$readme_logo(c("# pkg", '<p><img src="logo.svg" alt="pkg hex sticker"></p>')), "logo.svg")
+})
+
+test_that("github_logo resolves README logos and falls back to logo.png", {
+  readme <- function(lines) function(u) lines
+  base <- "https://raw.githubusercontent.com/numbats/ozcrime/HEAD/"
+  expect_equal(ej$github_logo("numbats", "ozcrime", readme("# ozcrime <img src='./man/figures/jimjam.png'>"),
+                              exists = function(u) FALSE),
+               paste0(base, "man/figures/jimjam.png"))
+  expect_equal(ej$github_logo("numbats", "ozcrime", readme("# ozcrime <img src='https://cdn.org/a.png'>"),
+                              exists = function(u) FALSE),
+               "https://cdn.org/a.png")
+  expect_equal(ej$github_logo("numbats", "ozcrime", readme(character(0)), exists = function(u) TRUE),
+               paste0(base, "man/figures/logo.png"))
+  expect_true(is.na(ej$github_logo("numbats", "ozcrime", readme("# ozcrime"), exists = function(u) FALSE)))
+})
