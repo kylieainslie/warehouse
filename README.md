@@ -70,12 +70,12 @@ The data is updated every week.
   everything as JSON files for the website.
 - **Website.** A static [Quarto](https://quarto.org) site on Netlify that
   loads the package data in the browser.
-- **Search.** A Netlify function asks Claude for likely packages and related
-  search terms, then ranks all packages against them with BM25 keyword
-  scoring. If the AI search can't be reached, the site falls back to keyword
-  search in the browser.
-
-![The Warehouse: search strategy](search-strategy.png)
+- **Search.** Hybrid search in a Netlify function: Claude's ranked package
+  suggestions and a BM25 keyword ranking of the query are merged with
+  reciprocal rank fusion, followed by keyword matches for Claude's related
+  search terms. If Claude is unavailable, the results are the keyword ranking
+  alone. See [How search works](https://rwarehouse.netlify.app/search.html)
+  for the details and references.
 
 The weekly update also publishes a search index of all Warehouse packages for
 [pkgmatch](https://docs.ropensci.org/pkgmatch/), which rwarehouse uses for
