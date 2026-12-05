@@ -1,0 +1,203 @@
+---
+title: "How search works"
+description: "The search and ranking methods behind The Warehouse, with references."
+bibliography: search-references.bib
+---
+
+The Warehouse uses **hybrid search**: it combines what an AI model (Claude)
+knows about R packages with a standard keyword ranking over every package in
+the index, and merges the two rankings with **reciprocal rank fusion**. Each
+step is a published, widely used method; the references are at the end of
+this page.
+
+## Overview
+
+```{mermaid}
+%%| fig-cap: "How a search query becomes a ranked list of packages."
+flowchart TD
+  Q["Your query<br/><i>e.g. crime data</i>"] --> X{"Exactly a<br/>package name?"}
+  X -- yes --> R0["Return that package"]
+  X -- no --> C["Claude<br/>(1) ranked package suggestions<br/>(2) related search terms"]
+  X -- no --> K["Keyword ranking (BM25)<br/>of your query, top 10"]
+  C -. "Claude unavailable" .-> KO["Keyword ranking (BM25)<br/>of your query only"]
+  C --> V["Keep suggestions that are<br/>in The Warehouse"]
+  C --> T["Keep the most specific terms<br/>(highest IDF, up to 5)"]
+  V --> F["Reciprocal rank fusion<br/>of the two rankings"]
+  K --> F
+  T --> E["Keyword ranking (BM25)<br/>of query + terms, top 100"]
+  E -. "breaks ties" .-> F
+  F --> M["Results"]
+  E -- "then the rest,<br/>in keyword order" --> M
+  KO --> M
+```
+
+If Claude can't be reached, the results are the keyword ranking alone
+([below](#if-the-ai-search-is-unavailable)).
+
+## Step by step
+
+### 1. Exact package names
+
+If the query is exactly the name of a package, such as `ggplot2`, that
+package is returned straight away and Claude isn't asked.
+
+### 2. Claude: suggestions and search terms
+
+Claude is asked for R packages that do the task, **most relevant first**, and
+for related search terms: method names, synonyms and related concepts. For
+*"gee"* the terms might be *generalized estimating equations*, *marginal
+model* and *working correlation*.
+
+Asking a large language model to expand a query before a keyword search is
+known as **LLM query expansion** [@wang2023query2doc].
+
+- Suggestions that aren't in The Warehouse are dropped, so every result links
+  to a real package page.
+- Claude's terms are kept only if they are specific. Each term is scored by
+  the **inverse document frequency** (IDF) of its words
+  [@sparckjones1972idf]: words that appear in many packages, such as *data*
+  or *analysis*, score low. Terms with an average IDF below 1 are dropped, and
+  at most the 5 most specific terms are kept.
+
+### 3. Keyword ranking with BM25
+
+Packages are scored with **BM25** [@robertson1995okapi;
+@robertson2009prf], the standard ranking function of search engines such as
+Lucene and Elasticsearch. For each query word, BM25 rewards a package when
+
+- the word is **rare** across all packages (its IDF is high),
+- the word appears in the package's text, with **diminishing returns**: the
+  tenth mention adds much less than the first, and
+- the text is **short**, so a match in a brief title counts more than one
+  buried in a long description.
+
+$$
+\text{BM25}(d, q) = \sum_{t \in q} \text{IDF}(t)\,
+  \frac{f(t, d)\,(k_1 + 1)}{f(t, d) + k_1 \left(1 - b + b\,\frac{|d|}{\overline{|d|}}\right)}
+$$
+
+where $f(t, d)$ is how often term $t$ appears in field $d$, $|d|$ is the
+field's length and $\overline{|d|}$ the average length of that field. The
+Warehouse uses the usual values $k_1 = 1.2$ and $b = 0.75$.
+
+A package has several **fields**, and a match in some fields says more than
+in others. Each field is scored separately and the scores are added with
+weights [@robertson2004bm25f]:
+
+| Field | Weight |
+|---|---|
+| Package name | 10 |
+| Title | 5 |
+| Topics (keywords) | 3 |
+| Description | 1 |
+
+Two keyword rankings are made:
+
+- **Your query alone, top 10.** This is the keyword half of the hybrid
+  search. It favours packages that are about exactly what you typed: for
+  *"crime"*, crimedata, ozcrime and rcrimeanalysis.
+- **Your query plus Claude's terms, top 100.** This finds packages that
+  describe the task in different words. It breaks ties in step 4 and fills
+  the results after the top places.
+
+Packages scoring below 3 are left out of both, so a single passing mention in
+a description isn't enough.
+
+### 4. Combining the rankings: reciprocal rank fusion
+
+Claude's ranking and the keyword ranking are combined with **reciprocal rank
+fusion** (RRF) [@cormack2009rrf]. Each ranking gives a package points for its
+position, and the points are added:
+
+$$
+\text{RRF}(p) = \sum_{\text{rankings } r} \frac{1}{k + \text{rank}_r(p)},
+\qquad k = 60
+$$
+
+$k = 60$ is the value from the original paper and the default in
+search engines that use RRF.
+
+| Package | Claude's rank | Keyword rank | RRF score |
+|---|---|---|---|
+| A | 1 | – | 1/61 = 0.0164 |
+| B | – | 1 | 1/61 = 0.0164 |
+| C | 5 | 3 | 1/65 + 1/63 = 0.0313 |
+
+This means:
+
+- **Neither source comes first by default.** Claude's top suggestion and the
+  top keyword match score the same.
+- **Agreement wins.** A package that both Claude and the keyword ranking
+  place in their top 10 ranks above any package found by only one of them.
+- **Only ranks are used, not raw scores.** BM25 scores and Claude's ordering
+  are on different scales; RRF needs no tuning to combine them.
+
+RRF is the standard way to combine keyword and AI rankings in hybrid search,
+for example in
+[Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/rrf.html),
+[OpenSearch](https://opensearch.org/docs/latest/search-plugins/search-relevance/reciprocal-rank-fusion/),
+[Azure AI Search](https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking)
+and [MongoDB Atlas](https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/vector-search-with-full-text-search/).
+
+Packages with equal RRF scores are ordered by the broader keyword ranking
+(query plus Claude's terms).
+
+### 5. The rest of the results
+
+After the fused packages come the remaining matches from the broader keyword
+ranking, in keyword order, up to 100 results.
+
+## If the AI search is unavailable
+
+If Claude can't be reached (for example, it is overloaded or the request
+fails), there is only one ranking left, so no fusion is needed: the results
+are the BM25 keyword ranking of your query from step 3, up to 100 packages.
+The page shows a notice that these are keyword results.
+
+Only if The Warehouse's search service itself can't be reached does the page
+search the package index in your browser instead, with
+[Fuse.js](https://fusejs.io), a fuzzy keyword search that tolerates typos.
+
+## Where The Warehouse differs from the textbook methods
+
+- **Field weighting.** Each field's BM25 score is computed separately and
+  the weighted scores are added. Robertson et al. [-@robertson2004bm25f]
+  recommend combining term counts across fields before applying BM25's
+  diminishing returns (BM25F); the simpler per-field sum is a common
+  approximation.
+- **Word endings.** Words are reduced to a simple stem by removing endings
+  such as *-s*, *-es*, *-ing* and *-ed*, rather than with a full stemmer such
+  as Porter's.
+- **Small adjustments to BM25.** An exact package-name match gets a large
+  bonus, and packages get a very small boost (at most 0.1) from their
+  R-universe quality score.
+- **Tie-breaking.** Standard RRF doesn't say how to order equal scores; The
+  Warehouse uses the broader keyword ranking.
+
+## How it was tested
+
+The ranking was checked against 20 test queries with known relevant packages
+(74 in total), counting how many of them appear in the top 10 results. Each
+method used the same Claude replies, so only the ranking differs:
+
+| Ranking | Relevant packages in the top 10 |
+|---|---|
+| Keywords only (your query) | 33 / 74 |
+| Keywords with Claude's terms | 32 / 74 |
+| Claude's suggestions only | 61 / 74 |
+| Claude's suggestions first, then keywords (previous method) | 61 / 74 |
+| **Hybrid search with RRF (current)** | **63 / 74** |
+
+Twenty queries is a small test, so the difference between the last three
+rows is modest. The main gain is in queries about a specific topic: for
+*"crime"*, the previous method put general spatial packages (spatstat, sf,
+spdep) at the top, while hybrid search puts crime packages such as crimedata,
+ozcrime and rcrimeanalysis first.
+
+The search code is in
+[`netlify/functions/search.js`](https://github.com/kylieainslie/warehouse/blob/main/website/netlify/functions/search.js).
+
+## References
+
+::: {#refs}
+:::

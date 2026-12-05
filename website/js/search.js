@@ -925,7 +925,8 @@ const AI_FALLBACK_NOTICES = {
   server: 'AI search ran into a problem — showing keyword results.',
   busy: 'AI search is busy — showing keyword results. Try again in a minute.',
   rejected: 'AI search couldn’t handle that query — showing keyword results.',
-  empty: 'AI search found no matching packages — showing keyword results.'
+  empty: 'AI search found no matching packages — showing keyword results.',
+  unavailable: 'AI search is unavailable right now — showing keyword results.'
 };
 
 // Classify a failure while sending the request or reading the response body
@@ -937,13 +938,15 @@ function transportError(error) {
   return new AISearchError('network', `AI search request failed: ${error.message}`);
 }
 
-// AI-powered semantic search with caching
+// AI-powered semantic search with caching. Returns { results, keywordOnly }:
+// keywordOnly is true when the server couldn't reach Claude and ranked by
+// keywords alone.
 async function aiSearch(query) {
   // Check cache first
   const cached = getCachedSearch(query);
   if (cached) {
     console.log('Using cached search results for:', query);
-    return lookupPackages(cached);
+    return { results: lookupPackages(cached), keywordOnly: false };
   }
 
   // Call API with timeout (Netlify functions have 10s limit)
@@ -990,13 +993,14 @@ async function aiSearch(query) {
     }
     console.log('AI search response:', data);
     const packageNames = data.packages || [];
+    const keywordOnly = data.ai_available === false;
 
-    // Cache the results
-    if (packageNames.length > 0) {
+    // Cache AI results only, so the next search retries Claude
+    if (packageNames.length > 0 && !keywordOnly) {
       setSearchCache(query, packageNames);
     }
 
-    return lookupPackages(packageNames);
+    return { results: lookupPackages(packageNames), keywordOnly };
   } finally {
     clearTimeout(timeoutId);
   }
@@ -1055,19 +1059,21 @@ async function handleSearch() {
 
   try {
     // Try AI search first, retrying once on transient failures
-    let results;
+    let search;
     try {
-      results = await aiSearch(query);
+      search = await aiSearch(query);
     } catch (error) {
       if (!RETRYABLE_AI_ERRORS.has(error.reason)) throw error;
       console.warn(`AI search failed (${error.reason}), retrying once:`, error);
       const loading = resultsContainer.querySelector('.search-loading');
       if (loading) loading.textContent = 'Still searching with AI...';
-      results = await aiSearch(query);
+      search = await aiSearch(query);
     }
+    const { results, keywordOnly } = search;
 
     if (results.length > 0) {
-      renderSearchResults(results);
+      renderSearchResults(results, 'search-results',
+        keywordOnly ? AI_FALLBACK_NOTICES.unavailable : undefined);
     } else {
       // Fall back to local search if AI returns nothing
       fallBackToLocal('empty');

@@ -362,39 +362,15 @@ function searchPackages(packages, searchTerms, limit = 50) {
     .map(s => s.pkg.package_name);
 }
 
-// Words ignored when checking whether a package's name/title covers a query
-const TOPIC_STOP_WORDS = new Set(['a', 'an', 'the', 'of', 'for', 'to', 'in', 'on', 'and',
-  'or', 'from', 'with', 'by', 'using', 'into', 'my']);
+// Most results returned by a search
+const MAX_RESULTS = 100;
 
-/**
- * Packages whose name or title contains every (non-filler) word of the query,
- * in keyword-search order. These are packages literally about the topic, e.g.
- * "crime" -> crimedata, ozcrime ("Tidy Australian Crime Data"). Descriptive
- * queries ("make interactive plots") rarely match any title in full.
- * @param {Object[]} packages - Package index
- * @param {string} query - The user's query
- * @param {number} limit - Maximum number of names to return
- * @returns {string[]} Package names
- */
-function topicMatches(packages, query, limit = 10) {
-  const words = stemTokens(tokenize(query).filter(w => !TOPIC_STOP_WORDS.has(w)));
-  if (words.length === 0) return [];
-  const byName = new Map(packages.map(p => [p.package_name, p]));
-  const out = [];
-  for (const name of searchPackages(packages, [query], 200)) {
-    const pkg = byName.get(name);
-    const have = new Set(stemTokens(tokenize(`${pkg.package_name} ${pkg.title || ''}`)));
-    if (words.every(w => have.has(w))) out.push(name);
-    if (out.length >= limit) break;
-  }
-  return out;
-}
+// How many of the top keyword matches for the user's own query are ranked
+// together with Claude's suggestions
+const KEYWORD_POOL = 10;
 
-// How many topic matches compete with Claude's suggestions for the top places
-const TOPIC_POOL = 10;
-
-// Reciprocal rank fusion constant (the usual value). Larger values flatten
-// the difference between ranks.
+// Reciprocal rank fusion constant, k = 60 as in Cormack, Clarke & Buettcher
+// (2009). Larger values flatten the difference between ranks.
 const RRF_K = 60;
 
 /**
@@ -643,23 +619,7 @@ exports.handler = withAuditLog('search', async function(event, context) {
   // Merge rate limit headers
   Object.assign(headers, rateLimit.headers);
 
-  // Check for API key
-  if (!process.env.ANTHROPIC_API_KEY) {
-    return {
-      statusCode: 503,
-      headers,
-      body: JSON.stringify({
-        error: 'Search service not configured',
-        packages: []
-      })
-    };
-  }
-
   try {
-    const anthropic = new Anthropic({
-      apiKey: process.env.ANTHROPIC_API_KEY
-    });
-
     const body = JSON.parse(event.body);
     const { query } = body;
     // Optional, for API clients such as the rwarehouse R package
@@ -715,16 +675,37 @@ exports.handler = withAuditLog('search', async function(event, context) {
       };
     }
 
-    // Ask Claude what packages can do this task
-    const response = await anthropic.messages.create({
-      model: config.models.fast,
-      max_tokens: config.limits.maxTokens.search,
-      system: SEARCH_PROMPT,
-      messages: [{
-        role: 'user',
-        content: `Find R packages that can: ${query.trim()}`
-      }]
-    });
+    // Ask Claude what packages can do this task. Without Claude (no API key,
+    // or the request fails), the keyword ranking for the query is the result.
+    let response;
+    try {
+      if (!process.env.ANTHROPIC_API_KEY) throw new Error('ANTHROPIC_API_KEY not set');
+      const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+      response = await anthropic.messages.create({
+        model: config.models.fast,
+        max_tokens: config.limits.maxTokens.search,
+        system: SEARCH_PROMPT,
+        messages: [{
+          role: 'user',
+          content: `Find R packages that can: ${query.trim()}`
+        }]
+      });
+    } catch (error) {
+      console.error('Claude unavailable, returning keyword results:', error.message);
+      const keywordOnly = searchPackages(packages, [query.trim()], MAX_RESULTS);
+      return {
+        statusCode: 200,
+        headers,
+        body: JSON.stringify(addDetails({
+          packages: keywordOnly,
+          query: query.trim(),
+          ai_available: false,
+          ai_suggestions: 0,
+          db_matches: keywordOnly.length,
+          usage: { input_tokens: 0, output_tokens: 0 }
+        }, responseOptions, packages))
+      };
+    }
 
     // Extract response text
     const responseText = response.content
@@ -775,7 +756,6 @@ exports.handler = withAuditLog('search', async function(event, context) {
     console.log(`Filtered to ${filteredTerms.length} specific terms: ${filteredTerms.join(', ')}`);
 
     // Search database and combine results with Claude suggestions
-    const MAX_RESULTS = 100;
     const allTerms = [query.trim(), ...filteredTerms];
     const dbMatches = searchPackages(packages, allTerms, MAX_RESULTS);
 
@@ -785,14 +765,15 @@ exports.handler = withAuditLog('search', async function(event, context) {
       .map(name => byLowerName.get(String(name).toLowerCase()))
       .filter(Boolean))];
 
-    // Top places: Claude's suggestions and packages literally about the topic
-    // (e.g. "crime" -> crimedata, ozcrime) ranked together, neither first by
-    // default. Then the remaining keyword matches.
-    const topics = topicMatches(packages, query.trim(), TOPIC_POOL);
+    // Hybrid search: Claude's ranking and the keyword (BM25) ranking for the
+    // user's own words, combined with reciprocal rank fusion so neither comes
+    // first by default. Then the remaining keyword matches, which also use
+    // Claude's search terms.
+    const keywordMatches = searchPackages(packages, [query.trim()], KEYWORD_POOL);
     const finalResults = [...new Set([
-      // Ties (e.g. Claude's #1 and the top topic match) go to the better
+      // Ties (e.g. Claude's #1 and the top keyword match) go to the better
       // keyword match for the query and Claude's terms
-      ...fuseRankings([aiMatches, topics], MAX_RESULTS, dbMatches),
+      ...fuseRankings([aiMatches, keywordMatches], MAX_RESULTS, dbMatches),
       ...dbMatches
     ])].slice(0, MAX_RESULTS);
 
@@ -802,6 +783,7 @@ exports.handler = withAuditLog('search', async function(event, context) {
       body: JSON.stringify(addDetails({
         packages: finalResults,
         query: query.trim(),
+        ai_available: true,
         ai_suggestions: aiPackages.length,
         db_matches: dbMatches.length,
         // How the results were built, for debugging and tuning the ranking
@@ -837,7 +819,6 @@ module.exports.calculateIDF = calculateIDF;
 module.exports.buildDocumentIndex = buildDocumentIndex;
 module.exports.calculateFieldBM25 = calculateFieldBM25;
 module.exports.searchPackages = searchPackages;
-module.exports.topicMatches = topicMatches;
 module.exports.fuseRankings = fuseRankings;
 module.exports.loadPackages = loadPackages;
 module.exports.parseAIResponse = parseAIResponse;
