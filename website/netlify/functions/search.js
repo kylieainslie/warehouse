@@ -362,6 +362,10 @@ function searchPackages(packages, searchTerms, limit = 50) {
     .map(s => s.pkg.package_name);
 }
 
+// How long to wait for Claude (including the SDK's retries) before returning
+// keyword results. The browser gives up after 15 s (js/search.js).
+const CLAUDE_DEADLINE_MS = 10000;
+
 // Most results returned by a search
 const MAX_RESULTS = 100;
 
@@ -689,7 +693,9 @@ exports.handler = withAuditLog('search', async function(event, context) {
           role: 'user',
           content: `Find R packages that can: ${query.trim()}`
         }]
-      });
+      // One deadline for the request and the SDK's retries, so a slow Claude
+      // still leaves time to return keyword results before the browser gives up
+      }, { signal: AbortSignal.timeout(CLAUDE_DEADLINE_MS) });
     } catch (error) {
       console.error('Claude unavailable, returning keyword results:', error.message);
       const keywordOnly = searchPackages(packages, [query.trim()], MAX_RESULTS);

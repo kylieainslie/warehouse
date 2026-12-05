@@ -64,6 +64,21 @@ describe('search without Claude', () => {
     expect(r.body.packages).not.toContain('spatstat');
   });
 
+  test('a Claude request that times out returns keyword results', async () => {
+    process.env.ANTHROPIC_API_KEY = 'test-key';
+    // Stand in for the 10 s deadline: abort as soon as Claude is called
+    const controller = new AbortController();
+    const timeout = jest.spyOn(AbortSignal, 'timeout').mockReturnValue(controller.signal);
+    mockCreate.mockImplementation((_, { signal }) => new Promise((_, reject) => {
+      signal.addEventListener('abort', () => reject(new Error('Request was aborted.')));
+      controller.abort();
+    }));
+    const r = await search({ query: 'crime data' });
+    expect(timeout).toHaveBeenCalledWith(10000);
+    expect(r.body.ai_available).toBe(false);
+    expect(r.body.packages).toEqual(expect.arrayContaining(['ozcrime', 'crimedata']));
+  });
+
   test('no API key returns keyword results without calling Claude', async () => {
     delete process.env.ANTHROPIC_API_KEY;
     const r = await search({ query: 'crime', details: true });
@@ -83,5 +98,7 @@ describe('search without Claude', () => {
     const r = await search({ query: 'crime' });
     expect(r.body.ai_available).toBe(true);
     expect(r.body.packages).toContain('spatstat');
+    // The request has a deadline, so a slow reply falls back to keywords
+    expect(mockCreate.mock.calls[0][1].signal).toBeInstanceOf(AbortSignal);
   });
 });

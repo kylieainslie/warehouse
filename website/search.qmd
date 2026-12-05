@@ -6,9 +6,10 @@ bibliography: search-references.bib
 
 The Warehouse uses **hybrid search**: it combines what an AI model (Claude)
 knows about R packages with a standard keyword ranking over every package in
-the index, and merges the two rankings with **reciprocal rank fusion**. Each
-step is a published, widely used method; the references are at the end of
-this page.
+the index, and merges the two rankings with **reciprocal rank fusion**. The ranking
+methods are published and widely used; the references are at the end of
+this page. The settings around them, such as how many results each ranking
+contributes, were chosen for The Warehouse and are noted below.
 
 ## Overview
 
@@ -48,16 +49,17 @@ for related search terms: method names, synonyms and related concepts. For
 *"gee"* the terms might be *generalized estimating equations*, *marginal
 model* and *working correlation*.
 
-Asking a large language model to expand a query before a keyword search is
-known as **LLM query expansion** [@wang2023query2doc].
+Asking a large language model for extra search terms before a keyword search
+is known as **LLM query expansion** [@jagerman2023qe; @wang2023query2doc].
 
 - Suggestions that aren't in The Warehouse are dropped, so every result links
   to a real package page.
 - Claude's terms are kept only if they are specific. Each term is scored by
   the **inverse document frequency** (IDF) of its words
   [@sparckjones1972idf]: words that appear in many packages, such as *data*
-  or *analysis*, score low. Terms with an average IDF below 1 are dropped, and
-  at most the 5 most specific terms are kept.
+  or *analysis*, score low. The Warehouse drops terms with an average IDF
+  below 1 and keeps at most the 5 most specific; these cut-offs are its own
+  choice.
 
 ### 3. Keyword ranking with BM25
 
@@ -82,7 +84,8 @@ Warehouse uses the usual values $k_1 = 1.2$ and $b = 0.75$.
 
 A package has several **fields**, and a match in some fields says more than
 in others. Each field is scored separately and the scores are added with
-weights [@robertson2004bm25f]:
+these weights (a simpler alternative to BM25F [@robertson2004bm25f]; see
+[below](#where-the-warehouse-differs-from-the-textbook-methods)):
 
 | Field | Weight |
 |---|---|
@@ -114,8 +117,8 @@ $$
 \qquad k = 60
 $$
 
-$k = 60$ is the value from the original paper and the default in
-search engines that use RRF.
+$k = 60$ is the value from the original paper, and the default in
+Elasticsearch and OpenSearch.
 
 | Package | Claude's rank | Keyword rank | RRF score |
 |---|---|---|---|
@@ -135,7 +138,7 @@ This means:
 RRF is the standard way to combine keyword and AI rankings in hybrid search,
 for example in
 [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/rrf.html),
-[OpenSearch](https://opensearch.org/docs/latest/search-plugins/search-relevance/reciprocal-rank-fusion/),
+[OpenSearch](https://docs.opensearch.org/latest/search-plugins/search-pipelines/score-ranker-processor/),
 [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking)
 and [MongoDB Atlas](https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/vector-search-with-full-text-search/).
 
@@ -149,14 +152,16 @@ ranking, in keyword order, up to 100 results.
 
 ## If the AI search is unavailable
 
-If Claude can't be reached (for example, it is overloaded or the request
-fails), there is only one ranking left, so no fusion is needed: the results
+If Claude can't be used (the request fails, or there's no reply within 10
+seconds), there is only one ranking left, so no fusion is needed: the results
 are the BM25 keyword ranking of your query from step 3, up to 100 packages.
 The page shows a notice that these are keyword results.
 
-Only if The Warehouse's search service itself can't be reached does the page
-search the package index in your browser instead, with
-[Fuse.js](https://fusejs.io), a fuzzy keyword search that tolerates typos.
+The page searches the package index in your browser instead, with
+[Fuse.js](https://fusejs.io), a fuzzy keyword search that tolerates typos,
+when The Warehouse's search service itself doesn't answer: it can't be
+reached, returns an error, doesn't respond within 15 seconds, is busy
+(too many searches in a short time) or finds no packages.
 
 ## Where The Warehouse differs from the textbook methods
 
@@ -169,10 +174,13 @@ search the package index in your browser instead, with
   such as *-s*, *-es*, *-ing* and *-ed*, rather than with a full stemmer such
   as Porter's.
 - **Small adjustments to BM25.** An exact package-name match gets a large
-  bonus, and packages get a very small boost (at most 0.1) from their
-  R-universe quality score.
+  bonus (+50). Packages that have an R-universe score (about 1 in 9) get a
+  fixed +0.1, which only separates near-ties.
 - **Tie-breaking.** Standard RRF doesn't say how to order equal scores; The
   Warehouse uses the broader keyword ranking.
+- **Pool sizes.** The top 10 keyword matches are fused with Claude's
+  suggestions (up to 20). These sizes were chosen by testing, not taken from
+  the literature.
 
 ## How it was tested
 
