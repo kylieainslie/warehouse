@@ -150,11 +150,7 @@
     "stars": 1510,
     "primary_category": "tidyverse",
     "source_universe": "tidyverse",
-    "search_text": "rvest Easily Harvest (Scrape) Web Pages Wrappers around the 'xml2' and 'httr' packages to make it\neasy to download, then manipulate, HTML and XML. %>% back follow_link forward google_form guess_encoding html_attr html_attrs html_children html_element html_elements html_encoding_guess html_form html_form_set html_form_submit html_name html_node html_nodes html_session html_table html_text html_text2 is.session jump_to LiveHTML minimal_html read_html read_html_live repair_encoding session session_back session_follow_link session_forward session_history session_jump_to session_submit set_values submit_form url_absolute xml_node xml_nodes xml_tag html web-scraping",
-    "cran_version": "1.0.5",
-    "published": "2025-08-29",
-    "downloads": 343168,
-    "revdeps": 215
+    "search_text": "rvest Easily Harvest (Scrape) Web Pages Wrappers around the 'xml2' and 'httr' packages to make it\neasy to download, then manipulate, HTML and XML. %>% back follow_link forward google_form guess_encoding html_attr html_attrs html_children html_element html_elements html_encoding_guess html_form html_form_set html_form_submit html_name html_node html_nodes html_session html_table html_text html_text2 is.session jump_to LiveHTML minimal_html read_html read_html_live repair_encoding session session_back session_follow_link session_forward session_history session_jump_to session_submit set_values submit_form url_absolute xml_node xml_nodes xml_tag html web-scraping"
   },
   {
     "id": 693,
@@ -634,11 +630,7 @@
     "stars": 256,
     "primary_category": "tidyverse",
     "source_universe": "r-lib",
-    "search_text": "httr2 Perform HTTP Requests and Process the Responses Tools for creating and modifying HTTP requests, then\nperforming them and processing the results. 'httr2' is a modern\nre-imagining of 'httr' that uses a pipe-based interface and\nsolves more of the problems that API wrapping packages face. %>% curl_help curl_translate example_github_client example_url is_online iterate_with_cursor iterate_with_link_url iterate_with_offset jwt_claim jwt_encode_hmac jwt_encode_sig last_request last_request_json last_response last_response_json local_mocked_responses local_verbosity new_response oauth_cache_clear oauth_cache_path oauth_client oauth_client_req_auth oauth_client_req_auth_body oauth_client_req_auth_header oauth_client_req_auth_jwt_sig oauth_flow_auth_code oauth_flow_auth_code_listen oauth_flow_auth_code_parse oauth_flow_auth_code_pkce oauth_flow_auth_code_url oauth_flow_bearer_jwt oauth_flow_client_credentials oauth_flow_device oauth_flow_password oauth_flow_refresh oauth_flow_token_exchange oauth_redirect_uri oauth_token oauth_token_cached obfuscate obfuscated req_auth_aws_v4 req_auth_basic req_auth_bearer_token req_body_file req_body_form req_body_json req_body_json_modify req_body_multipart req_body_raw req_cache req_cookie_preserve req_cookies_set req_dry_run req_error req_get_body req_get_body_type req_get_headers req_get_method req_get_url req_headers req_headers_redacted req_method req_oauth req_oauth_auth_code req_oauth_bearer_jwt req_oauth_client_credentials req_oauth_device req_oauth_password req_oauth_refresh req_oauth_token_exchange req_options req_perform req_perform_connection req_perform_iterative req_perform_parallel req_perform_promise req_perform_sequential req_perform_stream req_progress req_proxy req_retry req_template req_throttle req_timeout req_url req_url_path req_url_path_append req_url_query req_url_relative req_user_agent req_verbose request resp_body_html resp_body_json resp_body_raw resp_body_string resp_body_xml resp_check_content_type resp_check_status resp_content_type resp_date resp_encoding resp_has_body resp_header resp_header_exists resp_headers resp_is_error resp_link_url resp_raw resp_request resp_retry_after resp_status resp_status_desc resp_stream_aws resp_stream_is_complete resp_stream_lines resp_stream_raw resp_stream_sse resp_timing resp_url resp_url_path resp_url_queries resp_url_query response response_json resps_data resps_failures resps_ok resps_requests resps_successes secret_decrypt secret_decrypt_file secret_encrypt secret_encrypt_file secret_has_key secret_make_key secret_read_rds secret_write_rds signal_total_pages StreamingBody throttle_status url_build url_modify url_modify_query url_modify_relative url_parse url_query_build url_query_parse with_mocked_responses with_verbosity http",
-    "cran_version": "1.3.0",
-    "published": "2026-07-13",
-    "downloads": 412496,
-    "revdeps": 585
+    "search_text": "httr2 Perform HTTP Requests and Process the Responses Tools for creating and modifying HTTP requests, then\nperforming them and processing the results. 'httr2' is a modern\nre-imagining of 'httr' that uses a pipe-based interface and\nsolves more of the problems that API wrapping packages face. %>% curl_help curl_translate example_github_client example_url is_online iterate_with_cursor iterate_with_link_url iterate_with_offset jwt_claim jwt_encode_hmac jwt_encode_sig last_request last_request_json last_response last_response_json local_mocked_responses local_verbosity new_response oauth_cache_clear oauth_cache_path oauth_client oauth_client_req_auth oauth_client_req_auth_body oauth_client_req_auth_header oauth_client_req_auth_jwt_sig oauth_flow_auth_code oauth_flow_auth_code_listen oauth_flow_auth_code_parse oauth_flow_auth_code_pkce oauth_flow_auth_code_url oauth_flow_bearer_jwt oauth_flow_client_credentials oauth_flow_device oauth_flow_password oauth_flow_refresh oauth_flow_token_exchange oauth_redirect_uri oauth_token oauth_token_cached obfuscate obfuscated req_auth_aws_v4 req_auth_basic req_auth_bearer_token req_body_file req_body_form req_body_json req_body_json_modify req_body_multipart req_body_raw req_cache req_cookie_preserve req_cookies_set req_dry_run req_error req_get_body req_get_body_type req_get_headers req_get_method req_get_url req_headers req_headers_redacted req_method req_oauth req_oauth_auth_code req_oauth_bearer_jwt req_oauth_client_credentials req_oauth_device req_oauth_password req_oauth_refresh req_oauth_token_exchange req_options req_perform req_perform_connection req_perform_iterative req_perform_parallel req_perform_promise req_perform_sequential req_perform_stream req_progress req_proxy req_retry req_template req_throttle req_timeout req_url req_url_path req_url_path_append req_url_query req_url_relative req_user_agent req_verbose request resp_body_html resp_body_json resp_body_raw resp_body_string resp_body_xml resp_check_content_type resp_check_status resp_content_type resp_date resp_encoding resp_has_body resp_header resp_header_exists resp_headers resp_is_error resp_link_url resp_raw resp_request resp_retry_after resp_status resp_status_desc resp_stream_aws resp_stream_is_complete resp_stream_lines resp_stream_raw resp_stream_sse resp_timing resp_url resp_url_path resp_url_queries resp_url_query response response_json resps_data resps_failures resps_ok resps_requests resps_successes secret_decrypt secret_decrypt_file secret_encrypt secret_encrypt_file secret_has_key secret_make_key secret_read_rds secret_write_rds signal_total_pages StreamingBody throttle_status url_build url_modify url_modify_query url_modify_relative url_parse url_query_build url_query_parse with_mocked_responses with_verbosity http"
   },
   {
     "id": 1130,
@@ -734,11 +726,7 @@
     "stars": 68,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "robotstxt A 'robots.txt' Parser and 'Webbot'/'Spider'/'Crawler'\nPermissions Checker Provides functions to download and parse 'robots.txt'\nfiles. Ultimately the package makes it easy to check if bots\n(spiders, crawler, scrapers, ...) are allowed to access\nspecific resources on a domain. %>% get_robotstxt get_robotstxt_http_get get_robotstxts is_valid_robotstxt on_client_error_default on_domain_change_default on_file_type_mismatch_default on_not_found_default on_redirect_default on_server_error_default on_sub_domain_change_default on_suspect_content_default parse_robotstxt paths_allowed request_handler_handler robotstxt rt_last_http rt_request_handler crawler peer-reviewed robotstxt scraper spider webscraping",
-    "cran_version": "0.7.15",
-    "published": "2024-08-29",
-    "downloads": 1884,
-    "revdeps": 1
+    "search_text": "robotstxt A 'robots.txt' Parser and 'Webbot'/'Spider'/'Crawler'\nPermissions Checker Provides functions to download and parse 'robots.txt'\nfiles. Ultimately the package makes it easy to check if bots\n(spiders, crawler, scrapers, ...) are allowed to access\nspecific resources on a domain. %>% get_robotstxt get_robotstxt_http_get get_robotstxts is_valid_robotstxt on_client_error_default on_domain_change_default on_file_type_mismatch_default on_not_found_default on_redirect_default on_server_error_default on_sub_domain_change_default on_suspect_content_default parse_robotstxt paths_allowed request_handler_handler robotstxt rt_last_http rt_request_handler crawler peer-reviewed robotstxt scraper spider webscraping"
   },
   {
     "id": 898,
@@ -810,11 +798,7 @@
     "stars": 15,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "oai General Purpose 'Oai-PMH' Services Client A general purpose client to work with any 'OAI-PMH' (Open\nArchives Initiative Protocol for 'Metadata' Harvesting)\nservice. The 'OAI-PMH' protocol is described at\n<http://www.openarchives.org/OAI/openarchivesprotocol.html>.\nFunctions are provided to work with the 'OAI-PMH' verbs:\n'GetRecord', 'Identify', 'ListIdentifiers',\n'ListMetadataFormats', 'ListRecords', and 'ListSets'. count_identifiers dump_raw_to_db dump_raw_to_txt dump_to_rds get_records id list_identifiers list_metadataformats list_records list_sets load_providers oai_available update_providers data-access oai-pmh peer-reviewed scholarly-api",
-    "cran_version": "0.4.0",
-    "published": "2022-11-10",
-    "downloads": 8480,
-    "revdeps": 4
+    "search_text": "oai General Purpose 'Oai-PMH' Services Client A general purpose client to work with any 'OAI-PMH' (Open\nArchives Initiative Protocol for 'Metadata' Harvesting)\nservice. The 'OAI-PMH' protocol is described at\n<http://www.openarchives.org/OAI/openarchivesprotocol.html>.\nFunctions are provided to work with the 'OAI-PMH' verbs:\n'GetRecord', 'Identify', 'ListIdentifiers',\n'ListMetadataFormats', 'ListRecords', and 'ListSets'. count_identifiers dump_raw_to_db dump_raw_to_txt dump_to_rds get_records id list_identifiers list_metadataformats list_records list_sets load_providers oai_available update_providers data-access oai-pmh peer-reviewed scholarly-api"
   },
   {
     "id": 174,
@@ -874,11 +858,7 @@
     "stars": 13,
     "primary_category": "ropensci",
     "source_universe": "ropensci",
-    "search_text": "Rpolyhedra Polyhedra Database A polyhedra database scraped from various sources as R6\nobjects and 'rgl' visualizing capabilities. genLogger getAvailablePolyhedra getAvailableSources getLogger getPolyhedraObject getPolyhedron loggerSetupFile mutate_cond polyhedronToXML switchToFullDatabase geometry polyhedra-database rgl",
-    "cran_version": "0.6.0",
-    "published": "2026-06-18",
-    "downloads": 667,
-    "revdeps": 0
+    "search_text": "Rpolyhedra Polyhedra Database A polyhedra database scraped from various sources as R6\nobjects and 'rgl' visualizing capabilities. genLogger getAvailablePolyhedra getAvailableSources getLogger getPolyhedraObject getPolyhedron loggerSetupFile mutate_cond polyhedronToXML switchToFullDatabase geometry polyhedra-database rgl"
   },
   {
     "id": 522,
@@ -1301,11 +1281,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "SchoolDataIT Retrieve, Harmonise and Map Open Data Regarding the Italian\nSchool System Compiles and displays the available data sets regarding the Italian school system, with a focus on the infrastructural aspects.\n    Input datasets are downloaded from the web, with the aim of updating everything to real time.  \n    The functions are divided in four main modules, namely \n    'Get', to scrape raw data from the web\n    'Util', various utilities needed to process raw data\n    'Group', to aggregate data at the municipality or province level\n    'Map', to visualize the output datasets.  ",
-    "cran_version": "0.2.13",
-    "published": "2026-05-14",
-    "downloads": 609,
-    "revdeps": 0
+    "search_text": "SchoolDataIT Retrieve, Harmonise and Map Open Data Regarding the Italian\nSchool System Compiles and displays the available data sets regarding the Italian school system, with a focus on the infrastructural aspects.\n    Input datasets are downloaded from the web, with the aim of updating everything to real time.  \n    The functions are divided in four main modules, namely \n    'Get', to scrape raw data from the web\n    'Util', various utilities needed to process raw data\n    'Group', to aggregate data at the municipality or province level\n    'Map', to visualize the output datasets.  "
   },
   {
     "id": 877,
@@ -1324,11 +1300,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "nhlscraper Scraper for National Hockey League Data Scrapes and cleans data from the 'NHL' and 'ESPN' APIs into data.frames and lists. Wraps 125+ endpoints documented in <https://github.com/RentoSaijo/nhlscraper/wiki> from high-level multi-season summaries and award winners to low-level decisecond replays and bookmakers' odds, making them more accessible. Features cleaning and visualization tools, primarily for play-by-plays.  ",
-    "cran_version": "0.7.0",
-    "published": "2026-06-28",
-    "downloads": 656,
-    "revdeps": 0
+    "search_text": "nhlscraper Scraper for National Hockey League Data Scrapes and cleans data from the 'NHL' and 'ESPN' APIs into data.frames and lists. Wraps 125+ endpoints documented in <https://github.com/RentoSaijo/nhlscraper/wiki> from high-level multi-season summaries and award winners to low-level decisecond replays and bookmakers' odds, making them more accessible. Features cleaning and visualization tools, primarily for play-by-plays.  "
   },
   {
     "id": 1554,
@@ -1347,11 +1319,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "AMPLE Shiny Apps to Support Capacity Building on Harvest Control Rules Three Shiny apps are provided that introduce Harvest Control Rules (HCR) for fisheries management.\n    'Introduction to HCRs' provides a simple overview to how HCRs work. Users are able to select their own HCR and\n    step through its performance, year by year. Biological variability and estimation uncertainty are introduced.\n    'Measuring performance' builds on the previous app and introduces the idea of using performance indicators\n    to measure HCR performance.\n    'Comparing performance' allows multiple HCRs to be created and tested, and their performance compared so that the\n    preferred HCR can be selected.  ",
-    "cran_version": "1.0.2",
-    "published": "2023-09-29",
-    "downloads": 629,
-    "revdeps": 0
+    "search_text": "AMPLE Shiny Apps to Support Capacity Building on Harvest Control Rules Three Shiny apps are provided that introduce Harvest Control Rules (HCR) for fisheries management.\n    'Introduction to HCRs' provides a simple overview to how HCRs work. Users are able to select their own HCR and\n    step through its performance, year by year. Biological variability and estimation uncertainty are introduced.\n    'Measuring performance' builds on the previous app and introduces the idea of using performance indicators\n    to measure HCR performance.\n    'Comparing performance' allows multiple HCRs to be created and tested, and their performance compared so that the\n    preferred HCR can be selected.  "
   },
   {
     "id": 1759,
@@ -1370,11 +1338,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "AzureAuth Authentication Services for Azure Active Directory Provides Azure Active Directory (AAD) authentication functionality for R users of Microsoft's 'Azure' cloud <https://azure.microsoft.com/>. Use this package to obtain 'OAuth' 2.0 tokens for services including Azure Resource Manager, Azure Storage and others. It supports both AAD v1.0 and v2.0, as well as multiple authentication methods, including device code and resource owner grant. Tokens are cached in a user-specific directory obtained using the 'rappdirs' package. The interface is based on the 'OAuth' framework in the 'httr' package, but customised and streamlined for Azure. Part of the 'AzureR' family of packages.  ",
-    "cran_version": "1.3.5",
-    "published": "2026-08-29",
-    "downloads": 35267,
-    "revdeps": 10
+    "search_text": "AzureAuth Authentication Services for Azure Active Directory Provides Azure Active Directory (AAD) authentication functionality for R users of Microsoft's 'Azure' cloud <https://azure.microsoft.com/>. Use this package to obtain 'OAuth' 2.0 tokens for services including Azure Resource Manager, Azure Storage and others. It supports both AAD v1.0 and v2.0, as well as multiple authentication methods, including device code and resource owner grant. Tokens are cached in a user-specific directory obtained using the 'rappdirs' package. The interface is based on the 'OAuth' framework in the 'httr' package, but customised and streamlined for Azure. Part of the 'AzureR' family of packages.  "
   },
   {
     "id": 1790,
@@ -1393,11 +1357,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "BAwiR Analysis of Basketball Data Collection of tools to work with European basketball data. Functions available are related to friendly \n\tweb scraping, data management and visualization. Data were obtained from <https://www.euroleaguebasketball.net/euroleague/>, \n\t<https://www.euroleaguebasketball.net/eurocup/> and <https://www.acb.com/>, following the instructions \n        of their respectives robots.txt files, when available. Box score data are available for the three leagues. \n\tPlay-by-play and spatial shooting data are also available for the Spanish league. Methods for analysis include a \n\tpopulation pyramid, 2D plots, circular plots of players' percentiles, plots of players' monthly/yearly stats, \n\tteam heatmaps, team shooting plots, team four factors plots, cross-tables with the results of regular season games,\n\tmaps of nationalities, combinations of lineups, possessions-related variables, timeouts,\n\tperformance by periods, personal fouls, offensive rebounds and different types of shooting charts. \n\tPlease see Vinue (2020) <doi:10.1089/big.2018.0124> and Vinue (2024) <doi:10.1089/big.2023.0177>.   ",
-    "cran_version": "1.5.6",
-    "published": "2026-10-13",
-    "downloads": 981,
-    "revdeps": 0
+    "search_text": "BAwiR Analysis of Basketball Data Collection of tools to work with European basketball data. Functions available are related to friendly \n\tweb scraping, data management and visualization. Data were obtained from <https://www.euroleaguebasketball.net/euroleague/>, \n\t<https://www.euroleaguebasketball.net/eurocup/> and <https://www.acb.com/>, following the instructions \n        of their respectives robots.txt files, when available. Box score data are available for the three leagues. \n\tPlay-by-play and spatial shooting data are also available for the Spanish league. Methods for analysis include a \n\tpopulation pyramid, 2D plots, circular plots of players' percentiles, plots of players' monthly/yearly stats, \n\tteam heatmaps, team shooting plots, team four factors plots, cross-tables with the results of regular season games,\n\tmaps of nationalities, combinations of lineups, possessions-related variables, timeouts,\n\tperformance by periods, personal fouls, offensive rebounds and different types of shooting charts. \n\tPlease see Vinue (2020) <doi:10.1089/big.2018.0124> and Vinue (2024) <doi:10.1089/big.2023.0177>.   "
   },
   {
     "id": 2064,
@@ -1416,11 +1376,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "BigDataPE Secure and Intuitive Access to 'BigDataPE' 'API' Datasets Designed to simplify the process of retrieving datasets from the 'Big Data PE' platform using secure token-based authentication. It provides functions for securely storing, retrieving, and managing tokens associated with specific datasets, as well as fetching and processing data using the 'httr2' package.   ",
-    "cran_version": "0.3.0",
-    "published": "2026-10-01",
-    "downloads": 543,
-    "revdeps": 0
+    "search_text": "BigDataPE Secure and Intuitive Access to 'BigDataPE' 'API' Datasets Designed to simplify the process of retrieving datasets from the 'Big Data PE' platform using secure token-based authentication. It provides functions for securely storing, retrieving, and managing tokens associated with specific datasets, as well as fetching and processing data using the 'httr2' package.   "
   },
   {
     "id": 3358,
@@ -1439,11 +1395,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "FESta Fishing Effort Standardisation Original idea was presented in the reference paper. Varghese et al. (2020, 74(1):35-42) \"Bayesian State-space Implementation of Schaefer Production Model for Assessment of Stock Status for Multi-gear Fishery\". Marine fisheries governance and management practices are very essential to ensure the sustainability of the marine resources. A widely accepted resource management strategy towards this is to derive sustainable fish harvest levels based on the status of marine fish stock. Various fish stock assessment models that describe the biomass dynamics using time series data on fish catch and fishing effort are generally used for this purpose. In the scenario of complex multi-species marine fishery in which different species are caught by a number of fishing gears and each gear harvests a number of species make it difficult to obtain the fishing effort corresponding to each fish species. Since the capacity of the gears varies, the effort made to catch a resource cannot be considered as the sum of efforts expended by different fishing gears. This necessitates standardisation of fishing effort in unit base.  ",
-    "cran_version": "1.0.2",
-    "published": "2026-08-20",
-    "downloads": 558,
-    "revdeps": 0
+    "search_text": "FESta Fishing Effort Standardisation Original idea was presented in the reference paper. Varghese et al. (2020, 74(1):35-42) \"Bayesian State-space Implementation of Schaefer Production Model for Assessment of Stock Status for Multi-gear Fishery\". Marine fisheries governance and management practices are very essential to ensure the sustainability of the marine resources. A widely accepted resource management strategy towards this is to derive sustainable fish harvest levels based on the status of marine fish stock. Various fish stock assessment models that describe the biomass dynamics using time series data on fish catch and fishing effort are generally used for this purpose. In the scenario of complex multi-species marine fishery in which different species are caught by a number of fishing gears and each gear harvests a number of species make it difficult to obtain the fishing effort corresponding to each fish species. Since the capacity of the gears varies, the effort made to catch a resource cannot be considered as the sum of efforts expended by different fishing gears. This necessitates standardisation of fishing effort in unit base.  "
   },
   {
     "id": 3478,
@@ -1462,11 +1414,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "FinNet Quickly Build and Manipulate Financial Networks Providing classes, methods, and functions to deal with financial networks. \n    Users can easily store information about both physical and legal persons by using pre-made classes that are studied for integration with scraping packages such as 'rvest' and 'RSelenium'.\n    Moreover, the package assists in creating various types of financial networks depending on the type of relation between its units depending on the relation under scrutiny (ownership, board interlocks, etc.), the desired tie type (valued or binary), and renders them in the most common formats (adjacency matrix, incidence matrix, edge list, 'igraph', 'network').\n    There are also ad-hoc functions for the Fiedler value, global network efficiency, and cascade-failure analysis.  ",
-    "cran_version": "0.2.1",
-    "published": "2024-10-31",
-    "downloads": 651,
-    "revdeps": 0
+    "search_text": "FinNet Quickly Build and Manipulate Financial Networks Providing classes, methods, and functions to deal with financial networks. \n    Users can easily store information about both physical and legal persons by using pre-made classes that are studied for integration with scraping packages such as 'rvest' and 'RSelenium'.\n    Moreover, the package assists in creating various types of financial networks depending on the type of relation between its units depending on the relation under scrutiny (ownership, board interlocks, etc.), the desired tie type (valued or binary), and renders them in the most common formats (adjacency matrix, incidence matrix, edge list, 'igraph', 'network').\n    There are also ad-hoc functions for the Fiedler value, global network efficiency, and cascade-failure analysis.  "
   },
   {
     "id": 3876,
@@ -1504,11 +1452,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "Harvest.Tree Harvest the Classification Tree Aimed at applying the Harvest classification tree algorithm, modified algorithm of classic classification tree.The harvested tree has advantage of deleting redundant rules in trees, leading to a simplify and more efficient tree model.It was firstly used in drug discovery field, but it also performs well in other kinds of data, especially when the region of a class is disconnected. This package also improves the basic harvest classification tree algorithm by extending the field of data of algorithm to both continuous and categorical variables. To learn more about the harvest classification tree algorithm, you can go to http://www.stat.ubc.ca/Research/TechReports/techreports/220.pdf for more information.   ",
-    "cran_version": "1.1",
-    "published": "2015-07-31",
-    "downloads": 503,
-    "revdeps": 0
+    "search_text": "Harvest.Tree Harvest the Classification Tree Aimed at applying the Harvest classification tree algorithm, modified algorithm of classic classification tree.The harvested tree has advantage of deleting redundant rules in trees, leading to a simplify and more efficient tree model.It was firstly used in drug discovery field, but it also performs well in other kinds of data, especially when the region of a class is disconnected. This package also improves the basic harvest classification tree algorithm by extending the field of data of algorithm to both continuous and categorical variables. To learn more about the harvest classification tree algorithm, you can go to http://www.stat.ubc.ca/Research/TechReports/techreports/220.pdf for more information.   "
   },
   {
     "id": 4719,
@@ -1527,11 +1471,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "MDPIexploreR Web Scraping and Bibliometric Analysis of MDPI Journals Provides comprehensive tools to scrape and analyze data from the MDPI journals. It allows users to extract metrics such as submission-to-acceptance times, article types, and whether articles are part of special issues. The package can also visualize this information through plots. Additionally, 'MDPIexploreR' offers tools to explore patterns of self-citations within articles and provides insights into guest-edited special issues.  ",
-    "cran_version": "0.3.0",
-    "published": "2025-03-19",
-    "downloads": 422,
-    "revdeps": 0
+    "search_text": "MDPIexploreR Web Scraping and Bibliometric Analysis of MDPI Journals Provides comprehensive tools to scrape and analyze data from the MDPI journals. It allows users to extract metrics such as submission-to-acceptance times, article types, and whether articles are part of special issues. The package can also visualize this information through plots. Additionally, 'MDPIexploreR' offers tools to explore patterns of self-citations within articles and provides insights into guest-edited special issues.  "
   },
   {
     "id": 4797,
@@ -1550,11 +1490,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "MLFS Machine Learning Forest Simulator Climate-sensitive, single-tree forest simulator based on\n  data-driven machine learning. It simulates the main forest processes\u2014\n  radial growth, height growth, mortality, crown recession, regeneration,\n  and harvesting\u2014so users can assess stand development under climate and\n  management scenarios. The height model is described by Skudnik and\n  Jev\u0161enak (2022) <doi:10.1016/j.foreco.2022.120017>, the basal-area\n  increment model by Jev\u0161enak and Skudnik (2021) <doi:10.1016/j.foreco.2020.118601>,\n  and an overview of the MLFS package, workflow, and applications is\n  provided by Jev\u0161enak, Arni\u010d, Krajnc, and Skudnik (2023), Ecological\n  Informatics <doi:10.1016/j.ecoinf.2023.102115>.  ",
-    "cran_version": "0.4.3",
-    "published": "2025-09-01",
-    "downloads": 567,
-    "revdeps": 0
+    "search_text": "MLFS Machine Learning Forest Simulator Climate-sensitive, single-tree forest simulator based on\n  data-driven machine learning. It simulates the main forest processes\u2014\n  radial growth, height growth, mortality, crown recession, regeneration,\n  and harvesting\u2014so users can assess stand development under climate and\n  management scenarios. The height model is described by Skudnik and\n  Jev\u0161enak (2022) <doi:10.1016/j.foreco.2022.120017>, the basal-area\n  increment model by Jev\u0161enak and Skudnik (2021) <doi:10.1016/j.foreco.2020.118601>,\n  and an overview of the MLFS package, workflow, and applications is\n  provided by Jev\u0161enak, Arni\u010d, Krajnc, and Skudnik (2023), Ecological\n  Informatics <doi:10.1016/j.ecoinf.2023.102115>.  "
   },
   {
     "id": 5025,
@@ -1573,11 +1509,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "MetaUtility Utility Functions for Conducting and Interpreting Meta-Analyses Contains functions to estimate the proportion of effects stronger than a threshold\n    of scientific importance (function prop_stronger), to nonparametrically characterize the distribution of effects in a meta-analysis (calib_ests, pct_pval),\n    to make effect size conversions (r_to_d, r_to_z, z_to_r, d_to_logRR), to compute and format inference in a meta-analysis (format_CI, format_stat, tau_CI), to scrape results from \n    existing meta-analyses for re-analysis (scrape_meta, parse_CI_string, ci_to_var).  ",
-    "cran_version": "2.1.2",
-    "published": "2021-10-30",
-    "downloads": 2921,
-    "revdeps": 1
+    "search_text": "MetaUtility Utility Functions for Conducting and Interpreting Meta-Analyses Contains functions to estimate the proportion of effects stronger than a threshold\n    of scientific importance (function prop_stronger), to nonparametrically characterize the distribution of effects in a meta-analysis (calib_ests, pct_pval),\n    to make effect size conversions (r_to_d, r_to_z, z_to_r, d_to_logRR), to compute and format inference in a meta-analysis (format_CI, format_stat, tau_CI), to scrape results from \n    existing meta-analyses for re-analysis (scrape_meta, parse_CI_string, ci_to_var).  "
   },
   {
     "id": 5225,
@@ -1596,11 +1528,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "NHSDataDictionaRy NHS Data Dictionary Toolset for NHS Lookups Providing a common set of simplified web scraping tools for working with the NHS Data Dictionary <https://datadictionary.nhs.uk/data_elements_overview.html>.\n    The intended usage is to access the data elements section of the NHS Data Dictionary to access key lookups.\n    The benefits of having it in this package are that the lookups are the live lookups on the website and will not need to be maintained.\n    This package was commissioned by the NHS-R community <https://nhsrcommunity.com/> to provide this consistency of lookups.\n    The OpenSafely lookups have now been added <https://www.opencodelists.org/docs/>.  ",
-    "cran_version": "1.2.5",
-    "published": "2021-07-09",
-    "downloads": 525,
-    "revdeps": 0
+    "search_text": "NHSDataDictionaRy NHS Data Dictionary Toolset for NHS Lookups Providing a common set of simplified web scraping tools for working with the NHS Data Dictionary <https://datadictionary.nhs.uk/data_elements_overview.html>.\n    The intended usage is to access the data elements section of the NHS Data Dictionary to access key lookups.\n    The benefits of having it in this package are that the lookups are the live lookups on the website and will not need to be maintained.\n    This package was commissioned by the NHS-R community <https://nhsrcommunity.com/> to provide this consistency of lookups.\n    The OpenSafely lookups have now been added <https://www.opencodelists.org/docs/>.  "
   },
   {
     "id": 5363,
@@ -1619,11 +1547,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "OAIHarvester Harvest Metadata Using OAI-PMH Version 2.0 \n  Harvest metadata using the Open Archives Initiative Protocol for Metadata\n  Harvesting (OAI-PMH) version 2.0 (for more information, see\n  <https://www.openarchives.org/OAI/openarchivesprotocol.html>).  ",
-    "cran_version": "0.3-6",
-    "published": "2026-11-14",
-    "downloads": 2450,
-    "revdeps": 0
+    "search_text": "OAIHarvester Harvest Metadata Using OAI-PMH Version 2.0 \n  Harvest metadata using the Open Archives Initiative Protocol for Metadata\n  Harvesting (OAI-PMH) version 2.0 (for more information, see\n  <https://www.openarchives.org/OAI/openarchivesprotocol.html>).  "
   },
   {
     "id": 5371,
@@ -1642,11 +1566,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "OCSdata Download Data from the 'Open Case Studies' Repository \n    Provides functions to access and download data from the 'Open Case Studies' <https://www.opencasestudies.org/> \n    repositories on 'GitHub' <https://github.com/opencasestudies>. Different functions enable \n    users to grab the data they need at different sections in the case study, as well as \n    download the whole case study repository. All the user needs to do is input the name of \n    the case study being worked on. The package relies on the httr::GET() function to access\n    files through the 'GitHub' API. The functions usethis::use_zip() and usethis::create_from_github() \n    are used to clone and/or download the case study repositories. To cite an individual case study,\n    please see the respective 'README' file at <https://github.com/opencasestudies/>.\n    <https://github.com/opencasestudies/ocs-bp-rural-and-urban-obesity> \n    <https://github.com/opencasestudies/ocs-bp-air-pollution>\n    <https://github.com/opencasestudies/ocs-bp-vaping-case-study>\n    <https://github.com/opencasestudies/ocs-bp-opioid-rural-urban>\n    <https://github.com/opencasestudies/ocs-bp-RTC-wrangling>\n    <https://github.com/opencasestudies/ocs-bp-RTC-analysis>\n    <https://github.com/opencasestudies/ocs-bp-youth-disconnection>\n    <https://github.com/opencasestudies/ocs-bp-youth-mental-health>\n    <https://github.com/opencasestudies/ocs-bp-school-shootings-dashboard>\n    <https://github.com/opencasestudies/ocs-bp-co2-emissions>\n    <https://github.com/opencasestudies/ocs-bp-diet>.  ",
-    "cran_version": "1.0.2",
-    "published": "2021-08-20",
-    "downloads": 535,
-    "revdeps": 0
+    "search_text": "OCSdata Download Data from the 'Open Case Studies' Repository \n    Provides functions to access and download data from the 'Open Case Studies' <https://www.opencasestudies.org/> \n    repositories on 'GitHub' <https://github.com/opencasestudies>. Different functions enable \n    users to grab the data they need at different sections in the case study, as well as \n    download the whole case study repository. All the user needs to do is input the name of \n    the case study being worked on. The package relies on the httr::GET() function to access\n    files through the 'GitHub' API. The functions usethis::use_zip() and usethis::create_from_github() \n    are used to clone and/or download the case study repositories. To cite an individual case study,\n    please see the respective 'README' file at <https://github.com/opencasestudies/>.\n    <https://github.com/opencasestudies/ocs-bp-rural-and-urban-obesity> \n    <https://github.com/opencasestudies/ocs-bp-air-pollution>\n    <https://github.com/opencasestudies/ocs-bp-vaping-case-study>\n    <https://github.com/opencasestudies/ocs-bp-opioid-rural-urban>\n    <https://github.com/opencasestudies/ocs-bp-RTC-wrangling>\n    <https://github.com/opencasestudies/ocs-bp-RTC-analysis>\n    <https://github.com/opencasestudies/ocs-bp-youth-disconnection>\n    <https://github.com/opencasestudies/ocs-bp-youth-mental-health>\n    <https://github.com/opencasestudies/ocs-bp-school-shootings-dashboard>\n    <https://github.com/opencasestudies/ocs-bp-co2-emissions>\n    <https://github.com/opencasestudies/ocs-bp-diet>.  "
   },
   {
     "id": 5735,
@@ -1665,11 +1585,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "PacketLLM Interactive 'OpenAI' Model Integration in 'RStudio' Offers an interactive 'RStudio' gadget interface for communicating \n    with 'OpenAI' large language models (e.g., 'gpt-5', 'gpt-5-mini', 'gpt-5-nano') \n    (<https://platform.openai.com/docs/api-reference>). \n    Enables users to conduct multiple chat conversations simultaneously in \n    separate tabs. Supports uploading local files (R, PDF, DOCX) to provide \n    context for the models. Allows per-conversation configuration of system \n    messages (where supported by the model). API interactions via the 'httr' \n    package are performed asynchronously using 'promises' and 'future' to avoid \n    blocking the R console. Useful for tasks like code generation, text \n    summarization, and document analysis directly within the 'RStudio' environment. \n    Requires an 'OpenAI' API key set as an environment variable.  ",
-    "cran_version": "0.1.3",
-    "published": "2026-06-29",
-    "downloads": 597,
-    "revdeps": 0
+    "search_text": "PacketLLM Interactive 'OpenAI' Model Integration in 'RStudio' Offers an interactive 'RStudio' gadget interface for communicating \n    with 'OpenAI' large language models (e.g., 'gpt-5', 'gpt-5-mini', 'gpt-5-nano') \n    (<https://platform.openai.com/docs/api-reference>). \n    Enables users to conduct multiple chat conversations simultaneously in \n    separate tabs. Supports uploading local files (R, PDF, DOCX) to provide \n    context for the models. Allows per-conversation configuration of system \n    messages (where supported by the model). API interactions via the 'httr' \n    package are performed asynchronously using 'promises' and 'future' to avoid \n    blocking the R console. Useful for tasks like code generation, text \n    summarization, and document analysis directly within the 'RStudio' environment. \n    Requires an 'OpenAI' API key set as an environment variable.  "
   },
   {
     "id": 5931,
@@ -1688,11 +1604,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ProSportsDraftData Professional Sports Draft Data We provide comprehensive draft data for major professional sports leagues, including the National Football League (NFL), National Basketball Association (NBA), and National Hockey League (NHL). It offers access to both historical and current draft data, allowing for detailed analysis and research on player biases and player performance. The package is useful for sports fans and researchers interested in identifying biases and trends within scouting reports. Created by web scraping data from leading websites that cover professional sports player scouting reports, the package allows users to filter and summarize data for analytical purposes. For further details on the methods used, please refer to Wickham (2022) \"rvest: Easily Harvest (Scrape) Web Pages\" <https://CRAN.R-project.org/package=rvest> and Harrison (2023) \"RSelenium: R Bindings for Selenium WebDriver\" <https://CRAN.R-project.org/package=RSelenium>.  ",
-    "cran_version": "1.0.3",
-    "published": "2024-09-03",
-    "downloads": 434,
-    "revdeps": 0
+    "search_text": "ProSportsDraftData Professional Sports Draft Data We provide comprehensive draft data for major professional sports leagues, including the National Football League (NFL), National Basketball Association (NBA), and National Hockey League (NHL). It offers access to both historical and current draft data, allowing for detailed analysis and research on player biases and player performance. The package is useful for sports fans and researchers interested in identifying biases and trends within scouting reports. Created by web scraping data from leading websites that cover professional sports player scouting reports, the package allows users to filter and summarize data for analytical purposes. For further details on the methods used, please refer to Wickham (2022) \"rvest: Easily Harvest (Scrape) Web Pages\" <https://CRAN.R-project.org/package=rvest> and Harrison (2023) \"RSelenium: R Bindings for Selenium WebDriver\" <https://CRAN.R-project.org/package=RSelenium>.  "
   },
   {
     "id": 6064,
@@ -1711,11 +1623,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "R2HTML HTML Exportation for R Objects Includes HTML function and methods to write in an HTML\n        file. Thus, making HTML reports is easy. Includes a function\n        that allows redirection on the fly, which appears to be very\n        useful for teaching purpose, as the student can keep a copy of\n        the produced output to keep all that he did during the course.\n        Package comes with a vignette describing how to write HTML\n        reports for statistical analysis. Finally, a driver for 'Sweave'\n        allows to parse HTML flat files containing R code and to\n        automatically write the corresponding outputs (tables and\n        graphs).  ",
-    "cran_version": "2.3.4",
-    "published": "2024-06-16",
-    "downloads": 4328,
-    "revdeps": 16
+    "search_text": "R2HTML HTML Exportation for R Objects Includes HTML function and methods to write in an HTML\n        file. Thus, making HTML reports is easy. Includes a function\n        that allows redirection on the fly, which appears to be very\n        useful for teaching purpose, as the student can keep a copy of\n        the produced output to keep all that he did during the course.\n        Package comes with a vignette describing how to write HTML\n        reports for statistical analysis. Finally, a driver for 'Sweave'\n        allows to parse HTML flat files containing R code and to\n        automatically write the corresponding outputs (tables and\n        graphs).  "
   },
   {
     "id": 6717,
@@ -1734,11 +1642,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "Rigma Access to the 'Figma' API The goal of Rigma is to provide a user friendly client to the\n    'Figma' API <https://www.figma.com/developers/api>. It uses the latest\n    `httr2` for a stable interface with the REST API. More than 20 methods\n    are provided to interact with 'Figma' files, and teams. Get design\n    data into R by reading published components and styles, converting and\n    downloading images, getting access to the full 'Figma' file as a\n    hierarchical data structure, and much more. Enhance your creativity\n    and streamline the application development by automating the\n    extraction, transformation, and loading of design data to your\n    applications and 'HTML' documents.  ",
-    "cran_version": "0.3.0",
-    "published": "2025-02-23",
-    "downloads": 472,
-    "revdeps": 0
+    "search_text": "Rigma Access to the 'Figma' API The goal of Rigma is to provide a user friendly client to the\n    'Figma' API <https://www.figma.com/developers/api>. It uses the latest\n    `httr2` for a stable interface with the REST API. More than 20 methods\n    are provided to interact with 'Figma' files, and teams. Get design\n    data into R by reading published components and styles, converting and\n    downloading images, getting access to the full 'Figma' file as a\n    hierarchical data structure, and much more. Enhance your creativity\n    and streamline the application development by automating the\n    extraction, transformation, and loading of design data to your\n    applications and 'HTML' documents.  "
   },
   {
     "id": 7324,
@@ -1757,11 +1661,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "SlotLim Catch Advice for Fisheries Managed by Harvest Slot Limits Catch advice for data-limited vertebrate and invertebrate \n    fisheries managed by harvest slot limits using the SlotLim harvest \n    control rule. The package accompanies the manuscript \"SlotLim: catch advice \n    for data-limited vertebrate and invertebrate fisheries managed by harvest \n    slot limits\" (Pritchard et al., in prep). Minimum data requirements: at \n    least two consecutive years of catch data, length\u2013frequency distributions, \n    and biomass or abundance indices (all from fishery-dependent sources); \n    species-specific growth rate parameters (either von Bertalanffy, Gompertz, \n    or Schnute); and either the natural mortality rate ('M') or the maximum \n    observed age ('tmax'), from which M is estimated. The following functions \n    have optional plotting capabilities that require 'ggplot2' installed: \n    prop_target(), TBA(), SAM(), catch_advice(), catch_adjust(), and \n    slotlim_once().  ",
-    "cran_version": "0.0.2",
-    "published": "2025-10-25",
-    "downloads": 339,
-    "revdeps": 0
+    "search_text": "SlotLim Catch Advice for Fisheries Managed by Harvest Slot Limits Catch advice for data-limited vertebrate and invertebrate \n    fisheries managed by harvest slot limits using the SlotLim harvest \n    control rule. The package accompanies the manuscript \"SlotLim: catch advice \n    for data-limited vertebrate and invertebrate fisheries managed by harvest \n    slot limits\" (Pritchard et al., in prep). Minimum data requirements: at \n    least two consecutive years of catch data, length\u2013frequency distributions, \n    and biomass or abundance indices (all from fishery-dependent sources); \n    species-specific growth rate parameters (either von Bertalanffy, Gompertz, \n    or Schnute); and either the natural mortality rate ('M') or the maximum \n    observed age ('tmax'), from which M is estimated. The following functions \n    have optional plotting capabilities that require 'ggplot2' installed: \n    prop_target(), TBA(), SAM(), catch_advice(), catch_adjust(), and \n    slotlim_once().  "
   },
   {
     "id": 7360,
@@ -1780,11 +1680,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "SouthParkRshiny Data and 'Shiny' Application for the Show 'SouthPark' Ratings, votes, swear words and sentiments are analysed for\n    the show 'SouthPark' through a 'Shiny' application after web scraping \n    from 'IMDB' and the website <https://southpark.fandom.com/wiki/South_Park_Archives>.  ",
-    "cran_version": "1.1.1",
-    "published": "2026-10-06",
-    "downloads": 505,
-    "revdeps": 0
+    "search_text": "SouthParkRshiny Data and 'Shiny' Application for the Show 'SouthPark' Ratings, votes, swear words and sentiments are analysed for\n    the show 'SouthPark' through a 'Shiny' application after web scraping \n    from 'IMDB' and the website <https://southpark.fandom.com/wiki/South_Park_Archives>.  "
   },
   {
     "id": 8342,
@@ -1803,11 +1699,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "affinity Raster Georeferencing, Grid Affine Transforms, Cell Abstraction Tools for raster georeferencing, grid affine transforms, and general raster logic. \n These functions provide converters between raster specifications, world vector, geotransform, \n 'RasterIO' window, and 'RasterIO window' in 'sf' package list format. There are functions to offset\n a matrix by padding any of four corners (useful for vectorizing neighbourhood operations), and\n helper functions to harvesting user clicks on a graphics device to use for simple georeferencing\n of images.  Methods used are available from <https://en.wikipedia.org/wiki/World_file> and\n <https://gdal.org/user/raster_data_model.html>.   ",
-    "cran_version": "0.2.5",
-    "published": "2021-06-02",
-    "downloads": 596,
-    "revdeps": 0
+    "search_text": "affinity Raster Georeferencing, Grid Affine Transforms, Cell Abstraction Tools for raster georeferencing, grid affine transforms, and general raster logic. \n These functions provide converters between raster specifications, world vector, geotransform, \n 'RasterIO' window, and 'RasterIO window' in 'sf' package list format. There are functions to offset\n a matrix by padding any of four corners (useful for vectorizing neighbourhood operations), and\n helper functions to harvesting user clicks on a graphics device to use for simple georeferencing\n of images.  Methods used are available from <https://en.wikipedia.org/wiki/World_file> and\n <https://gdal.org/user/raster_data_model.html>.   "
   },
   {
     "id": 8604,
@@ -1826,11 +1718,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "archiveRetriever Retrieve Archived Web Pages from the 'Internet Archive' Scraping content from archived web pages stored in\n    the 'Internet Archive' (<https://archive.org>) using a systematic\n    workflow.  Get an overview of the mementos available from the\n    respective homepage, retrieve the Urls and links of the page and\n    finally scrape the content. The final output is stored in tibbles,\n    which can be then easily used for further analysis.  ",
-    "cran_version": "0.4.1",
-    "published": "2025-10-16",
-    "downloads": 622,
-    "revdeps": 0
+    "search_text": "archiveRetriever Retrieve Archived Web Pages from the 'Internet Archive' Scraping content from archived web pages stored in\n    the 'Internet Archive' (<https://archive.org>) using a systematic\n    workflow.  Get an overview of the mementos available from the\n    respective homepage, retrieve the Urls and links of the page and\n    finally scrape the content. The final output is stored in tibbles,\n    which can be then easily used for further analysis.  "
   },
   {
     "id": 8606,
@@ -1849,11 +1737,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "arcpbf Process ArcGIS Protocol Buffer FeatureCollections Fast processing of ArcGIS FeatureCollection protocol buffers in R.\n  It is designed to work seamlessly with 'httr2' and integrates with 'sf'.   ",
-    "cran_version": "0.3.0",
-    "published": "2026-08-21",
-    "downloads": 1298,
-    "revdeps": 1
+    "search_text": "arcpbf Process ArcGIS Protocol Buffer FeatureCollections Fast processing of ArcGIS FeatureCollection protocol buffers in R.\n  It is designed to work seamlessly with 'httr2' and integrates with 'sf'.   "
   },
   {
     "id": 8801,
@@ -1872,11 +1756,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "azr Credential Chain for Seamless 'OAuth 2.0' Authentication to\n'Azure Services' Implements a credential chain for 'Azure OAuth 2.0' authentication \n      based on the package 'httr2''s 'OAuth' framework. Sequentially attempts authentication \n      methods until one succeeds. During development allows interactive \n      browser-based flows ('Device Code' and 'Auth Code' flows) and non-interactive \n      flow ('Client Secret') in batch mode.  ",
-    "cran_version": "0.3.7",
-    "published": "2026-11-13",
-    "downloads": 608,
-    "revdeps": 0
+    "search_text": "azr Credential Chain for Seamless 'OAuth 2.0' Authentication to\n'Azure Services' Implements a credential chain for 'Azure OAuth 2.0' authentication \n      based on the package 'httr2''s 'OAuth' framework. Sequentially attempts authentication \n      methods until one succeeds. During development allows interactive \n      browser-based flows ('Device Code' and 'Auth Code' flows) and non-interactive \n      flow ('Client Secret') in batch mode.  "
   },
   {
     "id": 8857,
@@ -1895,11 +1775,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "banxicoR Download Data from the Bank of Mexico Provides functions to scrape IQY calls to Bank of Mexico,\n    downloading and ordering the data conveniently.  ",
-    "cran_version": "0.9.0",
-    "published": "2016-08-17",
-    "downloads": 559,
-    "revdeps": 0
+    "search_text": "banxicoR Download Data from the Bank of Mexico Provides functions to scrape IQY calls to Bank of Mexico,\n    downloading and ordering the data conveniently.  "
   },
   {
     "id": 9278,
@@ -1937,11 +1813,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "care4cmodel Carbon-Related Assessment of Silvicultural Concepts A simulation model and accompanying functions that support \n    assessing silvicultural concepts on the forest estate level with a focus on \n    the CO2 uptake by wood growth and CO2 emissions by forest operations. For \n    achieving this, a virtual forest estate area is split into the areas covered\n    by typical phases of the silvicultural concept of interest. Given initial \n    area shares of these phases, the dynamics of these areas is simulated. The \n    typical carbon stocks and flows which are known for all phases are \n    attributed post-hoc to the areas and upscaled to the estate level. CO2 \n    emissions by forest operations are estimated based on the amounts and \n    dimensions of the harvested timber. Probabilities of damage events are taken\n    into account.  ",
-    "cran_version": "1.0.3",
-    "published": "2024-11-22",
-    "downloads": 557,
-    "revdeps": 0
+    "search_text": "care4cmodel Carbon-Related Assessment of Silvicultural Concepts A simulation model and accompanying functions that support \n    assessing silvicultural concepts on the forest estate level with a focus on \n    the CO2 uptake by wood growth and CO2 emissions by forest operations. For \n    achieving this, a virtual forest estate area is split into the areas covered\n    by typical phases of the silvicultural concept of interest. Given initial \n    area shares of these phases, the dynamics of these areas is simulated. The \n    typical carbon stocks and flows which are known for all phases are \n    attributed post-hoc to the areas and upscaled to the estate level. CO2 \n    emissions by forest operations are estimated based on the amounts and \n    dimensions of the harvested timber. Probabilities of damage events are taken\n    into account.  "
   },
   {
     "id": 10111,
@@ -1960,11 +1832,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "cocktailApp 'shiny' App to Discover Cocktails A 'shiny' app to discover cocktails. The\n    app allows one to search for cocktails by ingredient,\n    filter on rating, and number of ingredients. The\n    package also contains data with the ingredients of\n    nearly 26 thousand cocktails scraped from the web.  ",
-    "cran_version": "0.2.4",
-    "published": "2025-11-05",
-    "downloads": 562,
-    "revdeps": 0
+    "search_text": "cocktailApp 'shiny' App to Discover Cocktails A 'shiny' app to discover cocktails. The\n    app allows one to search for cocktails by ingredient,\n    filter on rating, and number of ingredients. The\n    package also contains data with the ingredients of\n    nearly 26 thousand cocktails scraped from the web.  "
   },
   {
     "id": 10375,
@@ -1983,11 +1851,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "cookiemonster Your Friendly Solution to Managing Browser Cookies A convenient tool to store and format browser cookies and use them \n    in 'HTTP' requests (for example, through 'httr2', 'httr' or 'curl').  ",
-    "cran_version": "0.1.0",
-    "published": "2025-11-30",
-    "downloads": 597,
-    "revdeps": 1
+    "search_text": "cookiemonster Your Friendly Solution to Managing Browser Cookies A convenient tool to store and format browser cookies and use them \n    in 'HTTP' requests (for example, through 'httr2', 'httr' or 'curl').  "
   },
   {
     "id": 10586,
@@ -2006,11 +1870,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "cropdatape Open Data of Agricultural Production of Crops of Peru Provides peruvian agricultural production data from the Agriculture Minestry of Peru (MINAGRI). The first version includes\n             6 crops: rice, quinoa, potato, sweet potato, tomato and wheat; all of them across 24 departments. Initially,  in excel files which has been transformed\n             and assembled using tidy data principles, i.e. each variable is in a column, each observation is a row and each value is in a cell.\n             The variables variables are sowing and harvest area per crop, yield, production and price per plot, every one year, from 2004 to 2014.  ",
-    "cran_version": "1.0.0",
-    "published": "2017-03-02",
-    "downloads": 631,
-    "revdeps": 0
+    "search_text": "cropdatape Open Data of Agricultural Production of Crops of Peru Provides peruvian agricultural production data from the Agriculture Minestry of Peru (MINAGRI). The first version includes\n             6 crops: rice, quinoa, potato, sweet potato, tomato and wheat; all of them across 24 departments. Initially,  in excel files which has been transformed\n             and assembled using tidy data principles, i.e. each variable is in a column, each observation is a row and each value is in a cell.\n             The variables variables are sowing and harvest area per crop, yield, production and price per plot, every one year, from 2004 to 2014.  "
   },
   {
     "id": 10619,
@@ -2029,11 +1889,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "crypto2 Download Crypto Currency Data from 'CoinMarketCap' without 'API' Retrieves crypto currency information and historical prices as well as information on the exchanges they are listed on. Historical data contains daily open, high, low and close values for all crypto currencies. All data is scraped from <https://coinmarketcap.com> via their 'web-api'.  ",
-    "cran_version": "3.0.0",
-    "published": "2026-10-08",
-    "downloads": 1018,
-    "revdeps": 1
+    "search_text": "crypto2 Download Crypto Currency Data from 'CoinMarketCap' without 'API' Retrieves crypto currency information and historical prices as well as information on the exchanges they are listed on. Historical data contains daily open, high, low and close values for all crypto currencies. All data is scraped from <https://coinmarketcap.com> via their 'web-api'.  "
   },
   {
     "id": 10697,
@@ -2052,11 +1908,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "curl A Modern and Flexible Web Client for R Bindings to 'libcurl' <https://curl.se/libcurl/> for performing fully\n    configurable HTTP/FTP requests where responses can be processed in memory, on\n    disk, or streaming via the callback or connection interfaces. Some knowledge\n    of 'libcurl' is recommended; for a more-user-friendly web client see the \n    'httr2' package which builds on this package with http specific tools and logic.  ",
-    "cran_version": "8.2.0",
-    "published": "2026-11-23",
-    "downloads": 1215345,
-    "revdeps": 571
+    "search_text": "curl A Modern and Flexible Web Client for R Bindings to 'libcurl' <https://curl.se/libcurl/> for performing fully\n    configurable HTTP/FTP requests where responses can be processed in memory, on\n    disk, or streaming via the callback or connection interfaces. Some knowledge\n    of 'libcurl' is recommended; for a more-user-friendly web client see the \n    'httr2' package which builds on this package with http specific tools and logic.  "
   },
   {
     "id": 11119,
@@ -2075,11 +1927,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "diario 'R' Interface to the 'Diariodeobras' Application Provides a set of functions for securely storing 'API' tokens and interacting with the <https://diariodeobras.net> system. Includes convenient wrappers around the 'httr2' package to perform authenticated requests, retrieve project details, tasks, reports, and more.   ",
-    "cran_version": "0.1.2",
-    "published": "2026-06-26",
-    "downloads": 549,
-    "revdeps": 0
+    "search_text": "diario 'R' Interface to the 'Diariodeobras' Application Provides a set of functions for securely storing 'API' tokens and interacting with the <https://diariodeobras.net> system. Includes convenient wrappers around the 'httr2' package to perform authenticated requests, retrieve project details, tasks, reports, and more.   "
   },
   {
     "id": 11690,
@@ -2098,11 +1946,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "efdm Simulate Forest Resources with the European Forestry Dynamics\nModel An implementation of European Forestry Dynamics Model (EFDM) and\n    an estimation algorithm for the transition probabilities.\n    The EFDM is a large-scale forest model that simulates the development of\n    the forest and estimates volume of wood harvested for any given forested\n    area. This estimate can be broken down by, for example, species, site\n    quality, management regime and ownership category.\n    See Packalen et al. (2015) <doi:10.2788/153990>.  ",
-    "cran_version": "0.2.3",
-    "published": "2026-04-27",
-    "downloads": 647,
-    "revdeps": 0
+    "search_text": "efdm Simulate Forest Resources with the European Forestry Dynamics\nModel An implementation of European Forestry Dynamics Model (EFDM) and\n    an estimation algorithm for the transition probabilities.\n    The EFDM is a large-scale forest model that simulates the development of\n    the forest and estimates volume of wood harvested for any given forested\n    area. This estimate can be broken down by, for example, species, site\n    quality, management regime and ownership category.\n    See Packalen et al. (2015) <doi:10.2788/153990>.  "
   },
   {
     "id": 11758,
@@ -2121,11 +1965,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "emailjsr 'emailjs' Support Use 'emailjs' API easily in 'R'. This package is not official. <https://www.emailjs.com/docs/rest-api/send/>. You can send e-mail with 'emailjs' with function, based on 'httr'. You can also make a 'shiny' ui and server function. It can be used for making feedback form, inquiry, and so on.  ",
-    "cran_version": "0.0.2",
-    "published": "2022-12-22",
-    "downloads": 508,
-    "revdeps": 0
+    "search_text": "emailjsr 'emailjs' Support Use 'emailjs' API easily in 'R'. This package is not official. <https://www.emailjs.com/docs/rest-api/send/>. You can send e-mail with 'emailjs' with function, based on 'httr'. You can also make a 'shiny' ui and server function. It can be used for making feedback form, inquiry, and so on.  "
   },
   {
     "id": 11888,
@@ -2144,11 +1984,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "equiBSPD Equivalent Estimation Balanced Split Plot Designs In agricultural, post-harvest and processing, engineering and industrial experiments factors are often differentiated with ease with which they can change from experimental run to experimental run. This is due to the fact that one or more factors may be expensive or time consuming to change i.e. hard-to-change factors. These factors restrict the use of complete randomization as it may make the experiment expensive and time consuming. Split plot designs can be used for such situations. In general model estimation of split plot designs require the use of generalized least squares (GLS). However for some split-plot designs ordinary least squares (OLS) estimates are equivalent to generalized least squares (GLS) estimates. These types of designs are known in literature as equivalent-estimation split-plot design. For method details see, Macharia, H. and Goos, P.(2010) <doi:10.1080/00224065.2010.11917833>.Balanced split plot designs are designs which have an equal number of subplots within every whole plot. This package used to construct equivalent estimation balanced split plot designs for different experimental set ups along with different statistical criteria to measure the performance of these designs. It consist of the function equivalent_BSPD().  ",
-    "cran_version": "0.1.0",
-    "published": "2024-09-15",
-    "downloads": 411,
-    "revdeps": 0
+    "search_text": "equiBSPD Equivalent Estimation Balanced Split Plot Designs In agricultural, post-harvest and processing, engineering and industrial experiments factors are often differentiated with ease with which they can change from experimental run to experimental run. This is due to the fact that one or more factors may be expensive or time consuming to change i.e. hard-to-change factors. These factors restrict the use of complete randomization as it may make the experiment expensive and time consuming. Split plot designs can be used for such situations. In general model estimation of split plot designs require the use of generalized least squares (GLS). However for some split-plot designs ordinary least squares (OLS) estimates are equivalent to generalized least squares (GLS) estimates. These types of designs are known in literature as equivalent-estimation split-plot design. For method details see, Macharia, H. and Goos, P.(2010) <doi:10.1080/00224065.2010.11917833>.Balanced split plot designs are designs which have an equal number of subplots within every whole plot. This package used to construct equivalent estimation balanced split plot designs for different experimental set ups along with different statistical criteria to measure the performance of these designs. It consist of the function equivalent_BSPD().  "
   },
   {
     "id": 12220,
@@ -2167,11 +2003,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "fastRhockey Functions to Access Premier Hockey Federation and National\nHockey League Play by Play Data A utility to scrape and load play-by-play data\n    and statistics from the Premier Hockey Federation (PHF) <https://www.premierhockeyfederation.com/>, formerly\n    known as the National Women's Hockey League (NWHL). Additionally, allows access to the National Hockey League's\n    stats API <https://www.nhl.com/>.  ",
-    "cran_version": "1.0.0",
-    "published": "2026-08-25",
-    "downloads": 766,
-    "revdeps": 0
+    "search_text": "fastRhockey Functions to Access Premier Hockey Federation and National\nHockey League Play by Play Data A utility to scrape and load play-by-play data\n    and statistics from the Premier Hockey Federation (PHF) <https://www.premierhockeyfederation.com/>, formerly\n    known as the National Women's Hockey League (NWHL). Additionally, allows access to the National Hockey League's\n    stats API <https://www.nhl.com/>.  "
   },
   {
     "id": 12273,
@@ -2190,11 +2022,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "fauxpas HTTP Error Helpers HTTP error helpers. Methods included for general purpose HTTP \n    error handling, as well as individual methods for every HTTP status\n    code, both via status code numbers as well as their descriptive names.\n    Supports ability to adjust behavior to stop, message or warning.\n    Includes ability to use custom whisker template to have any configuration\n    of status code, short description, and verbose message. Currently \n    supports integration with 'crul', 'curl', and 'httr'.  ",
-    "cran_version": "0.6.0",
-    "published": "2026-02-20",
-    "downloads": 2825,
-    "revdeps": 4
+    "search_text": "fauxpas HTTP Error Helpers HTTP error helpers. Methods included for general purpose HTTP \n    error handling, as well as individual methods for every HTTP status\n    code, both via status code numbers as well as their descriptive names.\n    Supports ability to adjust behavior to stop, message or warning.\n    Includes ability to use custom whisker template to have any configuration\n    of status code, short description, and verbose message. Currently \n    supports integration with 'crul', 'curl', and 'httr'.  "
   },
   {
     "id": 12449,
@@ -2213,11 +2041,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "fitbitScraper Scrapes Data from Fitbit Scrapes data from Fitbit <http://www.fitbit.com>. This does not use the official\n    API, but instead uses the API that the web dashboard uses to generate the graphs\n    displayed on the dashboard after login at <http://www.fitbit.com>.  ",
-    "cran_version": "0.1.8",
-    "published": "2017-04-13",
-    "downloads": 578,
-    "revdeps": 0
+    "search_text": "fitbitScraper Scrapes Data from Fitbit Scrapes data from Fitbit <http://www.fitbit.com>. This does not use the official\n    API, but instead uses the API that the web dashboard uses to generate the graphs\n    displayed on the dashboard after login at <http://www.fitbit.com>.  "
   },
   {
     "id": 12460,
@@ -2236,11 +2060,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "fitzRoy Easily Scrape and Process AFL Data An easy package for scraping and processing Australia Rules Football (AFL)\n    data. 'fitzRoy' provides a range of functions for accessing publicly available data \n    from 'AFL Tables' <https://afltables.com/afl/afl_index.html>, 'Footy Wire' <https://www.footywire.com> and\n    'The Squiggle' <https://squiggle.com.au>. Further functions allow for easy processing, \n    cleaning and transformation of this data into formats that can be used for analysis.   ",
-    "cran_version": "1.8.0",
-    "published": "2026-08-23",
-    "downloads": 854,
-    "revdeps": 0
+    "search_text": "fitzRoy Easily Scrape and Process AFL Data An easy package for scraping and processing Australia Rules Football (AFL)\n    data. 'fitzRoy' provides a range of functions for accessing publicly available data \n    from 'AFL Tables' <https://afltables.com/afl/afl_index.html>, 'Footy Wire' <https://www.footywire.com> and\n    'The Squiggle' <https://squiggle.com.au>. Further functions allow for easy processing, \n    cleaning and transformation of this data into formats that can be used for analysis.   "
   },
   {
     "id": 12598,
@@ -2259,11 +2079,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "forestGYM Forest Growth and Yield Model Based on Clutter Model The Clutter model is a significant forest growth simulation tool. Grounded on individual trees and comprehensively considering factors such as competition among trees and the impact of environmental elements on growth, it can accurately reflect the growth process of forest stands. It can be applied in areas like forest resource management, harvesting planning, and ecological research. With the help of the Clutter model, people can better understand the dynamic changes of forests and provide a scientific basis for rational forest management and protecting the ecological environment. This R package can effectively realize the construction of forest growth and harvest models based on the Clutter model and achieve optimized forest management.References: Farias A, Soares C, Leite H et al(2021)<doi:10.1007/s10342-021-01380-1>. Guera O, Silva J, Ferreira R, et al(2019)<doi:10.1590/2179-8087.038117>.  ",
-    "cran_version": "1.0.0",
-    "published": "2024-11-12",
-    "downloads": 488,
-    "revdeps": 0
+    "search_text": "forestGYM Forest Growth and Yield Model Based on Clutter Model The Clutter model is a significant forest growth simulation tool. Grounded on individual trees and comprehensively considering factors such as competition among trees and the impact of environmental elements on growth, it can accurately reflect the growth process of forest stands. It can be applied in areas like forest resource management, harvesting planning, and ecological research. With the help of the Clutter model, people can better understand the dynamic changes of forests and provide a scientific basis for rational forest management and protecting the ecological environment. This R package can effectively realize the construction of forest growth and harvest models based on the Clutter model and achieve optimized forest management.References: Farias A, Soares C, Leite H et al(2021)<doi:10.1007/s10342-021-01380-1>. Guera O, Silva J, Ferreira R, et al(2019)<doi:10.1590/2179-8087.038117>.  "
   },
   {
     "id": 12935,
@@ -2282,11 +2098,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "gcite Google Citation Parser Scrapes Google Citation pages and creates data frames of \n    citations over time.  ",
-    "cran_version": "0.11.0",
-    "published": "2025-04-01",
-    "downloads": 553,
-    "revdeps": 0
+    "search_text": "gcite Google Citation Parser Scrapes Google Citation pages and creates data frames of \n    citations over time.  "
   },
   {
     "id": 13211,
@@ -2305,11 +2117,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ggfootball Plotting Football Matches Expected Goals (xG) Stats with\n'Understat' Data Scrapes football match shots data from 'Understat' <https://understat.com/> and visualizes it using interactive plots:\n    - A detailed shot map displaying the location, type, and xG value of shots taken by both teams.\n    - An xG timeline chart showing the cumulative xG for each team over time, annotated with the details of scored goals.  ",
-    "cran_version": "0.3.0",
-    "published": "2026-01-23",
-    "downloads": 453,
-    "revdeps": 0
+    "search_text": "ggfootball Plotting Football Matches Expected Goals (xG) Stats with\n'Understat' Data Scrapes football match shots data from 'Understat' <https://understat.com/> and visualizes it using interactive plots:\n    - A detailed shot map displaying the location, type, and xG value of shots taken by both teams.\n    - An xG timeline chart showing the cumulative xG for each team over time, annotated with the details of scored goals.  "
   },
   {
     "id": 14035,
@@ -2328,11 +2136,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "hoopR Access Men's Basketball Play by Play Data A utility to quickly obtain clean and tidy men's\n    basketball play by play data. Provides functions to access\n    live play by play and box score data from ESPN<https://www.espn.com> with shot locations\n    when available. It is also a full NBA Stats API<https://www.nba.com/stats/> wrapper.\n    It is also a scraping and aggregating interface for Ken Pomeroy's \n    men's college basketball statistics website<https://kenpom.com>. It provides users with an\n    active subscription the capability to scrape the website tables and\n    analyze the data for themselves.  ",
-    "cran_version": "3.1.0",
-    "published": "2026-08-25",
-    "downloads": 2161,
-    "revdeps": 0
+    "search_text": "hoopR Access Men's Basketball Play by Play Data A utility to quickly obtain clean and tidy men's\n    basketball play by play data. Provides functions to access\n    live play by play and box score data from ESPN<https://www.espn.com> with shot locations\n    when available. It is also a full NBA Stats API<https://www.nba.com/stats/> wrapper.\n    It is also a scraping and aggregating interface for Ken Pomeroy's \n    men's college basketball statistics website<https://kenpom.com>. It provides users with an\n    active subscription the capability to scrape the website tables and\n    analyze the data for themselves.  "
   },
   {
     "id": 14089,
@@ -2351,11 +2155,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "httpcache Query Cache for HTTP Clients In order to improve performance for HTTP API clients, 'httpcache'\n    provides simple tools for caching and invalidating cache. It includes the\n    HTTP verb functions GET, PUT, PATCH, POST, and DELETE, which are drop-in\n    replacements for those in the 'httr' package. These functions are cache-aware\n    and provide default settings for cache invalidation suitable for RESTful\n    APIs; the package also enables custom cache-management strategies.\n    Finally, 'httpcache' includes a basic logging framework to facilitate the\n    measurement of HTTP request time and cache performance.  ",
-    "cran_version": "1.2.0",
-    "published": "2021-01-10",
-    "downloads": 1393,
-    "revdeps": 4
+    "search_text": "httpcache Query Cache for HTTP Clients In order to improve performance for HTTP API clients, 'httpcache'\n    provides simple tools for caching and invalidating cache. It includes the\n    HTTP verb functions GET, PUT, PATCH, POST, and DELETE, which are drop-in\n    replacements for those in the 'httr' package. These functions are cache-aware\n    and provide default settings for cache invalidation suitable for RESTful\n    APIs; the package also enables custom cache-management strategies.\n    Finally, 'httpcache' includes a basic logging framework to facilitate the\n    measurement of HTTP request time and cache performance.  "
   },
   {
     "id": 14091,
@@ -2374,11 +2174,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "httping 'Ping' 'URLs' to Time 'Requests' A suite of functions to ping 'URLs' and to time\n    'HTTP' 'requests'. Designed to work with 'httr'.  ",
-    "cran_version": "0.3.0",
-    "published": "2025-12-18",
-    "downloads": 521,
-    "revdeps": 0
+    "search_text": "httping 'Ping' 'URLs' to Time 'Requests' A suite of functions to ping 'URLs' and to time\n    'HTTP' 'requests'. Designed to work with 'httr'.  "
   },
   {
     "id": 14094,
@@ -2397,11 +2193,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "httptest2 Test Helpers for 'httr2' Testing and documenting code that communicates with remote servers\n    can be painful. This package helps with writing tests for packages that\n    use 'httr2'. It enables testing all of the logic\n    on the R sides of the API without requiring access to the\n    remote service, and it also allows recording real API responses to use as\n    test fixtures. The ability to save responses and load them offline also\n    enables writing vignettes and other dynamic documents that can be\n    distributed without access to a live server.  ",
-    "cran_version": "1.2.2",
-    "published": "2025-11-16",
-    "downloads": 4122,
-    "revdeps": 0
+    "search_text": "httptest2 Test Helpers for 'httr2' Testing and documenting code that communicates with remote servers\n    can be painful. This package helps with writing tests for packages that\n    use 'httr2'. It enables testing all of the logic\n    on the R sides of the API without requiring access to the\n    remote service, and it also allows recording real API responses to use as\n    test fixtures. The ability to save responses and load them offline also\n    enables writing vignettes and other dynamic documents that can be\n    distributed without access to a live server.  "
   },
   {
     "id": 14317,
@@ -2420,11 +2212,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ihpdr Download Data from the International House Price Database Web scraping the <https://www.dallasfed.org> for\n    up-to-date data on international house prices and exuberance\n    indicators. Download data in tidy format.  ",
-    "cran_version": "1.2.1",
-    "published": "2020-07-13",
-    "downloads": 521,
-    "revdeps": 0
+    "search_text": "ihpdr Download Data from the International House Price Database Web scraping the <https://www.dallasfed.org> for\n    up-to-date data on international house prices and exuberance\n    indicators. Download data in tidy format.  "
   },
   {
     "id": 14969,
@@ -2443,11 +2231,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "kvkapiR Interface to the Dutch Chamber of Commerce (KvK) API Access business registration data from the Dutch Chamber of\n    Commerce (Kamer van Koophandel, KvK) through their official API\n    <https://developers.kvk.nl/>. Search for companies by name, location,\n    or registration number. Retrieve detailed business profiles,\n    establishment information, and company name histories. Built on\n    'httr2' for robust API interaction with automatic pagination, error\n    handling, and usage tracking.  ",
-    "cran_version": "0.1.2",
-    "published": "2025-06-25",
-    "downloads": 373,
-    "revdeps": 0
+    "search_text": "kvkapiR Interface to the Dutch Chamber of Commerce (KvK) API Access business registration data from the Dutch Chamber of\n    Commerce (Kamer van Koophandel, KvK) through their official API\n    <https://developers.kvk.nl/>. Search for companies by name, location,\n    or registration number. Retrieve detailed business profiles,\n    establishment information, and company name histories. Built on\n    'httr2' for robust API interaction with automatic pagination, error\n    handling, and usage tracking.  "
   },
   {
     "id": 15148,
@@ -2466,11 +2250,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "letsHerp An Interface to the Reptile Database Provides tools to retrieve and summarize taxonomic information and synonymy data for reptile species using data scraped from The Reptile Database website (<https://reptile-database.reptarium.cz/>). Outputs include clean and structured data frames useful for ecological, evolutionary, and conservation research.  ",
-    "cran_version": "0.1.0",
-    "published": "2025-06-23",
-    "downloads": 413,
-    "revdeps": 0
+    "search_text": "letsHerp An Interface to the Reptile Database Provides tools to retrieve and summarize taxonomic information and synonymy data for reptile species using data scraped from The Reptile Database website (<https://reptile-database.reptarium.cz/>). Outputs include clean and structured data frames useful for ecological, evolutionary, and conservation research.  "
   },
   {
     "id": 15149,
@@ -2489,11 +2269,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "letsRept An Interface to the Reptile Database Provides tools to retrieve and summarize taxonomic information and synonymy data for reptile species using data scraped from The Reptile Database website (<https://reptile-database.reptarium.cz/>). Outputs include clean and structured data frames useful for ecological, evolutionary, and conservation research.  ",
-    "cran_version": "1.1.3",
-    "published": "2026-10-07",
-    "downloads": 541,
-    "revdeps": 0
+    "search_text": "letsRept An Interface to the Reptile Database Provides tools to retrieve and summarize taxonomic information and synonymy data for reptile species using data scraped from The Reptile Database website (<https://reptile-database.reptarium.cz/>). Outputs include clean and structured data frames useful for ecological, evolutionary, and conservation research.  "
   },
   {
     "id": 15902,
@@ -2512,11 +2288,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "metagear Comprehensive Research Synthesis Tools for Systematic Reviews\nand Meta-Analysis Functionalities for facilitating systematic reviews, data\n    extractions, and meta-analyses. It includes a GUI (graphical user interface)\n    to help screen the abstracts and titles of bibliographic data; tools to assign\n    screening effort across multiple collaborators/reviewers and to assess inter-\n    reviewer reliability; tools to help automate the download and retrieval of\n    journal PDF articles from online databases; figure and image extractions \n    from PDFs; web scraping of citations; automated and manual data extraction \n    from scatter-plot and bar-plot images; PRISMA (Preferred Reporting Items for\n    Systematic Reviews and Meta-Analyses) flow diagrams; simple imputation tools\n    to fill gaps in incomplete or missing study parameters; generation of random\n    effects sizes for Hedges' d, log response ratio, odds ratio, and correlation\n    coefficients for Monte Carlo experiments; covariance equations for modelling\n    dependencies among multiple effect sizes (e.g., effect sizes with a common\n    control); and finally summaries that replicate analyses and outputs from \n    widely used but no longer updated meta-analysis software (i.e., metawin).\n\tFunding for this package was supported by National Science Foundation (NSF) \n\tgrants DBI-1262545 and DEB-1451031. CITE: Lajeunesse, M.J. (2016) \n\tFacilitating systematic reviews, data extraction and meta-analysis with the \n\tmetagear package for R. Methods in Ecology and Evolution 7, 323-330 \n\t<doi:10.1111/2041-210X.12472>.  ",
-    "cran_version": "0.7",
-    "published": "2021-02-15",
-    "downloads": 980,
-    "revdeps": 0
+    "search_text": "metagear Comprehensive Research Synthesis Tools for Systematic Reviews\nand Meta-Analysis Functionalities for facilitating systematic reviews, data\n    extractions, and meta-analyses. It includes a GUI (graphical user interface)\n    to help screen the abstracts and titles of bibliographic data; tools to assign\n    screening effort across multiple collaborators/reviewers and to assess inter-\n    reviewer reliability; tools to help automate the download and retrieval of\n    journal PDF articles from online databases; figure and image extractions \n    from PDFs; web scraping of citations; automated and manual data extraction \n    from scatter-plot and bar-plot images; PRISMA (Preferred Reporting Items for\n    Systematic Reviews and Meta-Analyses) flow diagrams; simple imputation tools\n    to fill gaps in incomplete or missing study parameters; generation of random\n    effects sizes for Hedges' d, log response ratio, odds ratio, and correlation\n    coefficients for Monte Carlo experiments; covariance equations for modelling\n    dependencies among multiple effect sizes (e.g., effect sizes with a common\n    control); and finally summaries that replicate analyses and outputs from \n    widely used but no longer updated meta-analysis software (i.e., metawin).\n\tFunding for this package was supported by National Science Foundation (NSF) \n\tgrants DBI-1262545 and DEB-1451031. CITE: Lajeunesse, M.J. (2016) \n\tFacilitating systematic reviews, data extraction and meta-analysis with the \n\tmetagear package for R. Methods in Ecology and Evolution 7, 323-330 \n\t<doi:10.1111/2041-210X.12472>.  "
   },
   {
     "id": 16063,
@@ -2535,11 +2307,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "min2HalfFFD Minimally Changed Two-Level Half-Fractional Factorial Designs In many agricultural, engineering, industrial, post-harvest and processing experiments, the number of factor level changes and hence the total number of changes is of serious concern as such experiments may consists of hard-to-change factors where it is physically very difficult to change levels of some factors or sometime such experiments may require normalization time to obtain adequate operating condition. For this reason, run orders that offer the minimum  number of factor level changes and at the same time minimize the possible influence of systematic trend effects on the experimentation have been sought. Factorial designs with minimum changes in factors level may be preferred for such situations as these minimally changed run orders will minimize the cost of the experiments. This technique can be employed to any half replicate of two level factorial run order where the number of factors are greater than two. For method details see, Bhowmik, A., Varghese, E., Jaggi, S. and Varghese, C. (2017) <doi:10.1080/03610926.2016.1152490>. This package generates all possible minimally changed two-level half-fractional factorial designs for different experimental setups along with various statistical criteria to measure the performance of these designs through a user-friendly interface. It consist of the function minimal.2halfFFD() which launches the application interface.  ",
-    "cran_version": "0.1.0",
-    "published": "2025-12-02",
-    "downloads": 390,
-    "revdeps": 0
+    "search_text": "min2HalfFFD Minimally Changed Two-Level Half-Fractional Factorial Designs In many agricultural, engineering, industrial, post-harvest and processing experiments, the number of factor level changes and hence the total number of changes is of serious concern as such experiments may consists of hard-to-change factors where it is physically very difficult to change levels of some factors or sometime such experiments may require normalization time to obtain adequate operating condition. For this reason, run orders that offer the minimum  number of factor level changes and at the same time minimize the possible influence of systematic trend effects on the experimentation have been sought. Factorial designs with minimum changes in factors level may be preferred for such situations as these minimally changed run orders will minimize the cost of the experiments. This technique can be employed to any half replicate of two level factorial run order where the number of factors are greater than two. For method details see, Bhowmik, A., Varghese, E., Jaggi, S. and Varghese, C. (2017) <doi:10.1080/03610926.2016.1152490>. This package generates all possible minimally changed two-level half-fractional factorial designs for different experimental setups along with various statistical criteria to measure the performance of these designs through a user-friendly interface. It consist of the function minimal.2halfFFD() which launches the application interface.  "
   },
   {
     "id": 16064,
@@ -2558,11 +2326,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "minFactorial All Possible Minimally Changed Factorial Run Orders In many agricultural, engineering, industrial, post-harvest and processing experiments, the number of factor level changes and hence the total number of changes is of serious concern as such experiments may consists of hard-to-change factors where it is physically very difficult to change levels of some factors or sometime such experiments may require normalization time to obtain adequate operating condition. For this reason, run orders that offer the minimum  number of factor level changes and at the same time minimize the possible influence of systematic trend effects on the experimentation have been sought. Factorial designs with minimum changes in factors level may be preferred for such situations as these minimally changed run orders will minimize the cost of the experiments. For method details see, Bhowmik, A.,Varghese, E., Jaggi, S. and Varghese, C. (2017)<doi:10.1080/03610926.2016.1152490>.This package used to construct all possible minimally changed factorial run orders for different experimental set ups along with different statistical criteria to measure the performance of these designs. It consist of the function minFactDesign().  ",
-    "cran_version": "0.1.0",
-    "published": "2024-11-05",
-    "downloads": 461,
-    "revdeps": 0
+    "search_text": "minFactorial All Possible Minimally Changed Factorial Run Orders In many agricultural, engineering, industrial, post-harvest and processing experiments, the number of factor level changes and hence the total number of changes is of serious concern as such experiments may consists of hard-to-change factors where it is physically very difficult to change levels of some factors or sometime such experiments may require normalization time to obtain adequate operating condition. For this reason, run orders that offer the minimum  number of factor level changes and at the same time minimize the possible influence of systematic trend effects on the experimentation have been sought. Factorial designs with minimum changes in factors level may be preferred for such situations as these minimally changed run orders will minimize the cost of the experiments. For method details see, Bhowmik, A.,Varghese, E., Jaggi, S. and Varghese, C. (2017)<doi:10.1080/03610926.2016.1152490>.This package used to construct all possible minimally changed factorial run orders for different experimental set ups along with different statistical criteria to measure the performance of these designs. It consist of the function minFactDesign().  "
   },
   {
     "id": 16110,
@@ -2581,11 +2345,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "miscFuncs Miscellaneous Useful Functions Including LaTeX Tables, Kalman\nFiltering, QQplots with Simulation-Based Confidence Intervals,\nLinear Regression Diagnostics and Development Tools Implementing various things including functions for LaTeX tables,\n    the Kalman filter, QQ-plots with simulation-based confidence intervals, linear regression diagnostics, web scraping, development tools, relative risk and odds\n    rati, GARCH(1,1) Forecasting.  ",
-    "cran_version": "1.5-10",
-    "published": "2024-11-12",
-    "downloads": 1505,
-    "revdeps": 0
+    "search_text": "miscFuncs Miscellaneous Useful Functions Including LaTeX Tables, Kalman\nFiltering, QQplots with Simulation-Based Confidence Intervals,\nLinear Regression Diagnostics and Development Tools Implementing various things including functions for LaTeX tables,\n    the Kalman filter, QQ-plots with simulation-based confidence intervals, linear regression diagnostics, web scraping, development tools, relative risk and odds\n    rati, GARCH(1,1) Forecasting.  "
   },
   {
     "id": 17028,
@@ -2604,11 +2364,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "nonmemica Create and Evaluate NONMEM Models in a Project Context Systematically creates and modifies NONMEM(R) control streams. Harvests\n NONMEM output, builds run logs, creates derivative data, generates diagnostics.\n NONMEM (ICON Development Solutions <https://www.iconplc.com/>) is software for \n nonlinear mixed effects modeling. See 'package?nonmemica'.   ",
-    "cran_version": "1.2.0",
-    "published": "2026-06-03",
-    "downloads": 801,
-    "revdeps": 0
+    "search_text": "nonmemica Create and Evaluate NONMEM Models in a Project Context Systematically creates and modifies NONMEM(R) control streams. Harvests\n NONMEM output, builds run logs, creates derivative data, generates diagnostics.\n NONMEM (ICON Development Solutions <https://www.iconplc.com/>) is software for \n nonlinear mixed effects modeling. See 'package?nonmemica'.   "
   },
   {
     "id": 17114,
@@ -2627,11 +2383,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "nrlR Functions to Scrape Rugby Data Provides a set of functions to scrape and analyze rugby data. \n    Supports competitions including the National Rugby League, New South Wales Cup, \n    Queensland Cup, Super League, and various representative and women's competitions. \n    Includes functions to fetch player statistics, match results, ladders, venues, and coaching data. \n    Designed to assist analysts, fans, and researchers in exploring historical and current rugby league data. \n    See Woods et al. (2017) <doi:10.1123/ijspp.2016-0187> for an example of rugby league performance analysis methodology.  ",
-    "cran_version": "0.1.2",
-    "published": "2025-11-06",
-    "downloads": 442,
-    "revdeps": 0
+    "search_text": "nrlR Functions to Scrape Rugby Data Provides a set of functions to scrape and analyze rugby data. \n    Supports competitions including the National Rugby League, New South Wales Cup, \n    Queensland Cup, Super League, and various representative and women's competitions. \n    Includes functions to fetch player statistics, match results, ladders, venues, and coaching data. \n    Designed to assist analysts, fans, and researchers in exploring historical and current rugby league data. \n    See Woods et al. (2017) <doi:10.1123/ijspp.2016-0187> for an example of rugby league performance analysis methodology.  "
   },
   {
     "id": 17226,
@@ -2669,11 +2421,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "openFDA 'openFDA' API The 'openFDA' API facilitates access to Federal Drug Agency (FDA)\n  data on drugs, devices, foodstuffs, tobacco, and more with 'httr2'. This\n  package makes the API easily accessible, returning objects which the user can\n  convert to JSON data and parse. Kass-Hout TA, Xu Z, Mohebbi M et al. (2016)\n  <doi:10.1093/jamia/ocv153>.  ",
-    "cran_version": "0.1.0",
-    "published": "2024-10-18",
-    "downloads": 436,
-    "revdeps": 0
+    "search_text": "openFDA 'openFDA' API The 'openFDA' API facilitates access to Federal Drug Agency (FDA)\n  data on drugs, devices, foodstuffs, tobacco, and more with 'httr2'. This\n  package makes the API easily accessible, returning objects which the user can\n  convert to JSON data and parse. Kass-Hout TA, Xu Z, Mohebbi M et al. (2016)\n  <doi:10.1093/jamia/ocv153>.  "
   },
   {
     "id": 18073,
@@ -2692,11 +2440,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "plug Secure and Intuitive Access to 'Plug' Interface Provides a secure and user-friendly interface to interact with the 'Plug' <https://plugbytpf.com.br> 'API'. It enables developers to store and manage tokens securely using the 'keyring' package, retrieve data from 'API' endpoints with the 'httr2' package, and handle large datasets with chunked data fetching. Designed for simplicity and security, the package facilitates seamless integration with 'Plug' ecosystem.  ",
-    "cran_version": "0.2.0",
-    "published": "2026-09-29",
-    "downloads": 460,
-    "revdeps": 0
+    "search_text": "plug Secure and Intuitive Access to 'Plug' Interface Provides a secure and user-friendly interface to interact with the 'Plug' <https://plugbytpf.com.br> 'API'. It enables developers to store and manage tokens securely using the 'keyring' package, retrieve data from 'API' endpoints with the 'httr2' package, and handle large datasets with chunked data fetching. Designed for simplicity and security, the package facilitates seamless integration with 'Plug' ecosystem.  "
   },
   {
     "id": 18113,
@@ -2715,11 +2459,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "poems Pattern-Oriented Ensemble Modeling System A framework of interoperable R6 classes (Chang, 2020, <https://CRAN.R-project.org/package=R6>) for building ensembles of viable models via the pattern-oriented modeling (POM) approach (Grimm et al.,2005, <doi:10.1126/science.1116681>). The package includes classes for encapsulating and generating model parameters, and managing the POM workflow. The workflow includes: model setup; generating model parameters via Latin hyper-cube sampling (Iman & Conover, 1980, <doi:10.1080/03610928008827996>); running multiple sampled model simulations; collating summary results; and validating and selecting an ensemble of models that best match known patterns. By default, model validation and selection utilizes an approximate Bayesian computation (ABC) approach (Beaumont et al., 2002, <doi:10.1093/genetics/162.4.2025>), although alternative user-defined functionality could be employed. The package includes a spatially explicit demographic population model simulation engine, which incorporates default functionality for density dependence, correlated environmental stochasticity, stage-based transitions, and distance-based dispersal. The user may customize the simulator by defining functionality for translocations, harvesting, mortality, and other processes, as well as defining the sequence order for the simulator processes. The framework could also be adapted for use with other model simulators by utilizing its extendable (inheritable) base classes.  ",
-    "cran_version": "1.4.0",
-    "published": "2025-11-12",
-    "downloads": 527,
-    "revdeps": 2
+    "search_text": "poems Pattern-Oriented Ensemble Modeling System A framework of interoperable R6 classes (Chang, 2020, <https://CRAN.R-project.org/package=R6>) for building ensembles of viable models via the pattern-oriented modeling (POM) approach (Grimm et al.,2005, <doi:10.1126/science.1116681>). The package includes classes for encapsulating and generating model parameters, and managing the POM workflow. The workflow includes: model setup; generating model parameters via Latin hyper-cube sampling (Iman & Conover, 1980, <doi:10.1080/03610928008827996>); running multiple sampled model simulations; collating summary results; and validating and selecting an ensemble of models that best match known patterns. By default, model validation and selection utilizes an approximate Bayesian computation (ABC) approach (Beaumont et al., 2002, <doi:10.1093/genetics/162.4.2025>), although alternative user-defined functionality could be employed. The package includes a spatially explicit demographic population model simulation engine, which incorporates default functionality for density dependence, correlated environmental stochasticity, stage-based transitions, and distance-based dispersal. The user may customize the simulator by defining functionality for translocations, harvesting, mortality, and other processes, as well as defining the sequence order for the simulator processes. The framework could also be adapted for use with other model simulators by utilizing its extendable (inheritable) base classes.  "
   },
   {
     "id": 18851,
@@ -2757,11 +2497,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ralger Easy Web Scraping The goal of 'ralger' is to facilitate web scraping in R.  ",
-    "cran_version": "2.3.0",
-    "published": "2025-07-12",
-    "downloads": 596,
-    "revdeps": 0
+    "search_text": "ralger Easy Web Scraping The goal of 'ralger' is to facilitate web scraping in R.  "
   },
   {
     "id": 20063,
@@ -2780,11 +2516,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "salmonMSE Management Strategy Evaluation for Salmon Species Simulation tools to evaluate the long-term effects of salmon management strategies, including a combination of habitat, harvest, and\n  habitat actions. The stochastic age-structured operating model accommodates complex life histories, including freshwater survival across \n  early life stages, juvenile survival and fishery exploitation in the marine life stage, partial maturity by age class, and fitness impacts of \n  hatchery programs on natural spawning populations. 'salmonMSE' also provides an age-structured conditioning model to develop operating models \n  fitted to data.  ",
-    "cran_version": "3.0.0",
-    "published": "2026-08-20",
-    "downloads": 402,
-    "revdeps": 0
+    "search_text": "salmonMSE Management Strategy Evaluation for Salmon Species Simulation tools to evaluate the long-term effects of salmon management strategies, including a combination of habitat, harvest, and\n  habitat actions. The stochastic age-structured operating model accommodates complex life histories, including freshwater survival across \n  early life stages, juvenile survival and fishery exploitation in the marine life stage, partial maturity by age class, and fitness impacts of \n  hatchery programs on natural spawning populations. 'salmonMSE' also provides an age-structured conditioning model to develop operating models \n  fitted to data.  "
   },
   {
     "id": 20251,
@@ -2803,11 +2535,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "scraEP Scrape the Web with Extra Power Tools for scraping information from webpages and other XML contents, using XPath or CSS selectors.  ",
-    "cran_version": "1.2",
-    "published": "2021-06-23",
-    "downloads": 526,
-    "revdeps": 0
+    "search_text": "scraEP Scrape the Web with Extra Power Tools for scraping information from webpages and other XML contents, using XPath or CSS selectors.  "
   },
   {
     "id": 20252,
@@ -2826,11 +2554,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "scrapeR These Functions Fetch and Extract Text Content from Specified\nWeb Pages The 'scrapeR' package utilizes functions that fetch and extract text content from specified web pages. It handles HTTP errors and parses HTML efficiently. The package can handle hundreds of websites at a time using the scrapeR_in_batches() command.  ",
-    "cran_version": "0.1.8",
-    "published": "2024-02-22",
-    "downloads": 561,
-    "revdeps": 0
+    "search_text": "scrapeR These Functions Fetch and Extract Text Content from Specified\nWeb Pages The 'scrapeR' package utilizes functions that fetch and extract text content from specified web pages. It handles HTTP errors and parses HTML efficiently. The package can handle hundreds of websites at a time using the scrapeR_in_batches() command.  "
   },
   {
     "id": 20253,
@@ -2849,11 +2573,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "scrappy A Simple Web Scraper A group of functions to scrape data from different websites, for \n    academic purposes.  ",
-    "cran_version": "0.0.1",
-    "published": "2021-01-09",
-    "downloads": 478,
-    "revdeps": 0
+    "search_text": "scrappy A Simple Web Scraper A group of functions to scrape data from different websites, for \n    academic purposes.  "
   },
   {
     "id": 20356,
@@ -2872,11 +2592,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "selenider Concise, Lazy and Reliable Wrapper for 'chromote' and 'selenium' A user-friendly wrapper for web automation, using either\n    'chromote' or 'selenium'. Provides a simple and consistent API to make\n    web scraping and testing scripts easy to write and understand.\n    Elements are lazy, and automatically wait for the website to be valid,\n    resulting in reliable and reproducible code, with no visible impact on\n    the experience of the programmer.  ",
-    "cran_version": "0.4.1",
-    "published": "2025-01-12",
-    "downloads": 741,
-    "revdeps": 1
+    "search_text": "selenider Concise, Lazy and Reliable Wrapper for 'chromote' and 'selenium' A user-friendly wrapper for web automation, using either\n    'chromote' or 'selenium'. Provides a simple and consistent API to make\n    web scraping and testing scripts easy to write and understand.\n    Elements are lazy, and automatically wait for the website to be valid,\n    resulting in reliable and reproducible code, with no visible impact on\n    the experience of the programmer.  "
   },
   {
     "id": 20620,
@@ -2914,11 +2630,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "sinew Package Development Documentation and Namespace Management Manage package documentation and namespaces from the command line. \n             Programmatically attach namespaces in R and Rmd script, populates \n             'Roxygen2' skeletons with information scraped from within functions and \n             populate the Imports field of the DESCRIPTION file.  ",
-    "cran_version": "0.4.0",
-    "published": "2022-03-31",
-    "downloads": 726,
-    "revdeps": 0
+    "search_text": "sinew Package Development Documentation and Namespace Management Manage package documentation and namespaces from the command line. \n             Programmatically attach namespaces in R and Rmd script, populates \n             'Roxygen2' skeletons with information scraped from within functions and \n             populate the Imports field of the DESCRIPTION file.  "
   },
   {
     "id": 21691,
@@ -2937,11 +2649,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "susographql Comprehensive Interface to the Survey Solutions 'GraphQL' API Provides a complete suite of tools for interacting\n    with the Survey Solutions 'GraphQL' API\n    <https://demo.mysurvey.solutions/graphql/>. This package encompasses\n    all currently available queries and mutations, including the latest\n    features for map uploads. It is built on the modern 'httr2' package,\n    offering a streamlined and efficient interface without relying on\n    external 'GraphQL' client packages. In addition to core API\n    functionalities, the package includes a range of helper functions\n    designed to facilitate the use of available query filters.  ",
-    "cran_version": "0.1.7",
-    "published": "2026-10-03",
-    "downloads": 592,
-    "revdeps": 1
+    "search_text": "susographql Comprehensive Interface to the Survey Solutions 'GraphQL' API Provides a complete suite of tools for interacting\n    with the Survey Solutions 'GraphQL' API\n    <https://demo.mysurvey.solutions/graphql/>. This package encompasses\n    all currently available queries and mutations, including the latest\n    features for map uploads. It is built on the modern 'httr2' package,\n    offering a streamlined and efficient interface without relying on\n    external 'GraphQL' client packages. In addition to core API\n    functionalities, the package includes a range of helper functions\n    designed to facilitate the use of available query filters.  "
   },
   {
     "id": 21853,
@@ -2960,11 +2668,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "tastyR Recipe Data from 'Allrecipes.com' A collection of recipe datasets scraped from <https://www.allrecipes.com/>, containing two complementary datasets: 'allrecipes' with 14,426 general recipes, and 'cuisines' with 2,218 recipes categorized by country of origin. Both datasets include comprehensive recipe information such as ingredients, nutritional facts (calories, fat, carbs, protein), cooking times (preparation and cooking), ratings, and review metadata. All data has been cleaned and standardized, ready for analysis.  ",
-    "cran_version": "0.1.0",
-    "published": "2025-08-29",
-    "downloads": 364,
-    "revdeps": 0
+    "search_text": "tastyR Recipe Data from 'Allrecipes.com' A collection of recipe datasets scraped from <https://www.allrecipes.com/>, containing two complementary datasets: 'allrecipes' with 14,426 general recipes, and 'cuisines' with 2,218 recipes categorized by country of origin. Both datasets include comprehensive recipe information such as ingredients, nutritional facts (calories, fat, carbs, protein), cooking times (preparation and cooking), ratings, and review metadata. All data has been cleaned and standardized, ready for analysis.  "
   },
   {
     "id": 21863,
@@ -3002,11 +2706,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "tcplfit2 A Concentration-Response Modeling Utility The tcplfit2 R package performs basic concentration-response curve fitting. The original tcplFit() function in the tcpl R package performed basic concentration-response curvefitting to 3 models. With tcplfit2, the core tcpl concentration-response functionality has been expanded to process diverse high-throughput screen (HTS) data generated at the US Environmental Protection Agency, including targeted ToxCast, high-throughput transcriptomics (HTTr) and high-throughput phenotypic profiling (HTPP). tcplfit2 can be used independently to support analysis for diverse chemical screening efforts.  ",
-    "cran_version": "0.1.9",
-    "published": "2025-07-23",
-    "downloads": 1331,
-    "revdeps": 1
+    "search_text": "tcplfit2 A Concentration-Response Modeling Utility The tcplfit2 R package performs basic concentration-response curve fitting. The original tcplFit() function in the tcpl R package performed basic concentration-response curvefitting to 3 models. With tcplfit2, the core tcpl concentration-response functionality has been expanded to process diverse high-throughput screen (HTS) data generated at the US Environmental Protection Agency, including targeted ToxCast, high-throughput transcriptomics (HTTr) and high-throughput phenotypic profiling (HTPP). tcplfit2 can be used independently to support analysis for diverse chemical screening efforts.  "
   },
   {
     "id": 21992,
@@ -3025,11 +2725,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "textpress A Lightweight and Versatile NLP Toolkit A simple Natural Language Processing (NLP) toolkit focused on search-centric workflows with minimal dependencies. The package offers key features for web scraping, text processing, corpus search, and text embedding generation via the 'HuggingFace API' <https://huggingface.co/docs/api-inference/index>.  ",
-    "cran_version": "1.1.2",
-    "published": "2026-11-26",
-    "downloads": 556,
-    "revdeps": 1
+    "search_text": "textpress A Lightweight and Versatile NLP Toolkit A simple Natural Language Processing (NLP) toolkit focused on search-centric workflows with minimal dependencies. The package offers key features for web scraping, text processing, corpus search, and text embedding generation via the 'HuggingFace API' <https://huggingface.co/docs/api-inference/index>.  "
   },
   {
     "id": 22509,
@@ -3048,11 +2744,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "tuber Client for the YouTube API Get comments posted on YouTube videos, information on how\n    many times a video has been liked, search for videos with particular\n    content, and much more. You can also scrape captions from a few\n    videos. To learn more about the YouTube API, see\n    <https://developers.google.com/youtube/v3/>.  ",
-    "cran_version": "3.0.0",
-    "published": "2026-11-05",
-    "downloads": 1264,
-    "revdeps": 0
+    "search_text": "tuber Client for the YouTube API Get comments posted on YouTube videos, information on how\n    many times a video has been liked, search for videos with particular\n    content, and much more. You can also scrape captions from a few\n    videos. To learn more about the YouTube API, see\n    <https://developers.google.com/youtube/v3/>.  "
   },
   {
     "id": 22545,
@@ -3090,11 +2782,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "wikilake Scrape Lake Metadata Tables from Wikipedia Scrape lake metadata tables from Wikipedia <https://www.wikipedia.org/>.   ",
-    "cran_version": "0.7.1",
-    "published": "2026-11-14",
-    "downloads": 620,
-    "revdeps": 0
+    "search_text": "wikilake Scrape Lake Metadata Tables from Wikipedia Scrape lake metadata tables from Wikipedia <https://www.wikipedia.org/>.   "
   },
   {
     "id": 23133,
@@ -3113,11 +2801,7 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "woodValuationDE Wood Valuation Germany Monetary valuation of wood in German forests\n             (stumpage values), including estimations of harvest quantities, \n             wood revenues, and harvest costs. The functions are sensitive to\n             tree species, mean diameter of the harvested trees, stand quality,\n             and logging method. The functions include estimations for the\n             consequences of disturbances on revenues and costs. The underlying\n             assortment tables are taken from Offer and Staupendahl (2018) with\n             corresponding functions for salable and skidded volume derived in\n             Fuchs et al. (2023). Wood revenue and harvest cost\n             functions were taken from v. Bodelschwingh (2018). The consequences\n             of disturbances refer to Dieter (2001), Moellmann and Moehring\n             (2017), and Fuchs et al. (2022a, 2022b). For the full references \n             see documentation of the functions, package README, and Fuchs et\n             al. (2023). Apart from Dieter (2001) and Moellmann and\n             Moehring (2017), all functions and factors are based on data from\n             HessenForst, the forest administration of the Federal State of\n             Hesse in Germany.  ",
-    "cran_version": "1.0.2",
-    "published": "2024-06-17",
-    "downloads": 441,
-    "revdeps": 0
+    "search_text": "woodValuationDE Wood Valuation Germany Monetary valuation of wood in German forests\n             (stumpage values), including estimations of harvest quantities, \n             wood revenues, and harvest costs. The functions are sensitive to\n             tree species, mean diameter of the harvested trees, stand quality,\n             and logging method. The functions include estimations for the\n             consequences of disturbances on revenues and costs. The underlying\n             assortment tables are taken from Offer and Staupendahl (2018) with\n             corresponding functions for salable and skidded volume derived in\n             Fuchs et al. (2023). Wood revenue and harvest cost\n             functions were taken from v. Bodelschwingh (2018). The consequences\n             of disturbances refer to Dieter (2001), Moellmann and Moehring\n             (2017), and Fuchs et al. (2022a, 2022b). For the full references \n             see documentation of the functions, package README, and Fuchs et\n             al. (2023). Apart from Dieter (2001) and Moellmann and\n             Moehring (2017), all functions and factors are based on data from\n             HessenForst, the forest administration of the Federal State of\n             Hesse in Germany.  "
   },
   {
     "id": 23293,
@@ -3136,10 +2820,6 @@
     "stars": 0,
     "primary_category": "general",
     "source_universe": "cran-direct",
-    "search_text": "ypr Yield Per Recruit An implementation of equilibrium-based yield per recruit\n    methods.  Yield per recruit methods can used to estimate the optimal\n    yield for a fish population as described by Walters and Martell (2004)\n    <isbn:0-691-11544-3>.  The yield can be based on the number of fish\n    caught (or harvested) or biomass caught for all fish or just large\n    (trophy) individuals.  ",
-    "cran_version": "0.6.0",
-    "published": "2022-08-29",
-    "downloads": 512,
-    "revdeps": 0
+    "search_text": "ypr Yield Per Recruit An implementation of equilibrium-based yield per recruit\n    methods.  Yield per recruit methods can used to estimate the optimal\n    yield for a fish population as described by Walters and Martell (2004)\n    <isbn:0-691-11544-3>.  The yield can be based on the number of fish\n    caught (or harvested) or biomass caught for all fish or just large\n    (trophy) individuals.  "
   }
 ]

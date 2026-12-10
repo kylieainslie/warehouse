@@ -29,11 +29,7 @@
     "score": 15.5722,
     "stars": 562,
     "primary_category": "tidyverse",
-    "source_universe": "tidyverse",
-    "cran_version": "0.5.2",
-    "published": "2026-11-10",
-    "downloads": 38211,
-    "revdeps": 31
+    "source_universe": "tidyverse"
   },
   {
     "id": 1051,
@@ -65,11 +61,7 @@
     "score": 9.7775,
     "stars": 151,
     "primary_category": "tidyverse",
-    "source_universe": "tidyverse",
-    "cran_version": "0.4.0",
-    "published": "2026-11-10",
-    "downloads": 1774,
-    "revdeps": 1
+    "source_universe": "tidyverse"
   },
   {
     "id": 941,
@@ -111,11 +103,7 @@
     "score": 6.2833,
     "stars": 12,
     "primary_category": "ropensci",
-    "source_universe": "ropensci",
-    "cran_version": "1.0.3",
-    "published": "2025-04-07",
-    "downloads": 555,
-    "revdeps": 0
+    "source_universe": "ropensci"
   },
   {
     "id": 770,
@@ -131,11 +119,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "1.4.1",
-    "published": "2026-11-02",
-    "downloads": 695,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 3793,
@@ -151,11 +135,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.2.0",
-    "published": "2024-02-15",
-    "downloads": 477,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 4466,
@@ -171,11 +151,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.3.2",
-    "published": "2026-02-14",
-    "downloads": 509,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 4467,
@@ -191,11 +167,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.9.0",
-    "published": "2026-10-20",
-    "downloads": 701,
-    "revdeps": 3
+    "source_universe": "cran-direct"
   },
   {
     "id": 4469,
@@ -211,11 +183,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "1.3.0",
-    "published": "2026-08-27",
-    "downloads": 437,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 5735,
@@ -231,11 +199,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.1.3",
-    "published": "2026-06-29",
-    "downloads": 597,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 6087,
@@ -251,11 +215,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.1.7",
-    "published": "2026-02-22",
-    "downloads": 470,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 7750,
@@ -271,11 +231,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.1.0",
-    "published": "2023-04-27",
-    "downloads": 515,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 8390,
@@ -291,11 +247,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "1.1.6",
-    "published": "2026-07-07",
-    "downloads": 811,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 8673,
@@ -311,11 +263,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.1.3",
-    "published": "2023-09-08",
-    "downloads": 604,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 9818,
@@ -331,11 +279,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "1.3.1",
-    "published": "2026-01-10",
-    "downloads": 565,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 9819,
@@ -351,11 +295,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.1.4",
-    "published": "2026-02-15",
-    "downloads": 471,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 9821,
@@ -371,11 +311,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.2.3",
-    "published": "2023-05-05",
-    "downloads": 850,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 9822,
@@ -391,11 +327,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.3.1",
-    "published": "2025-08-18",
-    "downloads": 1653,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 12889,
@@ -411,11 +343,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.2.0",
-    "published": "2026-03-08",
-    "downloads": 910,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 12980,
@@ -431,11 +359,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.17.2",
-    "published": "2025-09-01",
-    "downloads": 812,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 13385,
@@ -467,11 +391,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "1.3.0",
-    "published": "2026-11-27",
-    "downloads": 882,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 13575,
@@ -487,11 +407,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.4.0",
-    "published": "2024-05-21",
-    "downloads": 1058,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 13660,
@@ -507,11 +423,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.0.3",
-    "published": "2025-02-13",
-    "downloads": 429,
-    "revdeps": 1
+    "source_universe": "cran-direct"
   },
   {
     "id": 14027,
@@ -527,11 +439,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "1.0.0",
-    "published": "2024-10-15",
-    "downloads": 394,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 15491,
@@ -547,11 +455,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "2.0.8",
-    "published": "2026-09-01",
-    "downloads": 521,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 15553,
@@ -567,11 +471,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.2.0",
-    "published": "2025-08-18",
-    "downloads": 684,
-    "revdeps": 1
+    "source_universe": "cran-direct"
   },
   {
     "id": 15768,
@@ -587,11 +487,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "1.0.3",
-    "published": "2026-09-18",
-    "downloads": 3528,
-    "revdeps": 1
+    "source_universe": "cran-direct"
   },
   {
     "id": 15852,
@@ -607,11 +503,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.2.1",
-    "published": "2024-06-27",
-    "downloads": 472,
-    "revdeps": 1
+    "source_universe": "cran-direct"
   },
   {
     "id": 17159,
@@ -627,11 +519,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.5.0",
-    "published": "2024-03-13",
-    "downloads": 461,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 17231,
@@ -647,11 +535,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "1.2.2",
-    "published": "2025-01-08",
-    "downloads": 1112,
-    "revdeps": 4
+    "source_universe": "cran-direct"
   },
   {
     "id": 17296,
@@ -667,11 +551,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.4.1",
-    "published": "2023-03-15",
-    "downloads": 897,
-    "revdeps": 3
+    "source_universe": "cran-direct"
   },
   {
     "id": 17804,
@@ -687,11 +567,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.0.3",
-    "published": "2024-03-29",
-    "downloads": 460,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 18430,
@@ -707,11 +583,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "1.0.0",
-    "published": "2024-08-23",
-    "downloads": 440,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 19723,
@@ -727,11 +599,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.3.1",
-    "published": "2026-08-24",
-    "downloads": 877,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 19910,
@@ -747,11 +615,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.11.0.3",
-    "published": "2026-08-31",
-    "downloads": 474,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 20542,
@@ -767,11 +631,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.1.1",
-    "published": "2025-01-27",
-    "downloads": 522,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 20609,
@@ -787,11 +647,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.5.0",
-    "published": "2026-09-09",
-    "downloads": 3241,
-    "revdeps": 7
+    "source_universe": "cran-direct"
   },
   {
     "id": 21414,
@@ -807,11 +663,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.1.0",
-    "published": "2025-06-02",
-    "downloads": 403,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 22102,
@@ -827,11 +679,7 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.8.0",
-    "published": "2026-11-16",
-    "downloads": 1175,
-    "revdeps": 0
+    "source_universe": "cran-direct"
   },
   {
     "id": 22112,
@@ -847,10 +695,6 @@
     "score": "NA",
     "stars": 0,
     "primary_category": "general",
-    "source_universe": "cran-direct",
-    "cran_version": "0.4.0",
-    "published": "2026-04-21",
-    "downloads": 529,
-    "revdeps": 1
+    "source_universe": "cran-direct"
   }
 ]

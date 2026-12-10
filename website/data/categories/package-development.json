@@ -9,18 +9,9 @@
     "url": "https://github.com/PRL-PRG/mutator",
     "exports": [],
     "topics": [
-      [
-        "mutation testing",
-        "testing",
-        "package quality",
-        "validation"
-      ]
+      ["mutation testing", "testing", "package quality", "validation"]
     ],
     "score": "NA",
-    "stars": 0,
-    "cran_version": "0.3.1",
-    "published": "2026-11-17",
-    "downloads": 550,
-    "revdeps": 0
+    "stars": 0
   }
 ]
