@@ -211,3 +211,19 @@ test_that("category counts match the number of packages in each file", {
   counts <- jsonlite::fromJSON(out)
   expect_equal(counts, list(empty = 0L, numbats = 2L))
 })
+
+test_that("category_package_list adds package signals when given", {
+  pkgs <- data.frame(
+    id = c("a", "b"), package_name = c("pkgA", "pkgB"), title = "", description = "",
+    version = "1.0", maintainer = "", url = "", exports = "[]", topics = "[]",
+    score = 1, stars = 0, stringsAsFactors = FALSE
+  )
+  signals <- list(pkgA = list(published = "2026-01-02", downloads = 10L, revdeps = 3L))
+
+  out <- ej$category_package_list(pkgs, signals)
+  expect_equal(out[[1]]$published, "2026-01-02")
+  expect_equal(out[[1]]$revdeps, 3L)
+  # No signals known: no extra fields, not nulls
+  expect_null(out[[2]]$published)
+  expect_false("published" %in% names(ej$category_package_list(pkgs)[[1]]))
+})
