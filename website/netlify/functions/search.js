@@ -362,13 +362,60 @@ function searchPackages(packages, searchTerms, limit = 50) {
     .map(s => s.pkg.package_name);
 }
 
+// How long to wait for Claude (including the SDK's retries) before returning
+// keyword results. The browser gives up after 15 s (js/search.js).
+const CLAUDE_DEADLINE_MS = 10000;
+
+// Most results returned by a search
+const MAX_RESULTS = 100;
+
+// How many of the top keyword matches for the user's own query are ranked
+// together with Claude's suggestions
+const KEYWORD_POOL = 10;
+
+// Reciprocal rank fusion constant, k = 60 as in Cormack, Clarke & Buettcher
+// (2009). Larger values flatten the difference between ranks.
+const RRF_K = 60;
+
+/**
+ * Rank packages from several ranked lists with reciprocal rank fusion: each
+ * list gives a package 1 / (RRF_K + rank), and the scores are summed. No list
+ * comes first automatically: the top of each list scores the same, and a
+ * package in several lists ranks above one in a single list.
+ * @param {string[][]} rankings - Ranked lists of package names (best first)
+ * @param {number} limit - Maximum number of names to return
+ * @param {string[]} tiebreak - Ranking that orders packages with equal
+ *   scores (e.g. the top of two lists); otherwise the best single rank wins
+ * @returns {string[]} Combined ranking
+ */
+function fuseRankings(rankings, limit = 100, tiebreak = []) {
+  const scores = new Map();
+  const bestRank = new Map();
+  for (const list of rankings) {
+    const seen = new Set();
+    list.forEach((name, i) => {
+      if (seen.has(name)) return; // count each package once per list
+      seen.add(name);
+      scores.set(name, (scores.get(name) || 0) + 1 / (RRF_K + i + 1));
+      bestRank.set(name, Math.min(bestRank.get(name) ?? Infinity, i));
+    });
+  }
+  const tieRank = new Map(tiebreak.map((name, i) => [name, i]));
+  const tie = name => tieRank.get(name) ?? Infinity;
+  return [...scores.keys()]
+    .sort((a, b) => (scores.get(b) - scores.get(a)) || (tie(a) - tie(b)) ||
+      (bestRank.get(a) - bestRank.get(b)))
+    .slice(0, limit);
+}
+
 // System prompt - Claude recommends packages based on its knowledge
 const SEARCH_PROMPT = `You are an expert R programmer. A user wants to find R packages for a specific task.
 
 Based on your knowledge of R packages, suggest packages that can accomplish their goal. Think about:
 - What methodology or functionality they need
 - Which R packages implement that functionality
-- Both specialized packages AND general-purpose packages that include the feature
+- Packages made specifically for the user's topic come first (for "crime": crime data and crime analysis packages)
+- General-purpose packages only if they directly do the task, after the specific ones
 
 Return a JSON object with:
 - "packages": array of R package names (most relevant first, up to 20)
@@ -451,6 +498,74 @@ function parseAIResponse(responseText) {
   return { packages, terms, salvaged: true };
 }
 
+/**
+ * Best link for a package: its first listed URL, else its repository, else
+ * its CRAN, Bioconductor or R-universe page.
+ * @param {Object} pkg - Package record from the search index
+ * @returns {string|null} URL, or null if none is known
+ */
+function homepageUrl(pkg) {
+  const first = s => (s || '').split(/[\s,]+/).find(u => /^https?:\/\//i.test(u));
+  const url = first(pkg.url) || first(pkg.repository);
+  if (url) return url;
+  const source = String(pkg.source_universe || '').toLowerCase();
+  const name = encodeURIComponent(pkg.package_name);
+  if (source === 'cran-direct' || source === 'cran') {
+    return `https://CRAN.R-project.org/package=${name}`;
+  }
+  if (source === 'bioconductor' || source === 'bioc') {
+    return `https://bioconductor.org/packages/${name}`;
+  }
+  // Other sources without a prefix ("mrc-ide", "mlr-org", ...) are R-universe universes
+  if (/^[a-z0-9][a-z0-9._-]*$/.test(source) && !['r-forge', 'submitted', 'biocstaging', 'topic-search'].includes(source)) {
+    return `https://${source}.r-universe.dev/${name}`;
+  }
+  return null;
+}
+
+/**
+ * Details returned for each result when a client asks for them
+ * (`details: true`), e.g. the rwarehouse R package.
+ * @param {Object} pkg - Package record from the search index
+ * @returns {Object} Package details
+ */
+function packageDetails(pkg) {
+  const number = x => (Number.isFinite(Number(x)) && x !== '' && x !== null ? Number(x) : null);
+  return {
+    package: pkg.package_name,
+    title: pkg.title || null,
+    description: pkg.description ? String(pkg.description).replace(/\s+/g, ' ').trim() : null,
+    version: pkg.version || null,
+    url: homepageUrl(pkg),
+    warehouse_url: `https://rwarehouse.netlify.app/packages/${encodeURIComponent(pkg.package_name)}`,
+    category: pkg.primary_category || null,
+    source: pkg.source_universe || null,
+    stars: number(pkg.stars)
+  };
+}
+
+/**
+ * Add a `results` array of package details to a response, if requested.
+ * The `packages` array of names is always kept for existing clients.
+ * @param {Object} payload - Response body
+ * @param {Object} options - { details: boolean, limit: number|undefined }
+ * @param {Array<Object>} packages - All packages, for looking up details
+ * @returns {Object} The payload, with `results` added when requested
+ */
+function addDetails(payload, { details, limit }, packages) {
+  if (Number.isInteger(limit) && limit > 0) {
+    payload.packages = payload.packages.slice(0, limit);
+  }
+  if (details) {
+    const byName = new Map(packages.map(p => [p.package_name, p]));
+    payload.results = payload.packages
+      .map(name => byName.get(name))
+      .filter(Boolean)
+      .map(packageDetails);
+  }
+  return payload;
+}
+
 // Allowed origins for CORS
 const ALLOWED_ORIGINS = [
   'https://rwarehouse.netlify.app',
@@ -508,25 +623,14 @@ exports.handler = withAuditLog('search', async function(event, context) {
   // Merge rate limit headers
   Object.assign(headers, rateLimit.headers);
 
-  // Check for API key
-  if (!process.env.ANTHROPIC_API_KEY) {
-    return {
-      statusCode: 503,
-      headers,
-      body: JSON.stringify({
-        error: 'Search service not configured',
-        packages: []
-      })
-    };
-  }
-
   try {
-    const anthropic = new Anthropic({
-      apiKey: process.env.ANTHROPIC_API_KEY
-    });
-
     const body = JSON.parse(event.body);
     const { query } = body;
+    // Optional, for API clients such as the rwarehouse R package
+    const responseOptions = {
+      details: body.details === true,
+      limit: Number.isInteger(body.limit) && body.limit > 0 ? Math.min(body.limit, 100) : undefined
+    };
 
     const MAX_QUERY_LENGTH = 500;
     if (!query || typeof query !== 'string' || query.trim().length < 2 || query.trim().length > MAX_QUERY_LENGTH) {
@@ -561,7 +665,7 @@ exports.handler = withAuditLog('search', async function(event, context) {
       return {
         statusCode: 200,
         headers,
-        body: JSON.stringify({
+        body: JSON.stringify(addDetails({
           packages: [exactMatch.package_name],
           query: query.trim(),
           ai_suggestions: 0,
@@ -571,20 +675,43 @@ exports.handler = withAuditLog('search', async function(event, context) {
             input_tokens: 0,
             output_tokens: 0
           }
-        })
+        }, responseOptions, packages))
       };
     }
 
-    // Ask Claude what packages can do this task
-    const response = await anthropic.messages.create({
-      model: config.models.fast,
-      max_tokens: config.limits.maxTokens.search,
-      system: SEARCH_PROMPT,
-      messages: [{
-        role: 'user',
-        content: `Find R packages that can: ${query.trim()}`
-      }]
-    });
+    // Ask Claude what packages can do this task. Without Claude (no API key,
+    // or the request fails), the keyword ranking for the query is the result.
+    let response;
+    try {
+      if (!process.env.ANTHROPIC_API_KEY) throw new Error('ANTHROPIC_API_KEY not set');
+      const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+      response = await anthropic.messages.create({
+        model: config.models.fast,
+        max_tokens: config.limits.maxTokens.search,
+        system: SEARCH_PROMPT,
+        messages: [{
+          role: 'user',
+          content: `Find R packages that can: ${query.trim()}`
+        }]
+      // One deadline for the request and the SDK's retries, so a slow Claude
+      // still leaves time to return keyword results before the browser gives up
+      }, { signal: AbortSignal.timeout(CLAUDE_DEADLINE_MS) });
+    } catch (error) {
+      console.error('Claude unavailable, returning keyword results:', error.message);
+      const keywordOnly = searchPackages(packages, [query.trim()], MAX_RESULTS);
+      return {
+        statusCode: 200,
+        headers,
+        body: JSON.stringify(addDetails({
+          packages: keywordOnly,
+          query: query.trim(),
+          ai_available: false,
+          ai_suggestions: 0,
+          db_matches: keywordOnly.length,
+          usage: { input_tokens: 0, output_tokens: 0 }
+        }, responseOptions, packages))
+      };
+    }
 
     // Extract response text
     const responseText = response.content
@@ -635,48 +762,44 @@ exports.handler = withAuditLog('search', async function(event, context) {
     console.log(`Filtered to ${filteredTerms.length} specific terms: ${filteredTerms.join(', ')}`);
 
     // Search database and combine results with Claude suggestions
-    const MAX_RESULTS = 100;
     const allTerms = [query.trim(), ...filteredTerms];
     const dbMatches = searchPackages(packages, allTerms, MAX_RESULTS);
 
-    // Combine: Claude's suggestions first, then DB matches
-    const packageSet = new Set();
-    const finalResults = [];
+    // Claude's suggestions that exist in our database, with our spelling
+    const byLowerName = new Map(packages.map(p => [p.package_name.toLowerCase(), p.package_name]));
+    const aiMatches = [...new Set(aiPackages
+      .map(name => byLowerName.get(String(name).toLowerCase()))
+      .filter(Boolean))];
 
-    // Add Claude's suggestions that exist in our database
-    for (const name of aiPackages) {
-      if (finalResults.length >= MAX_RESULTS) break;
-      const found = packages.find(p =>
-        p.package_name.toLowerCase() === name.toLowerCase()
-      );
-      if (found && !packageSet.has(found.package_name)) {
-        packageSet.add(found.package_name);
-        finalResults.push(found.package_name);
-      }
-    }
-
-    // Add database search results
-    for (const name of dbMatches) {
-      if (finalResults.length >= MAX_RESULTS) break;
-      if (!packageSet.has(name)) {
-        packageSet.add(name);
-        finalResults.push(name);
-      }
-    }
+    // Hybrid search: Claude's ranking and the keyword (BM25) ranking for the
+    // user's own words, combined with reciprocal rank fusion so neither comes
+    // first by default. Then the remaining keyword matches, which also use
+    // Claude's search terms.
+    const keywordMatches = searchPackages(packages, [query.trim()], KEYWORD_POOL);
+    const finalResults = [...new Set([
+      // Ties (e.g. Claude's #1 and the top keyword match) go to the better
+      // keyword match for the query and Claude's terms
+      ...fuseRankings([aiMatches, keywordMatches], MAX_RESULTS, dbMatches),
+      ...dbMatches
+    ])].slice(0, MAX_RESULTS);
 
     return {
       statusCode: 200,
       headers,
-      body: JSON.stringify({
+      body: JSON.stringify(addDetails({
         packages: finalResults,
         query: query.trim(),
+        ai_available: true,
         ai_suggestions: aiPackages.length,
         db_matches: dbMatches.length,
+        // How the results were built, for debugging and tuning the ranking
+        ai_packages: aiPackages,
+        search_terms: filteredTerms,
         usage: {
           input_tokens: response.usage.input_tokens,
           output_tokens: response.usage.output_tokens
         }
-      })
+      }, responseOptions, packages))
     };
 
   } catch (error) {
@@ -702,8 +825,12 @@ module.exports.calculateIDF = calculateIDF;
 module.exports.buildDocumentIndex = buildDocumentIndex;
 module.exports.calculateFieldBM25 = calculateFieldBM25;
 module.exports.searchPackages = searchPackages;
+module.exports.fuseRankings = fuseRankings;
 module.exports.loadPackages = loadPackages;
 module.exports.parseAIResponse = parseAIResponse;
+module.exports.homepageUrl = homepageUrl;
+module.exports.packageDetails = packageDetails;
+module.exports.addDetails = addDetails;
 module.exports.localIndexPaths = localIndexPaths;
 module.exports.BM25_K1 = BM25_K1;
 module.exports.BM25_B = BM25_B;

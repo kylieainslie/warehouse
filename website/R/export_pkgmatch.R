@@ -20,6 +20,7 @@ PKGMATCH_SEARCH_PATH <- file.path(getwd(), "data", "packages-search.json")
 PKGMATCH_OUT_DIR <- file.path(getwd(), "data", "pkgmatch")
 PKGMATCH_INDEX_FILE <- "warehouse-bm25.Rds"
 PKGMATCH_META_FILE <- "warehouse-bm25.json"
+PKGMATCH_PACKAGES_FILE <- "warehouse-packages.Rds"
 
 #' Text used for the "full" and "descs_only" parts of the index.
 #' @param packages List of package records from packages-search.json
@@ -42,6 +43,61 @@ pkgmatch_index_text <- function(packages) {
   list(
     full = stats::setNames(as.list(full), pkg_names),
     descs_only = stats::setNames(as.list(descs_only), pkg_names)
+  )
+}
+
+#' Best link for a package: first listed URL, else repository, else its CRAN,
+#' Bioconductor or R-universe page. Matches homepageUrl() in netlify/functions/search.js.
+#' @param p A package record from packages-search.json
+#' @return A URL, or NA
+pkgmatch_homepage_url <- function(p) {
+  first_url <- function(x) {
+    if (is.null(x) || length(x) == 0) return(NA_character_)
+    parts <- strsplit(paste(unlist(x), collapse = " "), "[[:space:],]+")[[1]]
+    parts <- parts[grepl("^https?://", parts, ignore.case = TRUE)]
+    if (length(parts) == 0) NA_character_ else parts[[1]]
+  }
+  url <- first_url(p$url)
+  if (is.na(url)) url <- first_url(p$repository)
+  if (!is.na(url)) return(url)
+  source <- tolower(paste(unlist(p$source_universe), collapse = ""))
+  name <- utils::URLencode(p$package_name, reserved = TRUE)
+  if (source %in% c("cran-direct", "cran")) return(paste0("https://CRAN.R-project.org/package=", name))
+  if (source %in% c("bioconductor", "bioc")) return(paste0("https://bioconductor.org/packages/", name))
+  # Other sources without a prefix ("mrc-ide", "mlr-org", ...) are R-universe universes
+  if (grepl("^[a-z0-9][a-z0-9._-]*$", source) &&
+      !source %in% c("r-forge", "submitted", "biocstaging", "topic-search")) {
+    return(paste0("https://", source, ".r-universe.dev/", name))
+  }
+  NA_character_
+}
+
+#' Table of package details to show alongside search results
+#' (same fields the search API returns with `details: true`).
+#' @param packages List of package records from packages-search.json
+#' @return A data frame with one row per package
+pkgmatch_package_details <- function(packages) {
+  chr <- function(name) vapply(packages, function(p) {
+    x <- p[[name]]
+    if (is.null(x) || length(x) == 0) return(NA_character_)
+    x <- trimws(gsub("[[:space:]]+", " ", paste(unlist(x), collapse = " ")))
+    if (nzchar(x) && x != "NA") x else NA_character_
+  }, character(1))
+  pkg_names <- chr("package_name")
+  stars <- suppressWarnings(as.integer(chr("stars")))
+  data.frame(
+    package = pkg_names,
+    title = chr("title"),
+    description = chr("description"),
+    version = chr("version"),
+    url = vapply(packages, pkgmatch_homepage_url, character(1)),
+    warehouse_url = paste0("https://rwarehouse.netlify.app/packages/",
+                           vapply(pkg_names, utils::URLencode, character(1), reserved = TRUE)),
+    category = chr("primary_category"),
+    source = chr("source_universe"),
+    stars = stars,
+    stringsAsFactors = FALSE,
+    row.names = NULL
   )
 }
 
@@ -90,13 +146,17 @@ export_pkgmatch_index <- function(search_path = PKGMATCH_SEARCH_PATH,
   dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
   index_path <- file.path(out_dir, PKGMATCH_INDEX_FILE)
   meta_path <- file.path(out_dir, PKGMATCH_META_FILE)
+  packages_path <- file.path(out_dir, PKGMATCH_PACKAGES_FILE)
   saveRDS(index, index_path, compress = "xz")
+  saveRDS(pkgmatch_package_details(packages), packages_path, compress = "xz")
 
   meta <- list(
     schema_version = PKGMATCH_INDEX_SCHEMA,
     file = PKGMATCH_INDEX_FILE,
     md5 = unname(tools::md5sum(index_path)),
     size_bytes = file.size(index_path),
+    packages_file = PKGMATCH_PACKAGES_FILE,
+    packages_md5 = unname(tools::md5sum(packages_path)),
     n_packages = length(packages),
     pkgmatch_version = as.character(utils::packageVersion("pkgmatch")),
     data_generated_at = data$metadata$generated_at %||% NA_character_,
@@ -104,9 +164,11 @@ export_pkgmatch_index <- function(search_path = PKGMATCH_SEARCH_PATH,
   )
   write_json(meta, meta_path, auto_unbox = TRUE, pretty = TRUE)
 
-  message(sprintf("  wrote %s (%.1f MB) and %s",
-                  index_path, file.size(index_path) / 1e6, basename(meta_path)))
-  invisible(c(index = index_path, meta = meta_path))
+  message(sprintf("  wrote %s (%.1f MB), %s (%.1f MB) and %s",
+                  index_path, file.size(index_path) / 1e6,
+                  basename(packages_path), file.size(packages_path) / 1e6,
+                  basename(meta_path)))
+  invisible(c(index = index_path, meta = meta_path, packages = packages_path))
 }
 
 `%||%` <- function(x, y) if (is.null(x) || length(x) == 0) y else x
