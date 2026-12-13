@@ -1,10 +1,10 @@
 [
   {
-    "id": 8984,
+    "id": 9019,
     "package_name": "admiral",
     "title": "ADaM in R Asset Library",
     "description": "A toolbox for programming Clinical Data Interchange\nStandards Consortium (CDISC) compliant Analysis Data Model\n(ADaM) datasets in R. ADaM datasets are a mandatory part of any\nNew Drug or Biologics License Application submitted to the\nUnited States Food and Drug Administration (FDA). Analysis\nderivations are implemented in accordance with the \"Analysis\nData Model Implementation Guide\" (CDISC Analysis Data Model\nTeam, 2021,\n<https://www.cdisc.org/standards/foundational/adam>).",
-    "version": "1.5.0.9036",
+    "version": "1.6.1.9001",
     "maintainer": "Edoardo Mancini <edoardo.mancini@roche.com>",
     "url": "https://pharmaverse.github.io/admiral/,\nhttps://github.com/pharmaverse/admiral",
     "exports": [
@@ -168,11 +168,15 @@
       ["open-source"],
       ["pharmaverse"]
     ],
-    "score": 15.0828,
-    "stars": 328
+    "score": 15.0841,
+    "stars": 329,
+    "cran_version": "1.6.1",
+    "published": "2026-12-07",
+    "downloads": 3502,
+    "revdeps": 7
   },
   {
-    "id": 24475,
+    "id": 24582,
     "package_name": "rtables",
     "title": "Reporting Tables",
     "description": "Reporting tables often have structure that goes beyond\nsimple rectangular data. The 'rtables' package provides a\nframework for declaring complex multi-level tabulations and\nthen applying them to data. This framework models both\ntabulation and the resulting tables as hierarchical, tree-like\nobjects which support sibling sub-tables, arbitrary splitting\nor grouping of data in row and column dimensions, cells\ncontaining multiple values, and the concept of contextual\nsummary computations. A convenient pipe-able interface is\nprovided for declaring table layouts and the corresponding\ncomputations, and then applying them to data.",
@@ -426,11 +430,15 @@
       ["pharmaceuticals"],
       ["tables"]
     ],
-    "score": 14.951,
-    "stars": 262
+    "score": 14.9028,
+    "stars": 262,
+    "cran_version": "0.6.17",
+    "published": "2026-10-01",
+    "downloads": 5458,
+    "revdeps": 15
   },
   {
-    "id": 27246,
+    "id": 27362,
     "package_name": "tern",
     "title": "Create Common TLGs Used in Clinical Trials",
     "description": "Table, Listings, and Graphs (TLG) library for common\noutputs used in clinical trials.",
@@ -754,11 +762,15 @@
       ["outputs"],
       ["tables"]
     ],
-    "score": 13.5762,
-    "stars": 108
+    "score": 13.3454,
+    "stars": 108,
+    "cran_version": "0.9.13",
+    "published": "2026-10-09",
+    "downloads": 1437,
+    "revdeps": 10
   },
   {
-    "id": 19595,
+    "id": 19680,
     "package_name": "mmrm",
     "title": "Mixed Models for Repeated Measures",
     "description": "Mixed models for repeated measures (MMRM) are a popular\nchoice for analyzing longitudinal continuous outcomes in\nrandomized clinical trials and beyond; see Cnaan, Laird and\nSlasor (1997)\n<doi:10.1002/(SICI)1097-0258(19971030)16:20%3C2349::AID-SIM667%3E3.0.CO;2-E>\nfor a tutorial and Mallinckrodt, Lane, Schnell, Peng and\nMancuso (2008) <doi:10.1177/009286150804200402> for a review.\nThis package implements MMRM based on the marginal linear model\nwithout random effects using Template Model Builder ('TMB')\nwhich enables fast and robust model fitting. Users can specify\na variety of covariance matrices, weight observations, fit\nmodels with restricted or standard maximum likelihood\ninference, perform hypothesis testing with Satterthwaite or\nKenward-Roger adjustment, and extract least square means\nestimates by using 'emmeans'.",
@@ -788,10 +800,14 @@
       ["cpp"]
     ],
     "score": 13.331,
-    "stars": 162
+    "stars": 162,
+    "cran_version": "0.3.19",
+    "published": "2026-10-06",
+    "downloads": 7653,
+    "revdeps": 6
   },
   {
-    "id": 27187,
+    "id": 27303,
     "package_name": "teal",
     "title": "Exploratory Web Apps for Analyzing Clinical Trials Data",
     "description": "A 'shiny' based interactive exploration framework for\nanalyzing clinical trials data. 'teal' currently provides a\ndynamic filtering facility and different data viewers. 'teal'\n'shiny' applications are built using standard 'shiny' modules.",
@@ -846,11 +862,15 @@
       ["shiny"],
       ["webapp"]
     ],
-    "score": 13.1883,
-    "stars": 268
+    "score": 13.1882,
+    "stars": 269,
+    "cran_version": "1.2.1",
+    "published": "2026-07-29",
+    "downloads": 1008,
+    "revdeps": 6
   },
   {
-    "id": 10766,
+    "id": 10807,
     "package_name": "cards",
     "title": "Analysis Results Data",
     "description": "Construct CDISC (Clinical Data Interchange Standards\nConsortium) compliant Analysis Results Data objects. These\nobjects are used and re-used to construct summary tables,\nvisualizations, and written reports. The package also exports\nutilities for working with these objects and creating new\nAnalysis Results Data objects.",
@@ -956,14 +976,18 @@
       ["dataset"]
     ],
     "score": 12.6979,
-    "stars": 62
+    "stars": 62,
+    "cran_version": "0.9.0",
+    "published": "2026-08-21",
+    "downloads": 42605,
+    "revdeps": 7
   },
   {
-    "id": 8986,
+    "id": 9021,
     "package_name": "admiraldev",
     "title": "Utility Functions and Development Tools for the Admiral Package\nFamily",
     "description": "Utility functions to check data, variables and conditions\nfor functions used in 'admiral' and 'admiral' extension\npackages. Additional utility helper functions to assist\ndevelopers with maintaining documentation, testing and general\nupkeep of 'admiral' and 'admiral' extension packages.",
-    "version": "1.6.1.9001",
+    "version": "1.6.1.9002",
     "maintainer": "Edoardo Mancini <edoardo.mancini@roche.com>",
     "url": "https://pharmaverse.github.io/admiraldev/,\nhttps://github.com/pharmaverse/admiraldev/",
     "exports": [
@@ -1038,11 +1062,15 @@
       ["what_is_it"]
     ],
     "topics": [],
-    "score": 12.1007,
-    "stars": 22
+    "score": 12.1355,
+    "stars": 23,
+    "cran_version": "1.6.1",
+    "published": "2026-12-04",
+    "downloads": 3339,
+    "revdeps": 10
   },
   {
-    "id": 10767,
+    "id": 10808,
     "package_name": "cardx",
     "title": "Extra Analysis Results Data Utilities",
     "description": "Create extra Analysis Results Data (ARD) summary objects.\nThe package supplements the simple ARD functions from the\n'cards' package, exporting functions to put statistical results\nin the ARD format. These objects are used and re-used to\nconstruct summary tables, visualizations, and written reports.",
@@ -1128,10 +1156,14 @@
     ],
     "topics": [],
     "score": 11.6368,
-    "stars": 23
+    "stars": 23,
+    "cran_version": "0.3.5",
+    "published": "2026-11-28",
+    "downloads": 41718,
+    "revdeps": 6
   },
   {
-    "id": 27192,
+    "id": 27308,
     "package_name": "teal.modules.clinical",
     "title": "'teal' Modules for Standard Clinical Outputs",
     "description": "Provides user-friendly tools for creating and customizing\nclinical trial reports. By leveraging the 'teal' framework,\nthis package provides 'teal' modules to easily create an\ninteractive panel that allows for seamless adjustments to data\npresentation, thereby streamlining the creation of detailed and\naccurate reports.",
@@ -1208,10 +1240,14 @@
       ["shiny"]
     ],
     "score": 10.8146,
-    "stars": 43
+    "stars": 43,
+    "cran_version": "0.14.0",
+    "published": "2026-10-09",
+    "downloads": 733,
+    "revdeps": 1
   },
   {
-    "id": 29070,
+    "id": 29194,
     "package_name": "xportr",
     "title": "Utilities to Output CDISC SDTM/ADaM XPT Files",
     "description": "Tools to build CDISC compliant data sets and check for\nCDISC compliance.",
@@ -1237,14 +1273,18 @@
       ["xpt"]
     ],
     "score": 10.7452,
-    "stars": 56
+    "stars": 56,
+    "cran_version": "0.6.1",
+    "published": "2026-10-30",
+    "downloads": 1439,
+    "revdeps": 1
   },
   {
-    "id": 8990,
+    "id": 9025,
     "package_name": "admiralonco",
     "title": "Oncology Extension Package for ADaM in 'R' Asset Library",
     "description": "Programming oncology specific Clinical Data Interchange\nStandards Consortium (CDISC) compliant Analysis Data Model\n(ADaM) datasets in 'R'. ADaM datasets are a mandatory part of\nany New Drug or Biologics License Application submitted to the\nUnited States Food and Drug Administration (FDA). Analysis\nderivations are implemented in accordance with the \"Analysis\nData Model Implementation Guide\" (CDISC Analysis Data Model\nTeam (2021),\n<https://www.cdisc.org/standards/foundational/adam>).  The\npackage is an extension package of the 'admiral' package.",
-    "version": "1.5.0.9002",
+    "version": "1.5.0.9003",
     "maintainer": "Stefan Bundfuss <stefan.bundfuss@external.roche.com>",
     "url": "https://pharmaverse.github.io/admiralonco/,\nhttps://github.com/pharmaverse/admiralonco",
     "exports": [
@@ -1280,11 +1320,15 @@
       ["trts_censor"]
     ],
     "topics": [],
-    "score": 10.6104,
-    "stars": 48
+    "score": 10.6199,
+    "stars": 48,
+    "cran_version": "1.5.0",
+    "published": "2026-08-21",
+    "downloads": 891,
+    "revdeps": 1
   },
   {
-    "id": 23342,
+    "id": 23443,
     "package_name": "rbmi",
     "title": "Reference Based Multiple Imputation",
     "description": "Implements standard and reference based multiple\nimputation methods for continuous longitudinal endpoints\n(Gower-Page et al. (2022) <doi:10.21105/joss.04251>). In\nparticular, this package supports deterministic conditional\nmean imputation and jackknifing as described in Wolbers et al.\n(2022) <doi:10.1002/pst.2234>, Bayesian multiple imputation as\ndescribed in Carpenter et al. (2013)\n<doi:10.1080/10543406.2013.834911>, and bootstrapped maximum\nlikelihood imputation as described in von Hippel and Bartlett\n(2021) <doi:10.1214/20-STS793>.",
@@ -1340,15 +1384,68 @@
       ["validate_analyse_pars"]
     ],
     "topics": [],
-    "score": 10.4674,
-    "stars": 22
+    "score": 10.4201,
+    "stars": 22,
+    "cran_version": "1.7.1",
+    "published": "2026-11-05",
+    "downloads": 978,
+    "revdeps": 2
   },
   {
-    "id": 12089,
+    "id": 19174,
+    "package_name": "metacore",
+    "title": "A Centralized Metadata Object Focus on Clinical Trial Data\nProgramming Workflows",
+    "description": "Create an immutable container holding metadata for the\npurpose of better enabling programming activities and\nfunctionality of other packages within the clinical programming\nworkflow.",
+    "version": "0.3.0",
+    "maintainer": "Liam Hobby <liam.f.hobby@gsk.com>",
+    "url": "https://atorus-research.github.io/metacore/,\nhttps://github.com/atorus-research/metacore",
+    "exports": [
+      ["%>%"],
+      ["check_inconsistent_formats"],
+      ["check_inconsistent_labels"],
+      ["check_inconsistent_types"],
+      ["create_tbl"],
+      ["define_to_metacore"],
+      ["get_control_term"],
+      ["get_keys"],
+      ["is_DatasetMeta"],
+      ["is_metacore"],
+      ["load_metacore"],
+      ["metacore"],
+      ["metacore_example"],
+      ["read_all_sheets"],
+      ["save_metacore"],
+      ["select_dataset"],
+      ["spec_to_metacore"],
+      ["spec_type"],
+      ["spec_type_to_codelist"],
+      ["spec_type_to_derivations"],
+      ["spec_type_to_ds_spec"],
+      ["spec_type_to_ds_vars"],
+      ["spec_type_to_value_spec"],
+      ["spec_type_to_var_spec"],
+      ["verify_DatasetMeta"],
+      ["xml_to_codelist"],
+      ["xml_to_derivations"],
+      ["xml_to_ds_spec"],
+      ["xml_to_ds_vars"],
+      ["xml_to_value_spec"],
+      ["xml_to_var_spec"]
+    ],
+    "topics": [],
+    "score": 10.2615,
+    "stars": 53,
+    "cran_version": "0.3.0",
+    "published": "2026-04-22",
+    "downloads": 1663,
+    "revdeps": 2
+  },
+  {
+    "id": 12131,
     "package_name": "crmPack",
     "title": "Object-Oriented Implementation of Dose Escalation Designs",
     "description": "Implements a wide range of dose escalation designs. The\nfocus is on model-based designs, ranging from classical and\nmodern continual reassessment methods (CRMs) based on\ndose-limiting toxicity endpoints to dual-endpoint designs\ntaking into account a biomarker/efficacy outcome. Bayesian\ninference is performed via MCMC sampling in JAGS, and it is\neasy to setup a new design with custom JAGS code. However, it\nis also possible to implement 3+3 designs for comparison or\nmodels with non-Bayesian estimation. The whole package is\nwritten in a modular form in the S4 class system, making it\nvery flexible for adaptation to new models, escalation or\nstopping rules. Further details are presented in Sabanés Bové\net al. (2019) <doi:10.18637/jss.v089.i10>.",
-    "version": "2.3.0",
+    "version": "2.3.0.9000",
     "maintainer": "Daniel Sabanés Bové <daniel.sabanes_bove@rconis.com>",
     "url": "https://docs.crmpack.org/",
     "exports": [
@@ -1916,94 +2013,15 @@
       ["jags"],
       ["cpp"]
     ],
-    "score": 10.2756,
-    "stars": 22
+    "score": 10.238,
+    "stars": 22,
+    "cran_version": "2.3.0",
+    "published": "2026-10-11",
+    "downloads": 952,
+    "revdeps": 0
   },
   {
-    "id": 19091,
-    "package_name": "metacore",
-    "title": "A Centralized Metadata Object Focus on Clinical Trial Data\nProgramming Workflows",
-    "description": "Create an immutable container holding metadata for the\npurpose of better enabling programming activities and\nfunctionality of other packages within the clinical programming\nworkflow.",
-    "version": "0.3.0",
-    "maintainer": "Liam Hobby <liam.f.hobby@gsk.com>",
-    "url": "https://atorus-research.github.io/metacore/,\nhttps://github.com/atorus-research/metacore",
-    "exports": [
-      ["%>%"],
-      ["check_inconsistent_formats"],
-      ["check_inconsistent_labels"],
-      ["check_inconsistent_types"],
-      ["create_tbl"],
-      ["define_to_metacore"],
-      ["get_control_term"],
-      ["get_keys"],
-      ["is_DatasetMeta"],
-      ["is_metacore"],
-      ["load_metacore"],
-      ["metacore"],
-      ["metacore_example"],
-      ["read_all_sheets"],
-      ["save_metacore"],
-      ["select_dataset"],
-      ["spec_to_metacore"],
-      ["spec_type"],
-      ["spec_type_to_codelist"],
-      ["spec_type_to_derivations"],
-      ["spec_type_to_ds_spec"],
-      ["spec_type_to_ds_vars"],
-      ["spec_type_to_value_spec"],
-      ["spec_type_to_var_spec"],
-      ["verify_DatasetMeta"],
-      ["xml_to_codelist"],
-      ["xml_to_derivations"],
-      ["xml_to_ds_spec"],
-      ["xml_to_ds_vars"],
-      ["xml_to_value_spec"],
-      ["xml_to_var_spec"]
-    ],
-    "topics": [],
-    "score": 10.2282,
-    "stars": 52
-  },
-  {
-    "id": 27193,
-    "package_name": "teal.modules.general",
-    "title": "General Modules for 'teal' Applications",
-    "description": "Prebuilt 'shiny' modules containing tools for viewing\ndata, visualizing data, understanding missing and outlier\nvalues within your data and performing simple data analysis.\nThis extends 'teal' framework that supports reproducible\nresearch and analysis.",
-    "version": "0.9.0.9001",
-    "maintainer": "Dony Unardi <unardid@gene.com>",
-    "url": "https://insightsengineering.github.io/teal.modules.general/,\nhttps://github.com/insightsengineering/teal.modules.general/",
-    "exports": [
-      ["add_facet_labels"],
-      ["geom_mosaic"],
-      ["tm_a_pca"],
-      ["tm_a_regression"],
-      ["tm_data_table"],
-      ["tm_file_viewer"],
-      ["tm_front_page"],
-      ["tm_g_association"],
-      ["tm_g_bivariate"],
-      ["tm_g_distribution"],
-      ["tm_g_response"],
-      ["tm_g_scatterplot"],
-      ["tm_g_scatterplotmatrix"],
-      ["tm_missing_data"],
-      ["tm_outliers"],
-      ["tm_rmarkdown"],
-      ["tm_t_crosstable"],
-      ["tm_tbl_summary"],
-      ["tm_variable_browser"]
-    ],
-    "topics": [
-      ["general-purpose"],
-      ["modules"],
-      ["nest"],
-      ["shiny"]
-    ],
-    "score": 10.1434,
-    "stars": 17
-  },
-  {
-    "id": 14815,
+    "id": 14878,
     "package_name": "formatters",
     "title": "ASCII Formatting for Values and Tables",
     "description": "We provide a framework for rendering complex tables to\nASCII, and a set of formatters for transforming values or sets\nof values into ASCII-ready display strings.",
@@ -2139,10 +2157,56 @@
       ["table"]
     ],
     "score": 10.1202,
-    "stars": 20
+    "stars": 20,
+    "cran_version": "0.5.13",
+    "published": "2026-09-15",
+    "downloads": 6169,
+    "revdeps": 14
   },
   {
-    "id": 24049,
+    "id": 27309,
+    "package_name": "teal.modules.general",
+    "title": "General Modules for 'teal' Applications",
+    "description": "Prebuilt 'shiny' modules containing tools for viewing\ndata, visualizing data, understanding missing and outlier\nvalues within your data and performing simple data analysis.\nThis extends 'teal' framework that supports reproducible\nresearch and analysis.",
+    "version": "0.9.0.9001",
+    "maintainer": "Dony Unardi <unardid@gene.com>",
+    "url": "https://insightsengineering.github.io/teal.modules.general/,\nhttps://github.com/insightsengineering/teal.modules.general/",
+    "exports": [
+      ["add_facet_labels"],
+      ["geom_mosaic"],
+      ["tm_a_pca"],
+      ["tm_a_regression"],
+      ["tm_data_table"],
+      ["tm_file_viewer"],
+      ["tm_front_page"],
+      ["tm_g_association"],
+      ["tm_g_bivariate"],
+      ["tm_g_distribution"],
+      ["tm_g_response"],
+      ["tm_g_scatterplot"],
+      ["tm_g_scatterplotmatrix"],
+      ["tm_missing_data"],
+      ["tm_outliers"],
+      ["tm_rmarkdown"],
+      ["tm_t_crosstable"],
+      ["tm_tbl_summary"],
+      ["tm_variable_browser"]
+    ],
+    "topics": [
+      ["general-purpose"],
+      ["modules"],
+      ["nest"],
+      ["shiny"]
+    ],
+    "score": 10.102,
+    "stars": 17,
+    "cran_version": "0.9.0",
+    "published": "2026-10-10",
+    "downloads": 854,
+    "revdeps": 0
+  },
+  {
+    "id": 24152,
     "package_name": "rlistings",
     "title": "Clinical Trial Style Data Readout Listings",
     "description": "Listings are often part of the submission of clinical\ntrial data in regulatory settings.  We provide a framework for\nthe specific formatting features often used when displaying\nlarge datasets in that context.",
@@ -2182,10 +2246,14 @@
     ],
     "topics": [],
     "score": 9.9076,
-    "stars": 29
+    "stars": 29,
+    "cran_version": "0.2.13",
+    "published": "2025-12-08",
+    "downloads": 1490,
+    "revdeps": 8
   },
   {
-    "id": 22961,
+    "id": 23062,
     "package_name": "r2rtf",
     "title": "Easily Create Production-Ready Rich Text Format (RTF) Tables and\nFigures",
     "description": "Create production-ready Rich Text Format (RTF) tables and\nfigures with flexible format.",
@@ -2216,10 +2284,14 @@
     ],
     "topics": [],
     "score": 9.882,
-    "stars": 85
+    "stars": 85,
+    "cran_version": "1.3.1",
+    "published": "2026-06-10",
+    "downloads": 11184,
+    "revdeps": 6
   },
   {
-    "id": 27189,
+    "id": 27305,
     "package_name": "teal.data",
     "title": "Data Model for 'teal' Applications",
     "description": "Provides a 'teal_data' class as a unified data model for\n'teal' applications focusing on reproducibility and relational\ndata.",
@@ -2250,10 +2322,14 @@
       ["nest"]
     ],
     "score": 9.7856,
-    "stars": 11
+    "stars": 11,
+    "cran_version": "0.8.1",
+    "published": "2026-06-29",
+    "downloads": 982,
+    "revdeps": 7
   },
   {
-    "id": 27200,
+    "id": 27316,
     "package_name": "teal.widgets",
     "title": "'shiny' Widgets for 'teal' Applications",
     "description": "Collection of 'shiny' widgets to support 'teal'\napplications. Enables the manipulation of application layout\nand plot or table settings.",
@@ -2292,10 +2368,14 @@
       ["widgets"]
     ],
     "score": 9.5543,
-    "stars": 6
+    "stars": 6,
+    "cran_version": "0.7.0",
+    "published": "2026-07-30",
+    "downloads": 963,
+    "revdeps": 7
   },
   {
-    "id": 21724,
+    "id": 21818,
     "package_name": "pharmaversesdtm",
     "title": "SDTM Test Data for the 'Pharmaverse' Family of Packages",
     "description": "A set of Study Data Tabulation Model (SDTM) datasets from\nthe Clinical Data Interchange Standards Consortium (CDISC)\npilot project used for testing and developing Analysis Data\nModel (ADaM) datasets inside the pharmaverse family of\npackages. SDTM dataset specifications are described in the\nCDISC SDTM implementation guide, accessible by creating a free\naccount on <https://www.cdisc.org/>.",
@@ -2305,10 +2385,14 @@
     "exports": [],
     "topics": [],
     "score": 9.5287,
-    "stars": 42
+    "stars": 42,
+    "cran_version": "1.6.0",
+    "published": "2026-12-01",
+    "downloads": 1656,
+    "revdeps": 1
   },
   {
-    "id": 15770,
+    "id": 15833,
     "package_name": "ggsurvfit",
     "title": "Flexible Time-to-Event Figures",
     "description": "Ease the creation of time-to-event (i.e. survival)\nendpoint figures. The modular functions create figures ready\nfor publication. Each of the functions that add to or modify\nthe figure are written as proper 'ggplot2' geoms or stat\nmethods, allowing the functions from this package to be\ncombined with any function or customization from 'ggplot2' and\nother 'ggplot2' extension packages.",
@@ -2349,10 +2433,14 @@
     ],
     "topics": [],
     "score": 9.5244,
-    "stars": 105
+    "stars": 105,
+    "cran_version": "1.2.1",
+    "published": "2026-07-24",
+    "downloads": 8063,
+    "revdeps": 6
   },
   {
-    "id": 27197,
+    "id": 27313,
     "package_name": "teal.reporter",
     "title": "Reporting Tools for 'shiny' Modules",
     "description": "Prebuilt 'shiny' modules containing tools for the\ngeneration of 'rmarkdown' reports, supporting reproducible\nresearch and analysis.",
@@ -2398,10 +2486,14 @@
       ["shiny"]
     ],
     "score": 9.4549,
-    "stars": 9
+    "stars": 9,
+    "cran_version": "0.6.3",
+    "published": "2026-07-27",
+    "downloads": 997,
+    "revdeps": 4
   },
   {
-    "id": 27188,
+    "id": 27304,
     "package_name": "teal.code",
     "title": "Code Storage and Execution Class for 'teal' Applications",
     "description": "Introduction of 'qenv' S4 class, that facilitates code\nexecution and reproducibility in 'teal' applications.",
@@ -2427,10 +2519,14 @@
       ["shiny"]
     ],
     "score": 9.4003,
-    "stars": 12
+    "stars": 12,
+    "cran_version": "0.7.2",
+    "published": "2026-06-29",
+    "downloads": 980,
+    "revdeps": 7
   },
   {
-    "id": 27198,
+    "id": 27314,
     "package_name": "teal.slice",
     "title": "Filter Module for 'teal' Applications",
     "description": "Data filtering module for 'teal' applications.  Allows for\ninteractive filtering of data stored in 'data.frame' and\n'MultiAssayExperiment' objects. Also displays filtered and\nunfiltered observation counts.",
@@ -2461,10 +2557,14 @@
       ["slice"]
     ],
     "score": 9.3908,
-    "stars": 13
+    "stars": 13,
+    "cran_version": "0.8.2",
+    "published": "2026-07-29",
+    "downloads": 931,
+    "revdeps": 1
   },
   {
-    "id": 27537,
+    "id": 27654,
     "package_name": "tidytlg",
     "title": "Create TLGs using the 'tidyverse'",
     "description": "Generate tables, listings, and graphs (TLG) using\n'tidyverse'. Tables can be created functionally, using a\nstandard TLG process, or by specifying table and column\nmetadata to create generic analysis summaries. The 'envsetup'\npackage can also be leveraged to create environments for table\ncreation.",
@@ -2500,11 +2600,15 @@
       ["univar"]
     ],
     "topics": [],
-    "score": 9.2198,
-    "stars": 40
+    "score": 9.1754,
+    "stars": 40,
+    "cran_version": "0.12.0",
+    "published": "2026-04-21",
+    "downloads": 723,
+    "revdeps": 1
   },
   {
-    "id": 18411,
+    "id": 18492,
     "package_name": "logrx",
     "title": "A Logging Utility Focus on Clinical Trial Programming Workflows",
     "description": "A utility to facilitate the logging and review of R\nprograms in clinical trial programming workflows.",
@@ -2525,10 +2629,14 @@
     ],
     "topics": [],
     "score": 9.0406,
-    "stars": 49
+    "stars": 49,
+    "cran_version": "0.4.0",
+    "published": "2025-05-05",
+    "downloads": 1115,
+    "revdeps": 1
   },
   {
-    "id": 21721,
+    "id": 21815,
     "package_name": "pharmaverseadam",
     "title": "ADaM Test Data for the 'Pharmaverse' Family of Packages",
     "description": "A set of Analysis Data Model (ADaM) datasets constructed\nusing the Study Data Tabulation Model (SDTM) datasets contained\nin the 'pharmaversesdtm' package and the template scripts from\nthe 'admiral' family of packages. ADaM dataset specifications\nare described in the CDISC ADaM implementation guide,\naccessible by creating a free account on\n<https://www.cdisc.org/>.",
@@ -2538,14 +2646,18 @@
     "exports": [],
     "topics": [],
     "score": 9.0347,
-    "stars": 38
+    "stars": 38,
+    "cran_version": "1.4.0",
+    "published": "2026-10-14",
+    "downloads": 1647,
+    "revdeps": 2
   },
   {
-    "id": 8991,
+    "id": 9026,
     "package_name": "admiralophtha",
     "title": "ADaM in R Asset Library - Ophthalmology",
     "description": "Aids the programming of Clinical Data Standards\nInterchange Consortium (CDISC) compliant Ophthalmology Analysis\nData Model (ADaM) datasets in R. ADaM datasets are a mandatory\npart of any New Drug or Biologics License Application submitted\nto the United States Food and Drug Administration (FDA).\nAnalysis derivations are implemented in accordance with the\n\"Analysis Data Model Implementation Guide\" (CDISC Analysis Data\nModel Team, 2021,\n<https://www.cdisc.org/standards/foundational/adam/adamig-v1-3-release-package>).",
-    "version": "1.5.0.9006",
+    "version": "1.6.0.9001",
     "maintainer": "Edoardo Mancini <edoardo.mancini@roche.com>",
     "url": "https://pharmaverse.github.io/admiralophtha/,\nhttps://github.com/pharmaverse/admiralophtha/",
     "exports": [
@@ -2556,11 +2668,81 @@
       ["derive_var_studyeye"]
     ],
     "topics": [],
-    "score": 8.9199,
-    "stars": 22
+    "score": 9.0027,
+    "stars": 22,
+    "cran_version": "1.6.0",
+    "published": "2026-12-09",
+    "downloads": 812,
+    "revdeps": 0
   },
   {
-    "id": 9631,
+    "id": 27457,
+    "package_name": "tfrmt",
+    "title": "Applies Display Metadata to Analysis Results Datasets",
+    "description": "Creates a framework to store and apply display metadata to\nAnalysis Results Datasets (ARDs). The use of 'tfrmt' allows\nusers to define table format and styling without the data, and\nlater apply the format to the data.",
+    "version": "0.4.0.9000",
+    "maintainer": "Alanah Jonas <alanah.x.jonas@gsk.com>",
+    "url": "https://GSK-Biostatistics.github.io/tfrmt/,\nhttps://github.com/GSK-Biostatistics/tfrmt",
+    "exports": [
+      ["%>%"],
+      ["apply_frmt"],
+      ["as_json"],
+      ["big_n_structure"],
+      ["body_plan"],
+      ["cleaned_data_to_gt"],
+      ["col_plan"],
+      ["col_style_plan"],
+      ["col_style_structure"],
+      ["display_row_frmts"],
+      ["display_val_frmts"],
+      ["element_block"],
+      ["element_row_grp_loc"],
+      ["extract_data"],
+      ["footnote_plan"],
+      ["footnote_structure"],
+      ["frmt"],
+      ["frmt_combine"],
+      ["frmt_structure"],
+      ["frmt_when"],
+      ["is_frmt"],
+      ["is_frmt_combine"],
+      ["is_frmt_structure"],
+      ["is_frmt_when"],
+      ["is_row_grp_structure"],
+      ["json_to_tfrmt"],
+      ["layer_tfrmt"],
+      ["make_mock_data"],
+      ["page_plan"],
+      ["page_structure"],
+      ["param_set"],
+      ["prep_big_n"],
+      ["prep_combine_vars"],
+      ["prep_hierarchical_fill"],
+      ["prep_label"],
+      ["print_mock_gt"],
+      ["print_to_ggplot"],
+      ["print_to_gt"],
+      ["reset_component"],
+      ["row_grp_plan"],
+      ["row_grp_structure"],
+      ["shuffle_card"],
+      ["span_structure"],
+      ["tfrmt"],
+      ["tfrmt_n_pct"],
+      ["tfrmt_sigdig"],
+      ["tfrmt_to_json"],
+      ["update_group"]
+    ],
+    "topics": [],
+    "score": 8.8199,
+    "stars": 92,
+    "cran_version": "0.4.0",
+    "published": "2026-07-10",
+    "downloads": 1063,
+    "revdeps": 1
+  },
+  {
+    "id": 9669,
     "package_name": "autoslider.core",
     "title": "Slide Automation for Tables, Listings and Figures",
     "description": "The normal process of creating clinical study slides is\nthat a statistician manually type in the numbers from outputs\nand a separate statistician to double check the typed in\nnumbers. This process is time consuming, resource intensive,\nand error prone. Automatic slide generation is a solution to\naddress these issues. It reduces the amount of work and the\nrequired time when creating slides, and reduces the risk of\nerrors from manually typing or copying numbers from the output\nto slides. It also helps users to avoid unnecessary stress when\ncreating large amounts of slide decks in a short time window.",
@@ -2663,73 +2845,15 @@
       ["with_font_sizes"]
     ],
     "topics": [],
-    "score": 8.8312,
-    "stars": 9
+    "score": 8.7801,
+    "stars": 9,
+    "cran_version": "0.3.4",
+    "published": "2026-09-29",
+    "downloads": 620,
+    "revdeps": 1
   },
   {
-    "id": 27342,
-    "package_name": "tfrmt",
-    "title": "Applies Display Metadata to Analysis Results Datasets",
-    "description": "Creates a framework to store and apply display metadata to\nAnalysis Results Datasets (ARDs). The use of 'tfrmt' allows\nusers to define table format and styling without the data, and\nlater apply the format to the data.",
-    "version": "0.4.0.9000",
-    "maintainer": "Alanah Jonas <alanah.x.jonas@gsk.com>",
-    "url": "https://GSK-Biostatistics.github.io/tfrmt/,\nhttps://github.com/GSK-Biostatistics/tfrmt",
-    "exports": [
-      ["%>%"],
-      ["apply_frmt"],
-      ["as_json"],
-      ["big_n_structure"],
-      ["body_plan"],
-      ["cleaned_data_to_gt"],
-      ["col_plan"],
-      ["col_style_plan"],
-      ["col_style_structure"],
-      ["display_row_frmts"],
-      ["display_val_frmts"],
-      ["element_block"],
-      ["element_row_grp_loc"],
-      ["extract_data"],
-      ["footnote_plan"],
-      ["footnote_structure"],
-      ["frmt"],
-      ["frmt_combine"],
-      ["frmt_structure"],
-      ["frmt_when"],
-      ["is_frmt"],
-      ["is_frmt_combine"],
-      ["is_frmt_structure"],
-      ["is_frmt_when"],
-      ["is_row_grp_structure"],
-      ["json_to_tfrmt"],
-      ["layer_tfrmt"],
-      ["make_mock_data"],
-      ["page_plan"],
-      ["page_structure"],
-      ["param_set"],
-      ["prep_big_n"],
-      ["prep_combine_vars"],
-      ["prep_hierarchical_fill"],
-      ["prep_label"],
-      ["print_mock_gt"],
-      ["print_to_ggplot"],
-      ["print_to_gt"],
-      ["reset_component"],
-      ["row_grp_plan"],
-      ["row_grp_structure"],
-      ["shuffle_card"],
-      ["span_structure"],
-      ["tfrmt"],
-      ["tfrmt_n_pct"],
-      ["tfrmt_sigdig"],
-      ["tfrmt_to_json"],
-      ["update_group"]
-    ],
-    "topics": [],
-    "score": 8.8185,
-    "stars": 92
-  },
-  {
-    "id": 25040,
+    "id": 25151,
     "package_name": "sdtm.oak",
     "title": "SDTM Data Transformation Engine",
     "description": "An Electronic Data Capture system (EDC) and Data Standard\nagnostic solution that enables the pharmaceutical programming\ncommunity to develop Clinical Data Interchange Standards\nConsortium (CDISC) Study Data Tabulation Model (SDTM) datasets\nin R. The reusable algorithms concept in 'sdtm.oak' provides a\nframework for modular programming and can potentially automate\nthe conversion of raw clinical data to SDTM through\nstandardized SDTM specifications. SDTM is one of the required\nstandards for data submission to the Food and Drug\nAdministration (FDA) in the United States and Pharmaceuticals\nand Medical Devices Agency (PMDA) in Japan. SDTM standards are\nimplemented following the SDTM Implementation Guide as defined\nby CDISC <https://www.cdisc.org/standards/foundational/sdtmig>.",
@@ -2764,11 +2888,15 @@
       ["sbj_vars"]
     ],
     "topics": [],
-    "score": 8.6497,
-    "stars": 79
+    "score": 8.6535,
+    "stars": 79,
+    "cran_version": "0.2.0",
+    "published": "2025-05-22",
+    "downloads": 923,
+    "revdeps": 0
   },
   {
-    "id": 20318,
+    "id": 20406,
     "package_name": "nestcolor",
     "title": "Colors for NEST Graphs",
     "description": "Clinical reporting figures require to use consistent\ncolors and configurations. As a part of the Roche open-source\nclinical reporting project, namely the NEST project, the\n'nestcolor' package specifies the color code and default theme\nwith specifying 'ggplot2' theme parameters. Users can easily\ncustomize color and theme settings before using the reset of\nNEST packages to ensure consistent settings in both static and\ninteractive output at the downstream.",
@@ -2781,10 +2909,88 @@
     ],
     "topics": [],
     "score": 8.5228,
-    "stars": 5
+    "stars": 5,
+    "cran_version": "0.1.3",
+    "published": "2025-01-21",
+    "downloads": 1033,
+    "revdeps": 2
   },
   {
-    "id": 8315,
+    "id": 24076,
+    "package_name": "risk.assessr",
+    "title": "Assessing Package Risk Metrics",
+    "description": "A reliable and validated tool that captures detailed risk\nmetrics such as R 'CMD' check, test coverage, traceability\nmatrix, documentation, dependencies, reverse dependencies,\nsuggested dependency analysis, repository data, and enhanced\nreporting for R packages that are local or stored on remote\nrepositories such as GitHub, CRAN, and Bioconductor.",
+    "version": "4.1.3",
+    "maintainer": "Edward Gillian <edward.gillian-ext@sanofi.com>",
+    "url": "https://pharmaverse.github.io/risk.assessr/",
+    "exports": [
+      ["assess_pkg_r_package"],
+      ["average_issue_close_time"],
+      ["bioconductor_reverse_deps"],
+      ["build_dependency_tree"],
+      ["check_and_fetch_cran_package"],
+      ["check_cran_package"],
+      ["count_commits_last_months"],
+      ["cran_packages"],
+      ["cran_revdep"],
+      ["create_traceability_matrix"],
+      ["dependsOnPkgs"],
+      ["detect_version_conflicts"],
+      ["download_and_parse_dependencies"],
+      ["extract_package_version"],
+      ["extract_thresholds_by_id"],
+      ["extract_thresholds_by_key"],
+      ["extract_version"],
+      ["fetch_all_dependencies"],
+      ["fetch_bioconductor_package_info"],
+      ["fetch_bioconductor_releases"],
+      ["generate_html_report"],
+      ["generate_security_vulnerabilities"],
+      ["generate_traceability_matrix"],
+      ["get_bioconductor_package_url"],
+      ["get_commits_since"],
+      ["get_cran_package_url"],
+      ["get_cran_total_downloads"],
+      ["get_exports"],
+      ["get_frugal_metrics"],
+      ["get_github_data"],
+      ["get_host_package"],
+      ["get_internal_package_url"],
+      ["get_package_download_bioconductor"],
+      ["get_package_download_cran"],
+      ["get_package_tarfile"],
+      ["get_pkg_name"],
+      ["get_pubmed_by_year"],
+      ["get_pubmed_count"],
+      ["get_risk_analysis"],
+      ["get_risk_definition"],
+      ["get_security_vulnerabilities"],
+      ["get_session_dependencies"],
+      ["get_suggested_exp_funcs"],
+      ["get_versions"],
+      ["install_package_local"],
+      ["is_base"],
+      ["list_badges"],
+      ["modify_description_file"],
+      ["parse_bioconductor_releases"],
+      ["parse_html_version"],
+      ["parse_package_info"],
+      ["print_tree"],
+      ["risk_assess_pkg"],
+      ["risk_assess_pkg_lock_files"],
+      ["set_up_pkg"],
+      ["write_summary_report"]
+    ],
+    "topics": [],
+    "score": 8.3679,
+    "stars": 45,
+    "cran_version": "4.1.3",
+    "published": "2026-09-22",
+    "downloads": 616,
+    "revdeps": 1
+  },
+  {
+    "id": 8346,
     "package_name": "Tplyr",
     "title": "A Traceability Focused Grammar of Clinical Data Summary",
     "description": "A traceability focused tool created to simplify the data\nmanipulation necessary to create clinical summaries.",
@@ -2893,10 +3099,14 @@
       ["tables"]
     ],
     "score": 8.3595,
-    "stars": 110
+    "stars": 110,
+    "cran_version": "1.4.1",
+    "published": "2026-08-24",
+    "downloads": 839,
+    "revdeps": 0
   },
   {
-    "id": 27199,
+    "id": 27315,
     "package_name": "teal.transform",
     "title": "Functions for Extracting and Merging Data in the 'teal'\nFramework",
     "description": "A standardized user interface for column selection, that\nfacilitates dataset merging in 'teal' framework.",
@@ -2949,10 +3159,14 @@
       ["transform"]
     ],
     "score": 8.3556,
-    "stars": 2
+    "stars": 2,
+    "cran_version": "0.7.2",
+    "published": "2026-06-29",
+    "downloads": 790,
+    "revdeps": 2
   },
   {
-    "id": 27191,
+    "id": 27307,
     "package_name": "teal.logger",
     "title": "Logging Setup for the 'teal' Family of Packages",
     "description": "Utilizing the 'logger' framework to record events within a\npackage, specific to 'teal' family of packages.  Supports\nlogging namespaces, hierarchical logging, various log\ndestinations, vectorization, and more.",
@@ -2972,10 +3186,14 @@
       ["utilities"]
     ],
     "score": 8.3278,
-    "stars": 7
+    "stars": 7,
+    "cran_version": "0.4.2",
+    "published": "2026-06-29",
+    "downloads": 983,
+    "revdeps": 6
   },
   {
-    "id": 23185,
+    "id": 23286,
     "package_name": "random.cdisc.data",
     "title": "Create Random ADaM Datasets",
     "description": "A set of functions to create random Analysis Data Model\n(ADaM) datasets and cached dataset.  ADaM dataset\nspecifications are described by the Clinical Data Interchange\nStandards Consortium (CDISC) Analysis Data Model Team.",
@@ -3017,15 +3235,19 @@
       ["cdisc"],
       ["dataset"]
     ],
-    "score": 8.2664,
-    "stars": 45
+    "score": 8.2603,
+    "stars": 45,
+    "cran_version": "0.3.16",
+    "published": "2024-10-10",
+    "downloads": 671,
+    "revdeps": 1
   },
   {
-    "id": 27196,
+    "id": 27312,
     "package_name": "teal.picks",
     "title": "Dataset and Variable Picker and Merge Module for 'teal'\nApplications",
     "description": "Allows users to interactively select datasets, variables,\nand values within 'teal' applications using a\n'tidyselect'-style interface. Selected picks can be merged and\ntransformed into analysis-ready data within 'teal' modules.",
-    "version": "0.3.1.9002",
+    "version": "0.3.1.9003",
     "maintainer": "Dony Unardi <unardid@gene.com>",
     "url": "https://github.com/pharmaverse/teal.picks/,\nhttps://pharmaverse.github.io/teal.picks/",
     "exports": [
@@ -3059,11 +3281,15 @@
       ["variables"]
     ],
     "topics": [],
-    "score": 8.2253,
-    "stars": 4
+    "score": 8.2423,
+    "stars": 4,
+    "cran_version": "0.3.1",
+    "published": "2026-10-09",
+    "downloads": 753,
+    "revdeps": 4
   },
   {
-    "id": 24476,
+    "id": 24583,
     "package_name": "rtables.officer",
     "title": "Exporting Tools for 'rtables'",
     "description": "Designed to create and display complex tables with R, the\n'rtables' R package allows cells in an 'rtables' object to\ncontain any high-dimensional data structure, which can then be\ndisplayed with cell-specific formatting instructions.\nAdditionally, the 'rtables.officer' package supports export\nformats related to the Microsoft Office software suite,\nincluding Microsoft Word ('docx') and Microsoft PowerPoint\n('pptx').",
@@ -3088,11 +3314,15 @@
       ["pharmaceuticals"],
       ["tables"]
     ],
-    "score": 8.005,
-    "stars": 5
+    "score": 7.9012,
+    "stars": 5,
+    "cran_version": "0.1.2",
+    "published": "2026-01-08",
+    "downloads": 1119,
+    "revdeps": 2
   },
   {
-    "id": 11113,
+    "id": 11153,
     "package_name": "chevron",
     "title": "Standard TLGs for Clinical Trials Reporting",
     "description": "Provide standard tables, listings, and graphs (TLGs)\nlibraries used in clinical trials. This package implements a\nstructure to reformat the data with 'dunlin', create reporting\ntables using 'rtables' and 'tern' with standardized input\narguments to enable quick generation of standard outputs.  In\naddition, it also provides comprehensive data checks and script\ngeneration functionality.",
@@ -3336,10 +3566,14 @@
       ["tables"]
     ],
     "score": 7.8997,
-    "stars": 20
+    "stars": 20,
+    "cran_version": "0.2.15",
+    "published": "2026-09-30",
+    "downloads": 566,
+    "revdeps": 0
   },
   {
-    "id": 27260,
+    "id": 27376,
     "package_name": "test.assessr",
     "title": "Assessing Package Test Reliability and Quality",
     "description": "A reliable and validated tool that calculates unit test\ncoverage for R packages with standard testing frameworks and\nnon-standard testing frameworks.",
@@ -3357,11 +3591,15 @@
       ["set_up_pkg"]
     ],
     "topics": [],
-    "score": 7.8396,
-    "stars": 20
+    "score": 7.8908,
+    "stars": 20,
+    "cran_version": "2.1.3",
+    "published": "2026-07-16",
+    "downloads": 467,
+    "revdeps": 1
   },
   {
-    "id": 13733,
+    "id": 13786,
     "package_name": "envsetup",
     "title": "Support the Setup of the R Environment for Clinical Trial\nProgramming Workflows",
     "description": "The purpose of this package is to support the setup the R\nenvironment. The two main features are 'autos', to\nautomatically source files and/or directories into your\nenvironment, and 'paths' to consistently set path objects\nacross projects for input and output. Both are implemented\nusing a configuration file to allow easy, custom configurations\nthat can be used for multiple or all projects.",
@@ -3381,10 +3619,14 @@
     ],
     "topics": [],
     "score": 7.74,
-    "stars": 12
+    "stars": 12,
+    "cran_version": "0.3.0",
+    "published": "2025-10-16",
+    "downloads": 344,
+    "revdeps": 0
   },
   {
-    "id": 8993,
+    "id": 9028,
     "package_name": "admiralvaccine",
     "title": "Vaccine Extension Package for ADaM in 'R' Asset Library",
     "description": "Programming vaccine specific Clinical Data Interchange\nStandards Consortium (CDISC) compliant Analysis Data Model\n(ADaM) datasets in 'R'. Flat model is followed as per Center\nfor Biologics Evaluation and Research (CBER) guidelines for\ncreating vaccine specific domains. ADaM datasets are a\nmandatory part of any New Drug or Biologics License Application\nsubmitted to the United States Food and Drug Administration\n(FDA). Analysis derivations are implemented in accordance with\nthe \"Analysis Data Model Implementation Guide\" (CDISC Analysis\nData Model Team (2021),\n<https://www.cdisc.org/standards/foundational/adam/adamig-v1-3-release-package>).\nThe package is an extension package of the 'admiral' package.",
@@ -3408,10 +3650,51 @@
       ["cdisc"]
     ],
     "score": 7.6132,
-    "stars": 9
+    "stars": 9,
+    "cran_version": "0.6.0",
+    "published": "2026-01-23",
+    "downloads": 657,
+    "revdeps": 0
   },
   {
-    "id": 8989,
+    "id": 16301,
+    "package_name": "gridify",
+    "title": "Enrich Figures and Tables with Custom Headers and Footers and\nMore",
+    "description": "A simple and flexible tool designed to create enriched\nfigures and tables by providing a way to add text around them\nthrough predefined or custom layouts. Any input which is\nconvertible to 'grob' is supported, like 'ggplot', 'gt' or\n'flextable'. Based on R 'grid' graphics, for more details see\nPaul Murrell (2018) <doi:10.1201/9780429422768>.",
+    "version": "0.8.1.9000",
+    "maintainer": "Maciej Nasinski <Maciej.Nasinski@ucb.com>",
+    "url": "https://pharmaverse.github.io/gridify/",
+    "exports": [
+      ["complex_layout"],
+      ["export_to"],
+      ["get_layouts"],
+      ["gridify"],
+      ["gridifyCell"],
+      ["gridifyCells"],
+      ["gridifyLayout"],
+      ["gridifyObject"],
+      ["paginate_table"],
+      ["pharma_layout_A4"],
+      ["pharma_layout_base"],
+      ["pharma_layout_letter"],
+      ["print"],
+      ["set_cell"],
+      ["show"],
+      ["show_cells"],
+      ["show_layout"],
+      ["show_spec"],
+      ["simple_layout"]
+    ],
+    "topics": [],
+    "score": 7.5979,
+    "stars": 19,
+    "cran_version": "0.8.1",
+    "published": "2026-06-03",
+    "downloads": 1065,
+    "revdeps": 1
+  },
+  {
+    "id": 9024,
     "package_name": "admiralneuro",
     "title": "Neuroscience Extension Package for ADaM in 'R' Asset Library",
     "description": "Programming neuroscience specific Clinical Data Standards\nInterchange Consortium (CDISC) compliant Analysis Data Model\n(ADaM) datasets in 'R'.  ADaM datasets are a mandatory part of\nany New Drug or Biologics License Application submitted to the\nUnited States Food and Drug Administration (FDA). Analysis\nderivations are implemented in accordance with the \"Analysis\nData Model Implementation Guide\" (CDISC Analysis Data Model\nTeam, 2021,\n<https://www.cdisc.org/standards/foundational/adam>). This\npackage extends the 'admiral' package.",
@@ -3424,10 +3707,14 @@
     ],
     "topics": [],
     "score": 7.5563,
-    "stars": 6
+    "stars": 6,
+    "cran_version": "0.3.0",
+    "published": "2026-08-20",
+    "downloads": 518,
+    "revdeps": 0
   },
   {
-    "id": 19147,
+    "id": 19231,
     "package_name": "metatools",
     "title": "Enable the Use of 'metacore' to Help Create and Check Dataset",
     "description": "Uses the metadata information stored in 'metacore' objects\nto check and build metadata associated columns.",
@@ -3459,11 +3746,15 @@
       ["sort_by_key"]
     ],
     "topics": [],
-    "score": 7.5326,
-    "stars": 25
+    "score": 7.5327,
+    "stars": 25,
+    "cran_version": "0.3.0",
+    "published": "2026-04-28",
+    "downloads": 1263,
+    "revdeps": 0
   },
   {
-    "id": 8791,
+    "id": 8825,
     "package_name": "aNCA",
     "title": "(Pre-)Clinical NCA in a Dynamic Shiny App",
     "description": "An interactive 'shiny' application for performing\nnon-compartmental analysis (NCA) on pre-clinical and clinical\npharmacokinetic data. The package builds on 'PKNCA' for core\nestimators and provides interactive visualizations, CDISC\noutputs ('ADNCA', 'PP', 'ADPP'), configurable TLGs (tables,\nlistings, and graphs) and draft slide decks. Typical use cases\ninclude exploratory analysis, validation, reporting or\nteaching/demonstration of NCA methods. Methods and core\nestimators are described in Denney, Duvvuri, and Buckeridge\n(2015) \"Simple, Automatic Noncompartmental Analysis: The PKNCA\nR Package\" <doi:10.1007/s10928-015-9432-2>.",
@@ -3583,113 +3874,14 @@
       ["pharmacokinetics"]
     ],
     "score": 7.4928,
-    "stars": 45
+    "stars": 45,
+    "cran_version": "0.1.0",
+    "published": "2025-12-09",
+    "downloads": 605,
+    "revdeps": 0
   },
   {
-    "id": 23973,
-    "package_name": "risk.assessr",
-    "title": "Assessing Package Risk Metrics",
-    "description": "A reliable and validated tool that captures detailed risk\nmetrics such as R 'CMD' check, test coverage, traceability\nmatrix, documentation, dependencies, reverse dependencies,\nsuggested dependency analysis, repository data, and enhanced\nreporting for R packages that are local or stored on remote\nrepositories such as GitHub, CRAN, and Bioconductor.",
-    "version": "4.1.3",
-    "maintainer": "Edward Gillian <edward.gillian-ext@sanofi.com>",
-    "url": "https://pharmaverse.github.io/risk.assessr/",
-    "exports": [
-      ["assess_pkg_r_package"],
-      ["average_issue_close_time"],
-      ["bioconductor_reverse_deps"],
-      ["build_dependency_tree"],
-      ["check_and_fetch_cran_package"],
-      ["check_cran_package"],
-      ["count_commits_last_months"],
-      ["cran_packages"],
-      ["cran_revdep"],
-      ["create_traceability_matrix"],
-      ["dependsOnPkgs"],
-      ["detect_version_conflicts"],
-      ["download_and_parse_dependencies"],
-      ["extract_package_version"],
-      ["extract_thresholds_by_id"],
-      ["extract_thresholds_by_key"],
-      ["extract_version"],
-      ["fetch_all_dependencies"],
-      ["fetch_bioconductor_package_info"],
-      ["fetch_bioconductor_releases"],
-      ["generate_html_report"],
-      ["generate_security_vulnerabilities"],
-      ["generate_traceability_matrix"],
-      ["get_bioconductor_package_url"],
-      ["get_commits_since"],
-      ["get_cran_package_url"],
-      ["get_cran_total_downloads"],
-      ["get_exports"],
-      ["get_frugal_metrics"],
-      ["get_github_data"],
-      ["get_host_package"],
-      ["get_internal_package_url"],
-      ["get_package_download_bioconductor"],
-      ["get_package_download_cran"],
-      ["get_package_tarfile"],
-      ["get_pkg_name"],
-      ["get_pubmed_by_year"],
-      ["get_pubmed_count"],
-      ["get_risk_analysis"],
-      ["get_risk_definition"],
-      ["get_security_vulnerabilities"],
-      ["get_session_dependencies"],
-      ["get_suggested_exp_funcs"],
-      ["get_versions"],
-      ["install_package_local"],
-      ["is_base"],
-      ["list_badges"],
-      ["modify_description_file"],
-      ["parse_bioconductor_releases"],
-      ["parse_html_version"],
-      ["parse_package_info"],
-      ["print_tree"],
-      ["risk_assess_pkg"],
-      ["risk_assess_pkg_lock_files"],
-      ["set_up_pkg"],
-      ["write_summary_report"]
-    ],
-    "topics": [],
-    "score": 7.4728,
-    "stars": 45
-  },
-  {
-    "id": 16232,
-    "package_name": "gridify",
-    "title": "Enrich Figures and Tables with Custom Headers and Footers and\nMore",
-    "description": "A simple and flexible tool designed to create enriched\nfigures and tables by providing a way to add text around them\nthrough predefined or custom layouts. Any input which is\nconvertible to 'grob' is supported, like 'ggplot', 'gt' or\n'flextable'. Based on R 'grid' graphics, for more details see\nPaul Murrell (2018) <doi:10.1201/9780429422768>.",
-    "version": "0.8.1.9000",
-    "maintainer": "Maciej Nasinski <Maciej.Nasinski@ucb.com>",
-    "url": "https://pharmaverse.github.io/gridify/",
-    "exports": [
-      ["complex_layout"],
-      ["export_to"],
-      ["get_layouts"],
-      ["gridify"],
-      ["gridifyCell"],
-      ["gridifyCells"],
-      ["gridifyLayout"],
-      ["gridifyObject"],
-      ["paginate_table"],
-      ["pharma_layout_A4"],
-      ["pharma_layout_base"],
-      ["pharma_layout_letter"],
-      ["print"],
-      ["set_cell"],
-      ["show"],
-      ["show_cells"],
-      ["show_layout"],
-      ["show_spec"],
-      ["simple_layout"]
-    ],
-    "topics": [],
-    "score": 7.4544,
-    "stars": 19
-  },
-  {
-    "id": 8988,
+    "id": 9023,
     "package_name": "admiralmetabolic",
     "title": "Metabolism Extension Package for ADaM in 'R' Asset Library",
     "description": "A toolbox for programming Clinical Data Standards\nInterchange Consortium (CDISC) compliant Analysis Data Model\n(ADaM) datasets in R. ADaM datasets are a mandatory part of any\nNew Drug or Biologics License Application submitted to the\nUnited States Food and Drug Administration (FDA). Analysis\nderivations are implemented in accordance with the \"Analysis\nData Model Implementation Guide\" (CDISC Analysis Data Model\nTeam, 2021,\n<https://www.cdisc.org/standards/foundational/adam>).  The\npackage is an extension package of the 'admiral' package\nfocusing on the metabolism therapeutic area.",
@@ -3702,10 +3894,14 @@
     ],
     "topics": [],
     "score": 7.4428,
-    "stars": 10
+    "stars": 10,
+    "cran_version": "0.3.0",
+    "published": "2026-02-02",
+    "downloads": 540,
+    "revdeps": 0
   },
   {
-    "id": 8992,
+    "id": 9027,
     "package_name": "admiralpeds",
     "title": "Pediatrics Extension Package for ADaM in 'R' Asset Library",
     "description": "A toolbox for programming Clinical Data Standards\nInterchange Consortium (CDISC) compliant Analysis Data Model\n(ADaM) datasets in R. ADaM datasets are a mandatory part of any\nNew Drug or Biologics License Application submitted to the\nUnited States Food and Drug Administration (FDA). Analysis\nderivations are implemented in accordance with the \"Analysis\nData Model Implementation Guide\" (CDISC Analysis Data Model\nTeam, 2021,\n<https://www.cdisc.org/standards/foundational/adam>). The\npackage is an extension package of the 'admiral' package for\npediatric clinical trials.",
@@ -3721,10 +3917,14 @@
       ["cdisc"]
     ],
     "score": 7.3181,
-    "stars": 16
+    "stars": 16,
+    "cran_version": "0.4.0",
+    "published": "2026-07-14",
+    "downloads": 562,
+    "revdeps": 0
   },
   {
-    "id": 21719,
+    "id": 21813,
     "package_name": "pharmaRTF",
     "title": "Enhanced RTF Wrapper for Use with Existing Table Packages",
     "description": "Enhanced RTF wrapper written in R for use with existing R\ntables packages such as 'Huxtable' or 'GT'. This package fills\na gap where tables in certain packages can be written out to\nRTF, but cannot add certain metadata or features to the\ndocument that are required/expected in a report for a\nregulatory submission, such as multiple levels of titles and\nfootnotes, making the document landscape, and controlling\nproperties such as margins.",
@@ -3788,10 +3988,14 @@
     ],
     "topics": [],
     "score": 7.2797,
-    "stars": 34
+    "stars": 34,
+    "cran_version": "0.1.5",
+    "published": "2026-09-22",
+    "downloads": 647,
+    "revdeps": 0
   },
   {
-    "id": 27248,
+    "id": 27364,
     "package_name": "tern.mmrm",
     "title": "Tables and Graphs for Mixed Models for Repeated Measures (MMRM)",
     "description": "Mixed models for repeated measures (MMRM) are a popular\nchoice for analyzing longitudinal continuous outcomes in\nrandomized clinical trials and beyond; see for example Cnaan,\nLaird and Slasor (1997)\n<doi:10.1002/(SICI)1097-0258(19971030)16:20%3C2349::AID-SIM667%3E3.0.CO;2-E>.\nThis package provides an interface for fitting MMRM within the\n'tern' <https://cran.r-project.org/package=tern> framework by\nZhu et al. (2023) and tabulate results easily using 'rtables'\n<https://cran.r-project.org/package=rtables> by Becker et al.\n(2023). It builds on 'mmrm'\n<https://cran.r-project.org/package=mmrm> by Sabanés Bové et\nal. (2023) for the actual MMRM computations.",
@@ -3825,10 +4029,14 @@
       ["tables"]
     ],
     "score": 7.1961,
-    "stars": 7
+    "stars": 7,
+    "cran_version": "0.3.4",
+    "published": "2026-10-03",
+    "downloads": 804,
+    "revdeps": 1
   },
   {
-    "id": 27247,
+    "id": 27363,
     "package_name": "tern.gee",
     "title": "Tables and Graphs for Generalized Estimating Equations (GEE)\nModel Fits",
     "description": "Generalized estimating equations (GEE) are a popular\nchoice for analyzing longitudinal binary outcomes. This package\nprovides an interface for fitting GEE, currently for logistic\nregression, within the 'tern'\n<https://cran.r-project.org/package=tern> framework (Zhu,\nSabanés Bové et al., 2023) and tabulate results easily using\n'rtables' <https://cran.r-project.org/package=rtables> (Becker,\nWaddell et al., 2023).  It builds on 'geepack'\n<doi:10.18637/jss.v015.i02> (Højsgaard, Halekoh and Yan, 2006)\nand adapts the GEE fitting engine of 'geeasy'\n<https://cran.r-project.org/package=geeasy> (Petersen, McDaniel\nand Højsgaard).",
@@ -3846,10 +4054,14 @@
     ],
     "topics": [],
     "score": 6.9365,
-    "stars": 8
+    "stars": 8,
+    "cran_version": "0.1.6",
+    "published": "2026-10-03",
+    "downloads": 716,
+    "revdeps": 1
   },
   {
-    "id": 12413,
+    "id": 12456,
     "package_name": "datacutr",
     "title": "SDTM Datacut",
     "description": "Supports the process of applying a cut to Standard Data\nTabulation Model (SDTM), as part of the analysis of specific\npoints in time of the data, normally as part of investigation\ninto clinical trials. The functions support different\napproaches of cutting to the different domains of SDTM normally\nobserved.",
@@ -3870,10 +4082,14 @@
     ],
     "topics": [],
     "score": 6.9081,
-    "stars": 17
+    "stars": 17,
+    "cran_version": "0.2.4",
+    "published": "2025-11-14",
+    "downloads": 518,
+    "revdeps": 0
   },
   {
-    "id": 10764,
+    "id": 10805,
     "package_name": "cardinalfda",
     "title": "FDA Safety Tables and Figures",
     "description": "Provides implementations of safety tables and figures\nrecommended by the FDA (U.S. Food and Drug Administration) for\nclinical trial reporting.  Functions generate standard outputs\nfor adverse events, laboratory abnormalities, vital signs,\nexposure, and other safety domains following the FDA's Safety\nReporting guidelines. Outputs are built on the 'gtsummary',\n'cards', and 'cardx' frameworks, enabling reproducible and\nsubmission-ready clinical trial safety summaries.",
@@ -3885,10 +4101,14 @@
     ],
     "topics": [],
     "score": 6.8044,
-    "stars": 61
+    "stars": 61,
+    "cran_version": "0.3.0",
+    "published": "2026-09-04",
+    "downloads": 392,
+    "revdeps": 0
   },
   {
-    "id": 27406,
+    "id": 27521,
     "package_name": "tidyCDISC",
     "title": "Quick Table Generation & Exploratory Analyses on ADaM-Ish\nDatasets",
     "description": "Provides users a quick exploratory dive into common\nvisualizations without writing a single line of code given the\nusers data follows the Analysis Data Model (ADaM) standards put\nforth by the Clinical Data Interchange Standards Consortium\n(CDISC) <https://www.cdisc.org>. Prominent modules/ features of\nthe application are the Table Generator, Population Explorer,\nand the Individual Explorer. The Table Generator allows users\nto drag and drop variables and desired statistics (frequencies,\nmeans, ANOVA, t-test, and other summary statistics) into bins\nthat automagically create stunning tables with validated\ninformation. The Population Explorer offers various plots to\nvisualize general trends in the population from various vantage\npoints. Plot modules currently include scatter plot, spaghetti\nplot, box plot, histogram, means plot, and bar plot. Each plot\ntype allows the user to plot uploaded variables against one\nanother, and dissect the population by filtering out certain\nsubjects. Last, the Individual Explorer establishes a cohesive\npatient narrative, allowing the user to interact with patient\nmetrics (params) by visit or plotting important patient events\non a timeline. All modules allow for concise filtering &\ndownloading bulk outputs into html or pdf formats to save for\nlater.",
@@ -3916,10 +4136,14 @@
       ["rinpharma"]
     ],
     "score": 6.7924,
-    "stars": 124
+    "stars": 124,
+    "cran_version": "0.2.2",
+    "published": "2026-02-05",
+    "downloads": 541,
+    "revdeps": 0
   },
   {
-    "id": 25042,
+    "id": 25153,
     "package_name": "sdtmchecks",
     "title": "Data Quality Checks for Study Data Tabulation Model (SDTM)\nDatasets",
     "description": "A series of checks to identify common issues in Study Data\nTabulation Model (SDTM) datasets. These checks are intended to\nbe generalizable, actionable, and meaningful for analysis.",
@@ -4058,10 +4282,14 @@
     ],
     "topics": [],
     "score": 6.7604,
-    "stars": 32
+    "stars": 32,
+    "cran_version": "1.0.0",
+    "published": "2024-07-12",
+    "downloads": 399,
+    "revdeps": 0
   },
   {
-    "id": 16565,
+    "id": 16634,
     "package_name": "hermes",
     "title": "Preprocessing, analyzing, and reporting of RNA-seq data",
     "description": "Provides classes and functions for quality control,\nfiltering, normalization and differential expression analysis\nof pre-processed `RNA-seq` data. Data can be imported from\n`SummarizedExperiment` as well as `matrix` objects and can be\nannotated from `BioMart`. Filtering for genes without too low\nexpression or containing required annotations, as well as\nfiltering for samples with sufficient correlation to other\nsamples or total number of reads is supported. The standard\nnormalization methods including cpm, rpkm and tpm can be used,\nand 'DESeq2` as well as voom differential expression analyses\nare available.",
@@ -4175,7 +4403,7 @@
     "stars": 13
   },
   {
-    "id": 13275,
+    "id": 13323,
     "package_name": "dunlin",
     "title": "Preprocessing Tools for Clinical Trial Data",
     "description": "A collection of functions to preprocess data and organize\nthem in a format amenable to use by chevron.",
@@ -4213,10 +4441,14 @@
     ],
     "topics": [],
     "score": 6.6611,
-    "stars": 5
+    "stars": 5,
+    "cran_version": "0.1.12",
+    "published": "2025-12-01",
+    "downloads": 605,
+    "revdeps": 1
   },
   {
-    "id": 25583,
+    "id": 25696,
     "package_name": "simIDM",
     "title": "Simulating Oncology Trials using an Illness-Death Model",
     "description": "Based on the illness-death model a large number of\nclinical trials with oncology endpoints progression-free\nsurvival (PFS) and overall survival (OS) can be simulated, see\nMeller, Beyersmann and Rufibach (2019) <doi:10.1002/sim.8295>.\nThe simulation set-up allows for random and event-driven\ncensoring, an arbitrary number of treatment arms, staggered\nstudy entry and drop-out.  Exponentially, Weibull and piecewise\nexponentially distributed survival times can be generated. The\ncorrelation between PFS and OS can be calculated.",
@@ -4282,10 +4514,14 @@
       ["simulation-engine"]
     ],
     "score": 6.5263,
-    "stars": 14
+    "stars": 14,
+    "cran_version": "0.1.1",
+    "published": "2026-07-08",
+    "downloads": 446,
+    "revdeps": 0
   },
   {
-    "id": 11981,
+    "id": 12023,
     "package_name": "covtracer",
     "title": "Contextualizing Tests",
     "description": "Dissects a package environment or 'covr' coverage object\nin order to cross reference tested code with the lines that are\nevaluated, as well as linking those evaluated lines to the\ndocumentation that they are described within. Connecting these\nthree pieces of information provides a mechanism of linking\ntests to documented behaviors.",
@@ -4306,10 +4542,14 @@
     ],
     "topics": [],
     "score": 6.4921,
-    "stars": 23
+    "stars": 23,
+    "cran_version": "0.0.3",
+    "published": "2026-07-28",
+    "downloads": 519,
+    "revdeps": 0
   },
   {
-    "id": 28546,
+    "id": 28669,
     "package_name": "visR",
     "title": "Clinical Graphs and Tables Adhering to Graphical Principles",
     "description": "To enable fit-for-purpose, reusable clinical and medical\nresearch focused visualizations and tables with sensible\ndefaults and based on graphical principles as described in:\n\"Vandemeulebroecke et al. (2018)\" <doi:10.1002/pst.1912>,\n\"Vandemeulebroecke et al. (2019)\" <doi:10.1002/psp4.12455>, and\n\"Morris et al. (2019)\" <doi:10.1136/bmjopen-2019-030215>.",
@@ -4354,7 +4594,30 @@
     "stars": 188
   },
   {
-    "id": 27194,
+    "id": 27306,
+    "package_name": "teal.goshawk",
+    "title": "Longitudinal Visualization `teal` Modules",
+    "description": "Modules that produce web interfaces through which\nlongitudinal visualizations can be dynamically modified and\ndisplayed. These included box plot, correlation plot, density\ndistribution plot, line plot, scatter plot and spaghetti plot\nwith accompanying summary. Data are expected in ADaM structure.\nRequires analysis subject level (ADSL) and analysis laboratory\n(ADLB) data sets. Beyond core variables, Limit of\nQuantification flag variable (LOQFL) is expected with levels\n'Y', 'N' or NA.",
+    "version": "0.6.1.9004",
+    "maintainer": "Dony Unardi <unardid@gene.com>",
+    "url": "https://insightsengineering.github.io/teal.goshawk/,\nhttps://github.com/insightsengineering/teal.goshawk/",
+    "exports": [
+      ["maptrt"],
+      ["tm_g_gh_boxplot"],
+      ["tm_g_gh_correlationplot"],
+      ["tm_g_gh_density_distribution_plot"],
+      ["tm_g_gh_lineplot"],
+      ["tm_g_gh_spaghettiplot"]
+    ],
+    "topics": [
+      ["modules"],
+      ["nest"]
+    ],
+    "score": 6.1864,
+    "stars": 3
+  },
+  {
+    "id": 27310,
     "package_name": "teal.modules.hermes",
     "title": "RNA-Seq Analysis Modules to Add to a Teal Application",
     "description": "RNA-seq analysis teal modules based on the `hermes`\npackage.",
@@ -4437,30 +4700,7 @@
     "stars": 7
   },
   {
-    "id": 27190,
-    "package_name": "teal.goshawk",
-    "title": "Longitudinal Visualization `teal` Modules",
-    "description": "Modules that produce web interfaces through which\nlongitudinal visualizations can be dynamically modified and\ndisplayed. These included box plot, correlation plot, density\ndistribution plot, line plot, scatter plot and spaghetti plot\nwith accompanying summary. Data are expected in ADaM structure.\nRequires analysis subject level (ADSL) and analysis laboratory\n(ADLB) data sets. Beyond core variables, Limit of\nQuantification flag variable (LOQFL) is expected with levels\n'Y', 'N' or NA.",
-    "version": "0.6.1.9003",
-    "maintainer": "Dony Unardi <unardid@gene.com>",
-    "url": "https://insightsengineering.github.io/teal.goshawk/,\nhttps://github.com/insightsengineering/teal.goshawk/",
-    "exports": [
-      ["maptrt"],
-      ["tm_g_gh_boxplot"],
-      ["tm_g_gh_correlationplot"],
-      ["tm_g_gh_density_distribution_plot"],
-      ["tm_g_gh_lineplot"],
-      ["tm_g_gh_spaghettiplot"]
-    ],
-    "topics": [
-      ["modules"],
-      ["nest"]
-    ],
-    "score": 6.1284,
-    "stars": 3
-  },
-  {
-    "id": 15687,
+    "id": 15750,
     "package_name": "ggplot2.utils",
     "title": "Selected Utilities Extending 'ggplot2'",
     "description": "Selected utilities, in particular 'geoms' and 'stats'\nfunctions, extending the 'ggplot2' package. This package\nimports functions from 'EnvStats'\n<doi:10.1007/978-1-4614-8456-1> by Millard (2013), 'ggpp'\n<https://CRAN.R-project.org/package=ggpp> by Aphalo et al.\n(2023) and 'ggstats' <doi:10.5281/zenodo.10183964> by\nLarmarange (2023), and then exports them. This package also\ncontains modified code from 'ggquickeda'\n<https://CRAN.R-project.org/package=ggquickeda> by Mouksassi et\nal. (2023) for Kaplan-Meier lines and ticks additions to plots.\nAll functions are tested to make sure that they work reliably.",
@@ -4493,10 +4733,14 @@
     ],
     "topics": [],
     "score": 6.0981,
-    "stars": 9
+    "stars": 9,
+    "cran_version": "0.3.3",
+    "published": "2025-07-09",
+    "downloads": 956,
+    "revdeps": 0
   },
   {
-    "id": 28376,
+    "id": 28499,
     "package_name": "valtools",
     "title": "Automate Validated Package Creation",
     "description": "Automate the steps necessary to create a validation ready\npackage to make the process of validation simple. This includes\nsetting up the specifications, test cases, test code, and\nvalidation report. Also provides tools to be able to execute\nthe validation report from a variety of situations to provide\ndocumentation for validation.",
@@ -4561,7 +4805,7 @@
     "stars": 57
   },
   {
-    "id": 27195,
+    "id": 27311,
     "package_name": "teal.osprey",
     "title": "'teal' Modules for TLG Functions in Osprey",
     "description": "Community efforts to collect 'teal' modules for TLGs\ndefined in 'osprey' package.  Enables 'teal' app developers to\ncreate 'shiny' applications with a use of 'osprey' analysis\nfunctions.",
@@ -4592,7 +4836,7 @@
     "stars": 5
   },
   {
-    "id": 16079,
+    "id": 16146,
     "package_name": "goshawk",
     "title": "Longitudinal Visualization Functions",
     "description": "Functions that plot and summarize biomarkers/labs of\ninterest. Visualizations include: box plot, correlation plot,\ndensity distribution, line plot and spaghetti plot.  Data are\nexpected in ADaM structure. Requires analysis subject level\n(ADSL) and analysis laboratory (ADLB) data sets. Beyond core\nvariables, Limit of Quantification flag variable (LOQFL) is\nexpected with levels 'Y', 'N' or NA.",
@@ -4616,7 +4860,7 @@
     "stars": 5
   },
   {
-    "id": 22942,
+    "id": 23043,
     "package_name": "r.pkg.template",
     "title": "R Package Template",
     "description": "R package template with GitHub Actions workflows included.",
@@ -4637,7 +4881,7 @@
     "stars": 43
   },
   {
-    "id": 8987,
+    "id": 9022,
     "package_name": "admiraldiscovery",
     "title": "Discover admiral Functions",
     "description": "Package exports a function that creates an interactive gt\nor reactable table to help users discover the admiral functions\nthat are used to derive ADaM variables.",
@@ -4656,7 +4900,7 @@
     "stars": 2
   },
   {
-    "id": 21723,
+    "id": 21817,
     "package_name": "pharmaverseraw",
     "title": "Raw Data for 'pharmaversesdtm' Package",
     "description": "A set of raw datasets used to create SDTM domains in\n'pharmaversesdtm' package.",
@@ -4666,32 +4910,14 @@
     "exports": [],
     "topics": [],
     "score": 5.0941,
-    "stars": 9
+    "stars": 9,
+    "cran_version": "0.1.1",
+    "published": "2025-08-30",
+    "downloads": 472,
+    "revdeps": 0
   },
   {
-    "id": 27249,
-    "package_name": "tern.rbmi",
-    "title": "Create Interface for 'RBMI' and 'tern'",
-    "description": "'RBMI' implements standard and reference based multiple\nimputation methods for continuous longitudinal endpoints\n(Gower-Page et al. (2022) <doi:10.21105/joss.04251>). This\npackage provides an interface for 'RBMI' uses the 'tern'\n<https://cran.r-project.org/package=tern> framework by Zhu et\nal. (2023) and tabulate results easily using 'rtables'\n<https://cran.r-project.org/package=rtables> by Becker et al.\n(2023).",
-    "version": "0.1.6.9009",
-    "maintainer": "Joe Zhu <joe.zhu@roche.com>",
-    "url": "https://github.com/insightsengineering/tern.rbmi,\nhttps://insightsengineering.github.io/tern.rbmi/",
-    "exports": [
-      ["a_rbmi_lsmeans"],
-      ["h_tidy_pool"],
-      ["s_rbmi_lsmeans"],
-      ["summarize_rbmi"]
-    ],
-    "topics": [
-      ["graphs"],
-      ["listings"],
-      ["tables"]
-    ],
-    "score": 5.0492,
-    "stars": 4
-  },
-  {
-    "id": 25599,
+    "id": 25712,
     "package_name": "simaerep",
     "title": "Detect Clinical Trial Sites Over- or Under-Reporting Clinical\nEvents",
     "description": "Monitoring reporting rates of subject-level clinical\nevents (e.g. adverse events, protocol deviations) reported by\nclinical trial sites is an important aspect of risk-based\nquality monitoring strategy. Sites that are under-reporting or\nover-reporting events can be detected using bootstrap\nsimulations during which patients are redistributed between\nsites. Site-specific distributions of event reporting rates are\ngenerated that are used to assign probabilities to the observed\nreporting rates. (Koneswarakantha 2024\n<doi:10.1007/s43441-024-00631-8>).",
@@ -4727,10 +4953,36 @@
       ["clinical-trials"]
     ],
     "score": 4.9395,
-    "stars": 29
+    "stars": 29,
+    "cran_version": "1.0.0",
+    "published": "2025-10-28",
+    "downloads": 478,
+    "revdeps": 0
   },
   {
-    "id": 21150,
+    "id": 27365,
+    "package_name": "tern.rbmi",
+    "title": "Create Interface for 'RBMI' and 'tern'",
+    "description": "'RBMI' implements standard and reference based multiple\nimputation methods for continuous longitudinal endpoints\n(Gower-Page et al. (2022) <doi:10.21105/joss.04251>). This\npackage provides an interface for 'RBMI' uses the 'tern'\n<https://cran.r-project.org/package=tern> framework by Zhu et\nal. (2023) and tabulate results easily using 'rtables'\n<https://cran.r-project.org/package=rtables> by Becker et al.\n(2023).",
+    "version": "0.1.6.9009",
+    "maintainer": "Joe Zhu <joe.zhu@roche.com>",
+    "url": "https://github.com/insightsengineering/tern.rbmi,\nhttps://insightsengineering.github.io/tern.rbmi/",
+    "exports": [
+      ["a_rbmi_lsmeans"],
+      ["h_tidy_pool"],
+      ["s_rbmi_lsmeans"],
+      ["summarize_rbmi"]
+    ],
+    "topics": [
+      ["graphs"],
+      ["listings"],
+      ["tables"]
+    ],
+    "score": 4.9243,
+    "stars": 4
+  },
+  {
+    "id": 21245,
     "package_name": "osprey",
     "title": "R Package to Create TLGs",
     "description": "Community effort to collect TLG code and create a\ncatalogue.",
@@ -4767,7 +5019,7 @@
     "stars": 5
   },
   {
-    "id": 24286,
+    "id": 24390,
     "package_name": "roxy.shinylive",
     "title": "A 'roxygen2' Extension for 'Shinylive'",
     "description": "An extension for 'roxygen2' to embed 'Shinylive'\napplications in the package documentation.",
@@ -4785,10 +5037,14 @@
       ["webr"]
     ],
     "score": 4.5119,
-    "stars": 13
+    "stars": 13,
+    "cran_version": "1.0.0",
+    "published": "2024-11-21",
+    "downloads": 398,
+    "revdeps": 0
   },
   {
-    "id": 14645,
+    "id": 14705,
     "package_name": "flexsurvPlus",
     "title": "Provides Functions to Perform Survival Analysis for Economic\nmodels",
     "description": "A group of functions designed to perform survival\nanalyses.",
@@ -4815,7 +5071,7 @@
     "stars": 4
   },
   {
-    "id": 23775,
+    "id": 23878,
     "package_name": "respectables",
     "title": "Create Relationally-Specified Multi-Table Datasets",
     "description": "This package provides a general framework and utility\nfunctions for simulating or synthesizing database-like\nmultiple-table datasets. This is done by defining and then\napplying data recipes, which support the simulation or\nderivation of multiple variables jointly and/or conditional on\nthe value of other already existing or recipe-specified\nvariables. It also supports the simulation or augmentation of\ndata which encodes a 1-to-many relationship with a foreign-key\nin an existing table.",
@@ -4854,7 +5110,7 @@
     "stars": 8
   },
   {
-    "id": 22075,
+    "id": 22170,
     "package_name": "pmxdchk",
     "title": "Data Visualization and Quality Checking for Pharmacometric\nDatasets",
     "description": "Data quality checks for pharmacometric datasets: datasets\nin the format of 'NONMEM' and CDISC ADaM population\npharmacokinetic analysis datasets (ADPPK). A 'shiny'\napplication shows the findings alongside individual and\npopulation concentration-time profiles.",
@@ -4872,11 +5128,11 @@
       ["write_check_report"]
     ],
     "topics": [],
-    "score": 3.9031,
+    "score": 4,
     "stars": 2
   },
   {
-    "id": 21720,
+    "id": 21814,
     "package_name": "pharmaverse",
     "title": "Navigate 'Pharmaverse'",
     "description": "The 'pharmaverse' is a set of packages that compose\nmultiple pathways through clinical data generation and\nreporting in the pharmaceutical industry. This package is\ndesigned to guide users to our work-spaces on 'GitHub', 'Slack'\nand 'LinkedIn' as well as our website and examples. Learn more\nabout the 'pharmaverse' at <https://pharmaverse.org>.",
@@ -4890,10 +5146,14 @@
     ],
     "topics": [],
     "score": 3.9031,
-    "stars": 8
+    "stars": 8,
+    "cran_version": "0.0.2",
+    "published": "2023-03-15",
+    "downloads": 461,
+    "revdeps": 0
   },
   {
-    "id": 26461,
+    "id": 26575,
     "package_name": "staged.dependencies",
     "title": "Install R packages from Particular Git Branches",
     "description": "When developing multiple dependent packages, it is often\nuseful to introduce development stages (devel, pre-release,\nrelease) that synchronize these packages. This package provides\nan implementation of development stages via branch naming\nrules. It defines RStudio addins that allow to install the\nmatching upstream and downstream dependencies.",
@@ -4923,7 +5183,7 @@
     "stars": 12
   },
   {
-    "id": 22548,
+    "id": 22646,
     "package_name": "psborrow",
     "title": "Bayesian Dynamic Borrowing with Propensity Score",
     "description": "A tool which aims to help evaluate the effect of external\nborrowing using an integrated approach described in Lewis et\nal., (2019) <doi:10.1080/19466315.2018.1497533> that combines\npropensity score and Bayesian dynamic borrowing methods.",
@@ -4958,7 +5218,7 @@
     "stars": 0
   },
   {
-    "id": 19914,
+    "id": 20001,
     "package_name": "mtdesign",
     "title": "Mander and Thompson Designs",
     "description": "Implements Mander & Thompson's (2010)\n<doi:10.1016/j.cct.2010.07.008> methods for two-stage designs\noptimal under the alternative hypothesis for phase II [cancer]\ntrials.  Also provides an implementation of Simon's (1989)\n<doi:10.1016/0197-2456(89)90015-9> original methodology and\nallows exploration of the operating characteristics of\nsub-optimal designs.",
@@ -4977,10 +5237,14 @@
       ["cpp"]
     ],
     "score": 3.4771,
-    "stars": 3
+    "stars": 3,
+    "cran_version": "0.1.4",
+    "published": "2025-12-22",
+    "downloads": 530,
+    "revdeps": 0
   },
   {
-    "id": 15262,
+    "id": 15327,
     "package_name": "gemtcPlus",
     "title": "Provides a suite of extension functions for NMA using the\n`gemtc` package",
     "description": "Functions for generating outputs: tables and plots for NMA\nreports.",
@@ -5050,7 +5314,7 @@
     "stars": 8
   },
   {
-    "id": 1214,
+    "id": 1220,
     "package_name": "CTP",
     "title": "Closed Testing Procedure (CTP)",
     "description": "This is a package for constructing hypothesis trees for\ntreatment comparisons based on the closure principle and\nanalysing the corresponding Closed Testing Procedures (CTP)\nusing adjusted p-values. For reference, see Marcus, R., Peritz,\nE, and Gabriel, K.R. (1976) <doi:10.2307/2335748> and Bauer, P\n(1991) <doi:10.1002/sim.4780100609>.",
@@ -5071,7 +5335,7 @@
     "stars": 1
   },
   {
-    "id": 6222,
+    "id": 6244,
     "package_name": "RDO",
     "title": "Reproducible Data Objects",
     "description": "A Reproducible Data Object (RDO) encapsulates both data\nand R code needed to reproduce those data. Each RDO can have\nother RDOs as dependencies. RDOs can be composed into complex\ntree hierarchies. Interacting with an RDO tree is similar to\ninteracting with a single RDO. You can (re)run the code and\nrefresh the cache, check status, validate if the code still\ngives the same cached data, clear data cache, access code and\ndata cache of any of the dependencies. RDOs can be cloned and\ncode of cloned dependencies can be modified.",
@@ -5086,7 +5350,7 @@
     "stars": 10
   },
   {
-    "id": 18412,
+    "id": 18493,
     "package_name": "logrxaddin",
     "title": "Addin for the 'logrx' Package",
     "description": "This is an extension package to 'logrx', which is a log\ncreation program focused on Clinical Reporting within the\nPharma Industry.  This package enables a simple 'shiny-based'\nAdd-in that provides a point and click interface to produce a\nlog for a single program.",
@@ -5098,10 +5362,14 @@
     ],
     "topics": [],
     "score": 2.699,
-    "stars": 1
+    "stars": 1,
+    "cran_version": "0.0.1",
+    "published": "2025-04-29",
+    "downloads": 332,
+    "revdeps": 0
   },
   {
-    "id": 20325,
+    "id": 20413,
     "package_name": "nesttemplate",
     "title": "`pkgdown` Template for NEST Packages",
     "description": "This is a private template for use by core NEST packages.\nPlease don't use for your own code.",
@@ -5118,7 +5386,7 @@
     "stars": 2
   },
   {
-    "id": 14174,
+    "id": 14232,
     "package_name": "facetsr",
     "title": "facets R wrapper",
     "description": "The goal of facetsr is to create an R wrapper for facets.\nSo use facets to explore your dataset.",
@@ -5138,7 +5406,7 @@
     "stars": 4
   },
   {
-    "id": 12728,
+    "id": 12773,
     "package_name": "descem",
     "title": "Discrete Event Simulation for Cost-Effectiveness Modelling",
     "description": "A package designed to perform discrete event simulation\nfor cost-effectiveness modelling.",
@@ -5175,7 +5443,7 @@
     "stars": 3
   },
   {
-    "id": 24336,
+    "id": 24441,
     "package_name": "rpsftmPlus",
     "title": "Extensions To Rpsftm Package",
     "description": "A collection of extenstions to the rpsftm package to\nenable descriptive analysis of trials affected by treatment\nswitching and enable additional analysis of rpsft models.",
@@ -5203,7 +5471,7 @@
     "stars": 3
   },
   {
-    "id": 27010,
+    "id": 27127,
     "package_name": "syntrial",
     "title": "synthesize data from real clinical trial",
     "description": "Syntrial takes as input the data of a clinical trial in\nSDTM format\n(https://www.cdisc.org/standards/foundational/sdtm). For each\nsynthesized patient a number of source patients is selected.\nFrom the source patients' data randomly weighted numeric values\nor, for categorical variables, one value is selected in a\nmodification of classical bootstrap.",
@@ -5223,7 +5491,7 @@
     "stars": 1
   },
   {
-    "id": 4216,
+    "id": 4235,
     "package_name": "MAIC",
     "title": "",
     "description": "",
@@ -5236,7 +5504,7 @@
     "stars": 0
   },
   {
-    "id": 23979,
+    "id": 24082,
     "package_name": "riskassessment",
     "title": "",
     "description": "",
