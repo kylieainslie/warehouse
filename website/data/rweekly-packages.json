@@ -1,12 +1,1992 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-13T15:45:27Z",
+    "scraped_at": "2026-12-20T07:51:04Z",
     "weeks_included": 2,
-    "total_packages": 134,
-    "new_packages": 69,
-    "updated_packages": 65
+    "total_packages": 248,
+    "new_packages": 79,
+    "updated_packages": 169
   },
   "packages": [
+    {
+      "package_name": "AHPGaussian",
+      "version": "0.2.0",
+      "type": "updated",
+      "description": "New Multicriteria Method: AHPGaussian - [diffify](https://diffify.com/R/AHPGaussian)",
+      "url": "https://cran.r-project.org/package=AHPGaussian",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "BDgraph",
+      "version": "2.75",
+      "type": "updated",
+      "description": "Bayesian Structure Learning in Graphical Models using Birth-Death MCMC - [diffify](https://diffify.com/R/BDgraph)",
+      "url": "https://cran.r-project.org/package=BDgraph",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "BIGDAWG",
+      "version": "3.1.1",
+      "type": "updated",
+      "description": "Case-Cotrol Analysis of Multi-Allelic Loci - [diffify](https://diffify.com/R/BIGDAWG)",
+      "url": "https://cran.r-project.org/package=BIGDAWG",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "BOLDconnectR",
+      "version": "1.0.4",
+      "type": "updated",
+      "description": "Retrieve, Transform and Analyze the Barcode of Life Data Systems Data - [diffify](https://diffify.com/R/BOLDconnectR)",
+      "url": "https://cran.r-project.org/package=BOLDconnectR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "DisentFunSpaces",
+      "version": "0.8.1",
+      "type": "new",
+      "description": "Build and Compare Functional Spaces from Mixed-Type Trait Data",
+      "url": "https://cran.r-project.org/package=DisentFunSpaces",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "DistrViz",
+      "version": "1.0.0",
+      "type": "new",
+      "description": "Green Eyes, Flower Plots and Heatmaps for Distributional Data",
+      "url": "https://cran.r-project.org/package=DistrViz",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "FluxSeparator",
+      "version": "2.1.0",
+      "type": "updated",
+      "description": "Separation of Diffusive and Ebullitive Fluxes - [diffify](https://diffify.com/R/FluxSeparator)",
+      "url": "https://cran.r-project.org/package=FluxSeparator",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "GGMncv",
+      "version": "2.1.3",
+      "type": "updated",
+      "description": "Gaussian Graphical Models with Nonconvex Regularization - [diffify](https://diffify.com/R/GGMncv)",
+      "url": "https://cran.r-project.org/package=GGMncv",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "GradBoostR",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Gradient Boosting, Random Forests, and Neural Networks",
+      "url": "https://cran.r-project.org/package=GradBoostR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "Gtheory4LLM",
+      "version": "1.0.1",
+      "type": "updated",
+      "description": "Generalizability Theory for LLM Subjective Tasks - [diffify](https://diffify.com/R/Gtheory4LLM)",
+      "url": "https://cran.r-project.org/package=Gtheory4LLM",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "IRTC",
+      "version": "1.1.2",
+      "type": "updated",
+      "description": "Marginal Maximum Likelihood Estimation for Item Response Models - [diffify](https://diffify.com/R/IRTC)",
+      "url": "https://cran.r-project.org/package=IRTC",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "InkAgro",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Automated Analysis of Agricultural Field Experiments in Spanish",
+      "url": "https://cran.r-project.org/package=InkAgro",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "IsoSpecR",
+      "version": "2.6.2",
+      "type": "updated",
+      "description": "The IsoSpec Algorithm - [diffify](https://diffify.com/R/IsoSpecR)",
+      "url": "https://cran.r-project.org/package=IsoSpecR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "JPSurv",
+      "version": "3.1.0",
+      "type": "updated",
+      "description": "Joinpoint Model for Relative and Cause-Specific Survival - [diffify](https://diffify.com/R/JPSurv)",
+      "url": "https://cran.r-project.org/package=JPSurv",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "LTFHPlus",
+      "version": "2.2.1",
+      "type": "updated",
+      "description": "Implementation of LT-FH++ - [diffify](https://diffify.com/R/LTFHPlus)",
+      "url": "https://cran.r-project.org/package=LTFHPlus",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "LandComp",
+      "version": "0.0.6",
+      "type": "updated",
+      "description": "Analysing Landscape Composition and Structure at Multiple Scales - [diffify](https://diffify.com/R/LandComp)",
+      "url": "https://cran.r-project.org/package=LandComp",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "MECfda",
+      "version": "0.2.1",
+      "type": "updated",
+      "description": "Scalar-on-Function Regression with Measurement Error Correction - [diffify](https://diffify.com/R/MECfda)",
+      "url": "https://cran.r-project.org/package=MECfda",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "MSEtool",
+      "version": "4.0.0",
+      "type": "updated",
+      "description": "Management Strategy Evaluation Toolkit - [diffify](https://diffify.com/R/MSEtool)",
+      "url": "https://cran.r-project.org/package=MSEtool",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "MTIT",
+      "version": "1.0.0",
+      "type": "new",
+      "description": "Maximum Tail Information Test for Goodness-of-Fit",
+      "url": "https://cran.r-project.org/package=MTIT",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "Mercator",
+      "version": "1.1.9",
+      "type": "updated",
+      "description": "Clustering and Visualizing Distance Matrices - [diffify](https://diffify.com/R/Mercator)",
+      "url": "https://cran.r-project.org/package=Mercator",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "NEArender",
+      "version": "2.0.1",
+      "type": "updated",
+      "description": "Render Omics Profiles in Functional Network Space - [diffify](https://diffify.com/R/NEArender)",
+      "url": "https://cran.r-project.org/package=NEArender",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "NNS",
+      "version": "14.3",
+      "type": "updated",
+      "description": "Nonlinear Nonparametric Statistics - [diffify](https://diffify.com/R/NNS)",
+      "url": "https://cran.r-project.org/package=NNS",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "NetSimR",
+      "version": "0.4.0",
+      "type": "updated",
+      "description": "claims reserving, excess of loss reinsurance pricing and portfolio capital for non-life insurance, with six Shiny tools.",
+      "url": "https://github.com/NetSimAnalytics/NetSimR/releases/tag/v0.4.0",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "OWEAdesign",
+      "version": "0.6.0",
+      "type": "new",
+      "description": "Optimal Weights Exchange Algorithm for Approximate Optimal",
+      "url": "https://cran.r-project.org/package=OWEAdesign",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "OptOTrials",
+      "version": "1.1.1",
+      "type": "updated",
+      "description": "Optimal Two-Stage Designs for Ordered Categorical Outcomes - [diffify](https://diffify.com/R/OptOTrials)",
+      "url": "https://cran.r-project.org/package=OptOTrials",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "PreKnitPostHTMLRender",
+      "version": "0.1.2",
+      "type": "updated",
+      "description": "Pre-Knitting Processing and Post HTML-Rendering Processing - [diffify](https://diffify.com/R/PreKnitPostHTMLRender)",
+      "url": "https://cran.r-project.org/package=PreKnitPostHTMLRender",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "ProfileGLMM",
+      "version": "1.2.1",
+      "type": "updated",
+      "description": "Bayesian Profile Regression using Generalised Linear Mixed Models - [diffify](https://diffify.com/R/ProfileGLMM)",
+      "url": "https://cran.r-project.org/package=ProfileGLMM",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "PsyToolkit",
+      "version": "1.1.7",
+      "type": "updated",
+      "description": "Analysis Tools for 'PsyToolkit' - [diffify](https://diffify.com/R/PsyToolkit)",
+      "url": "https://cran.r-project.org/package=PsyToolkit",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "PublicationBiasBenchmark",
+      "version": "0.5.0",
+      "type": "updated",
+      "description": "Benchmark for Publication Bias Correction Methods - [diffify](https://diffify.com/R/PublicationBiasBenchmark)",
+      "url": "https://cran.r-project.org/package=PublicationBiasBenchmark",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "R6causal",
+      "version": "0.8.4",
+      "type": "updated",
+      "description": "R6 Class for Structural Causal Models - [diffify](https://diffify.com/R/R6causal)",
+      "url": "https://cran.r-project.org/package=R6causal",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "RResult",
+      "version": "0.1.1",
+      "type": "new",
+      "description": "Live Interactive Inspection of 'R' Objects",
+      "url": "https://cran.r-project.org/package=RResult",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "RTMB",
+      "version": "3.0",
+      "type": "updated",
+      "description": "'R' Bindings for 'TMB' - [diffify](https://diffify.com/R/RTMB)",
+      "url": "https://cran.r-project.org/package=RTMB",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "RcppBigIntAlgos",
+      "version": "1.1.1",
+      "type": "updated",
+      "description": "Factor Big Integers with the Parallel Quadratic Sieve - [diffify](https://diffify.com/R/RcppBigIntAlgos)",
+      "url": "https://cran.r-project.org/package=RcppBigIntAlgos",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "Require",
+      "version": "2.2.0",
+      "type": "updated",
+      "description": "Installing and Loading R Packages for Reproducible Workflows - [diffify](https://diffify.com/R/Require)",
+      "url": "https://cran.r-project.org/package=Require",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "Rfssa",
+      "version": "3.2.1",
+      "type": "updated",
+      "description": "Functional Singular Spectrum Analysis - [diffify](https://diffify.com/R/Rfssa)",
+      "url": "https://cran.r-project.org/package=Rfssa",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "SMORE",
+      "version": "0.2.0",
+      "type": "new",
+      "description": "Joint Dimension Reduction and Cell Population Discovery on",
+      "url": "https://cran.r-project.org/package=SMORE",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "SVAlignR",
+      "version": "0.10.8",
+      "type": "updated",
+      "description": "Recovering Structure of Long Molecules from Structural Variation Data - [diffify](https://diffify.com/R/SVAlignR)",
+      "url": "https://cran.r-project.org/package=SVAlignR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "SimDesign",
+      "version": "2.29",
+      "type": "updated",
+      "description": "Structure for Organizing Monte Carlo Simulation Designs - [diffify](https://diffify.com/R/SimDesign)",
+      "url": "https://cran.r-project.org/package=SimDesign",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "StanHeaders",
+      "version": "2.39.2",
+      "type": "updated",
+      "description": "C++ Header Files for Stan - [diffify](https://diffify.com/R/StanHeaders)",
+      "url": "https://cran.r-project.org/package=StanHeaders",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "TALBAS",
+      "version": "0.0.0.2",
+      "type": "new",
+      "description": "Sorption and Desorption Isotherms with Probabilistic Inference",
+      "url": "https://cran.r-project.org/package=TALBAS",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "TMB",
+      "version": "1.9.27",
+      "type": "updated",
+      "description": "Template Model Builder: A General Random Effect Tool Inspired by 'ADMB' - [diffify](https://diffify.com/R/TMB)",
+      "url": "https://cran.r-project.org/package=TMB",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "TeachFreeSortR",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Teaching Tools for Free-Sorting Data Analysis",
+      "url": "https://cran.r-project.org/package=TeachFreeSortR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "VGAM",
+      "version": "1.1-15",
+      "type": "updated",
+      "description": "Vector Generalized Linear and Additive Models - [diffify](https://diffify.com/R/VGAM)",
+      "url": "https://cran.r-project.org/package=VGAM",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "VIM",
+      "version": "7.5.1",
+      "type": "updated",
+      "description": "Visualization and Imputation of Missing Values - [diffify](https://diffify.com/R/VIM)",
+      "url": "https://cran.r-project.org/package=VIM",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "WeGrowHealthR",
+      "version": "1.0.1",
+      "type": "new",
+      "description": "Child Growth Data Analysis, Modelling and Reproducible Workflows",
+      "url": "https://cran.r-project.org/package=WeGrowHealthR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "adas.utils",
+      "version": "1.5.1",
+      "type": "updated",
+      "description": "Design of Experiments and Factorial Plans Utilities - [diffify](https://diffify.com/R/adas.utils)",
+      "url": "https://cran.r-project.org/package=adas.utils",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "admiralophtha",
+      "version": "1.6.0",
+      "type": "updated",
+      "description": "ADaM in R Asset Library - Ophthalmology - [diffify](https://diffify.com/R/admiralophtha)",
+      "url": "https://cran.r-project.org/package=admiralophtha",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "aiEvalR",
+      "version": "0.1.0",
+      "type": "updated",
+      "description": "Statistical and Psychometric Evaluation of AI Systems - [diffify](https://diffify.com/R/aiEvalR)",
+      "url": "https://cran.r-project.org/package=aiEvalR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "ammiBayes",
+      "version": "2.2-1",
+      "type": "updated",
+      "description": "Bayesian Ammi Model for Continuous Data with or without Additive and Dominance Effect - [diffify](https://diffify.com/R/ammiBayes)",
+      "url": "https://cran.r-project.org/package=ammiBayes",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "anovakit",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "ANOVA Workflows with Assumption Checks and Effect Sizes",
+      "url": "https://cran.r-project.org/package=anovakit",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "audio",
+      "version": "0.1-13",
+      "type": "updated",
+      "description": "Audio Interface for R - [diffify](https://diffify.com/R/audio)",
+      "url": "https://cran.r-project.org/package=audio",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "aurora",
+      "version": "0.1.13",
+      "type": "updated",
+      "description": "Build Stateless Web Apps with 'plumber2' - [diffify](https://diffify.com/R/aurora)",
+      "url": "https://cran.r-project.org/package=aurora",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "autograph",
+      "version": "1.3.1",
+      "type": "updated",
+      "description": "Automatic Plotting and Theming of Many Graphs - [diffify](https://diffify.com/R/autograph)",
+      "url": "https://cran.r-project.org/package=autograph",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "banrepstats",
+      "version": "1.1.0",
+      "type": "new",
+      "description": "Access Economic Statistics from Colombia's Central Bank",
+      "url": "https://cran.r-project.org/package=banrepstats",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "bibliolatam",
+      "version": "1.0.0",
+      "type": "new",
+      "description": "Latin American Bibliographic Data Parsers for 'bibliometrix'",
+      "url": "https://cran.r-project.org/package=bibliolatam",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "bimets",
+      "version": "4.2.0",
+      "type": "updated",
+      "description": "Time Series and Econometric Modeling - [diffify](https://diffify.com/R/bimets)",
+      "url": "https://cran.r-project.org/package=bimets",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "bindr",
+      "version": "0.2.0",
+      "type": "updated",
+      "description": "Parametrized Active Bindings - [diffify](https://diffify.com/R/bindr)",
+      "url": "https://cran.r-project.org/package=bindr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "bipartite",
+      "version": "3.0",
+      "type": "updated",
+      "description": "Visualising Bipartite Networks and Calculating Some (Ecological) Indices - [diffify](https://diffify.com/R/bipartite)",
+      "url": "https://cran.r-project.org/package=bipartite",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "bloomr",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Interactive Hierarchical Geographic Bloom Maps",
+      "url": "https://cran.r-project.org/package=bloomr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "brms",
+      "version": "2.24.1",
+      "type": "updated",
+      "description": "Bayesian Regression Models using 'Stan' - [diffify](https://diffify.com/R/brms)",
+      "url": "https://cran.r-project.org/package=brms",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "causalOT",
+      "version": "1.1.1",
+      "type": "updated",
+      "description": "Optimal Transport Weights for Causal Inference - [diffify](https://diffify.com/R/causalOT)",
+      "url": "https://cran.r-project.org/package=causalOT",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "childfree",
+      "version": "0.0.7",
+      "type": "updated",
+      "description": "Access and Harmonize Childfree Demographic Data - [diffify](https://diffify.com/R/childfree)",
+      "url": "https://cran.r-project.org/package=childfree",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "chromote",
+      "version": "0.5.1",
+      "type": "updated",
+      "description": "Headless Chrome Web Browser Interface - [diffify](https://diffify.com/R/chromote)",
+      "url": "https://cran.r-project.org/package=chromote",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "clarabel",
+      "version": "0.11.3",
+      "type": "updated",
+      "description": "Interior Point Conic Optimization Solver - [diffify](https://diffify.com/R/clarabel)",
+      "url": "https://cran.r-project.org/package=clarabel",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "clinTrialData",
+      "version": "0.1.4",
+      "type": "updated",
+      "description": "Clinical Trial Example Datasets - [diffify](https://diffify.com/R/clinTrialData)",
+      "url": "https://cran.r-project.org/package=clinTrialData",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "clusterTrack",
+      "version": "0.1.5",
+      "type": "new",
+      "description": "Spatiotemporal Clustering of Animal Telemetry Tracks",
+      "url": "https://cran.r-project.org/package=clusterTrack",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "coveR2",
+      "version": "1.2.0",
+      "type": "updated",
+      "description": "Process Digital Cover Photography Images of Tree Crowns - [diffify](https://diffify.com/R/coveR2)",
+      "url": "https://cran.r-project.org/package=coveR2",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "craftgrn",
+      "version": "0.2.0",
+      "type": "updated",
+      "description": "Predict Transcription Factor Binding Sites from Chromatin Data - [diffify](https://diffify.com/R/craftgrn)",
+      "url": "https://cran.r-project.org/package=craftgrn",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "crunch",
+      "version": "1.31.4",
+      "type": "updated",
+      "description": "Crunch.io Data Tools - [diffify](https://diffify.com/R/crunch)",
+      "url": "https://cran.r-project.org/package=crunch",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "cusp",
+      "version": "2.3.9",
+      "type": "updated",
+      "description": "Cusp-Catastrophe Model Fitting Using Maximum Likelihood - [diffify](https://diffify.com/R/cusp)",
+      "url": "https://cran.r-project.org/package=cusp",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "dPCP",
+      "version": "3.0.0",
+      "type": "updated",
+      "description": "Automated Analysis of Multiplex Digital PCR Data - [diffify](https://diffify.com/R/dPCP)",
+      "url": "https://cran.r-project.org/package=dPCP",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "dazdiff",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Value-by-Value Comparison of Two Tables",
+      "url": "https://cran.r-project.org/package=dazdiff",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "decisionpaths",
+      "version": "0.4.0",
+      "type": "updated",
+      "description": "Audit Treatment Initiation, Persistence, and Interruption in Longitudinal Health Data - [diffify](https://diffify.com/R/decisionpaths)",
+      "url": "https://cran.r-project.org/package=decisionpaths",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "degradr",
+      "version": "1.0.3",
+      "type": "updated",
+      "description": "Estimating Remaining Useful Life with Linear Mixed Effects Models - [diffify](https://diffify.com/R/degradr)",
+      "url": "https://cran.r-project.org/package=degradr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "dialtone",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Parse, Validate and Format Phone Numbers",
+      "url": "https://cran.r-project.org/package=dialtone",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "diffwrap",
+      "version": "0.6-4",
+      "type": "updated",
+      "description": "Differential Expression Analysis of RNA-Seq Data - [diffify](https://diffify.com/R/diffwrap)",
+      "url": "https://cran.r-project.org/package=diffwrap",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "dockerfiler",
+      "version": "1.0.3",
+      "type": "updated",
+      "description": "Easy Dockerfile Creation from R - [diffify](https://diffify.com/R/dockerfiler)",
+      "url": "https://cran.r-project.org/package=dockerfiler",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "dpseg",
+      "version": "0.1.4",
+      "type": "updated",
+      "description": "Piecewise Linear Segmentation by Dynamic Programming - [diffify](https://diffify.com/R/dpseg)",
+      "url": "https://cran.r-project.org/package=dpseg",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "eansearch",
+      "version": "1.0.0",
+      "type": "new",
+      "description": "EAN, UPC and ISBN Lookup and Validation via the 'EAN-Search.org'",
+      "url": "https://cran.r-project.org/package=eansearch",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "echarts4r",
+      "version": "0.6.0",
+      "type": "updated",
+      "description": "Create Interactive Graphs with 'Echarts JavaScript' Version 6 - [diffify](https://diffify.com/R/echarts4r)",
+      "url": "https://cran.r-project.org/package=echarts4r",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "eigentrail",
+      "version": "0.2.2",
+      "type": "new",
+      "description": "Checked Covariance Trajectories and Eigenspace Stability",
+      "url": "https://cran.r-project.org/package=eigentrail",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "emeans",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Mini-Batch k-Means Clustering by e-Means",
+      "url": "https://cran.r-project.org/package=emeans",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "enrichedrf",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Enriched Random Forests with Test-Based and Conditional Feature",
+      "url": "https://cran.r-project.org/package=enrichedrf",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "eulob",
+      "version": "0.2.1",
+      "type": "new",
+      "description": "European Union Lobbying Organizations Database",
+      "url": "https://cran.r-project.org/package=eulob",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "eve",
+      "version": "1.2",
+      "type": "updated",
+      "description": "The Eigenvalues Entropy as a Classifier Evaluation Measure - [diffify](https://diffify.com/R/eve)",
+      "url": "https://cran.r-project.org/package=eve",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "fastrel",
+      "version": "1.0.0",
+      "type": "new",
+      "description": "Fast Relatedness, Relationship and Kinship Matrices from",
+      "url": "https://cran.r-project.org/package=fastrel",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "fgof",
+      "version": "0.3-0",
+      "type": "updated",
+      "description": "Fast Goodness-of-Fit Test - [diffify](https://diffify.com/R/fgof)",
+      "url": "https://cran.r-project.org/package=fgof",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "filtro",
+      "version": "0.2.1",
+      "type": "updated",
+      "description": "Feature Selection Using Supervised Filter-Based Methods - [diffify](https://diffify.com/R/filtro)",
+      "url": "https://cran.r-project.org/package=filtro",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "flashier",
+      "version": "1.0.63",
+      "type": "updated",
+      "description": "Empirical Bayes Matrix Factorization - [diffify](https://diffify.com/R/flashier)",
+      "url": "https://cran.r-project.org/package=flashier",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "focus",
+      "version": "0.1.12",
+      "type": "updated",
+      "description": "Online Changepoint Detection in Univariate and Multivariate Data Streams - [diffify](https://diffify.com/R/focus)",
+      "url": "https://cran.r-project.org/package=focus",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "folio",
+      "version": "1.6.0",
+      "type": "updated",
+      "description": "Datasets for Teaching Archaeology and Paleontology - [diffify](https://diffify.com/R/folio)",
+      "url": "https://cran.r-project.org/package=folio",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "forecast",
+      "version": "9.1.0",
+      "type": "updated",
+      "description": "Forecasting Functions for Time Series and Linear Models - [diffify](https://diffify.com/R/forecast)",
+      "url": "https://cran.r-project.org/package=forecast",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "forecastHybrid",
+      "version": "5.1.22",
+      "type": "updated",
+      "description": "Convenient Functions for Ensemble Time Series Forecasts - [diffify](https://diffify.com/R/forecastHybrid)",
+      "url": "https://cran.r-project.org/package=forecastHybrid",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "forgeX",
+      "version": "1.0.0",
+      "type": "new",
+      "description": "Fast Oblique Random Forests via HSIC, Convex Hull, and",
+      "url": "https://cran.r-project.org/package=forgeX",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "ftfy",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Fixes Text for You: Repair Mojibake and Related Damage in Text",
+      "url": "https://cran.r-project.org/package=ftfy",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "gapfill",
+      "version": "0.9.6-2",
+      "type": "updated",
+      "description": "Fill Missing Values in Satellite Data - [diffify](https://diffify.com/R/gapfill)",
+      "url": "https://cran.r-project.org/package=gapfill",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "ggsurveillance",
+      "version": "0.5.3",
+      "type": "updated",
+      "description": "Tools for Outbreak Investigation/Infectious Disease Surveillance - [diffify](https://diffify.com/R/ggsurveillance)",
+      "url": "https://cran.r-project.org/package=ggsurveillance",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "ggswim",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Create Swimmer Plots with 'ggplot2'",
+      "url": "https://cran.r-project.org/package=ggswim",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "gllvmTMB",
+      "version": "0.9.1",
+      "type": "updated",
+      "description": "Generalised Linear Latent Variable Models - [diffify](https://diffify.com/R/gllvmTMB)",
+      "url": "https://cran.r-project.org/package=gllvmTMB",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "glmmpa",
+      "version": "2.0.0",
+      "type": "new",
+      "description": "Power Approximation for Generalized Linear Mixed Models",
+      "url": "https://cran.r-project.org/package=glmmpa",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "gmsp",
+      "version": "1.2.0",
+      "type": "updated",
+      "description": "Ground Motion Signal Processing - [diffify](https://diffify.com/R/gmsp)",
+      "url": "https://cran.r-project.org/package=gmsp",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "goedel",
+      "version": "0.2.0",
+      "type": "new",
+      "description": "Arithmetic Syntax, Metamathematics and Explicit Proof Checking",
+      "url": "https://cran.r-project.org/package=goedel",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "gofigR",
+      "version": "2.1.0",
+      "type": "updated",
+      "description": "Client for 'GoFigr.io' - [diffify](https://diffify.com/R/gofigR)",
+      "url": "https://cran.r-project.org/package=gofigR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "graceDR",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Dynamic Covariate-Adaptive Randomization for Clinical Trials",
+      "url": "https://cran.r-project.org/package=graceDR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "graphicalMCP",
+      "version": "0.3.1",
+      "type": "updated",
+      "description": "Graphical Multiple Comparison Procedures - [diffify](https://diffify.com/R/graphicalMCP)",
+      "url": "https://cran.r-project.org/package=graphicalMCP",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "graphlayouts",
+      "version": "1.3.1",
+      "type": "updated",
+      "description": "Additional Layout Algorithms for Network Visualizations - [diffify](https://diffify.com/R/graphlayouts)",
+      "url": "https://cran.r-project.org/package=graphlayouts",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "greenAlgoR",
+      "version": "0.3.0",
+      "type": "new",
+      "description": "Carbon Footprint Estimation for 'R' Computations",
+      "url": "https://cran.r-project.org/package=greenAlgoR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "gwrf",
+      "version": "0.2.1",
+      "type": "updated",
+      "description": "Geographically Weighted Random Forests - [diffify](https://diffify.com/R/gwrf)",
+      "url": "https://cran.r-project.org/package=gwrf",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "heimdall",
+      "version": "1.5.747",
+      "type": "updated",
+      "description": "Drift Adaptable Models - [diffify](https://diffify.com/R/heimdall)",
+      "url": "https://cran.r-project.org/package=heimdall",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "hemispheR",
+      "version": "1.3.0",
+      "type": "updated",
+      "description": "Processing Hemispherical Canopy Images - [diffify](https://diffify.com/R/hemispheR)",
+      "url": "https://cran.r-project.org/package=hemispheR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "httk",
+      "version": "3.0.0",
+      "type": "updated",
+      "description": "High-Throughput Toxicokinetics - [diffify](https://diffify.com/R/httk)",
+      "url": "https://cran.r-project.org/package=httk",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "icardaFIGSr",
+      "version": "2.0.0",
+      "type": "updated",
+      "description": "Subsetting Using Focused Identification of the Germplasm Strategy (FIGS) - [diffify](https://diffify.com/R/icardaFIGSr)",
+      "url": "https://cran.r-project.org/package=icardaFIGSr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "idcheck",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Validate Identity Numbers and Check Digits",
+      "url": "https://cran.r-project.org/package=idcheck",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "imf.data",
+      "version": "0.3.0",
+      "type": "updated",
+      "description": "An Interface to IMF (International Monetary Fund) Data - [diffify](https://diffify.com/R/imf.data)",
+      "url": "https://cran.r-project.org/package=imf.data",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "imisr",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Incremental Mixture Importance Sampling",
+      "url": "https://cran.r-project.org/package=imisr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "indiaFisheries",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Historical Marine Fisheries Landings Data for India",
+      "url": "https://cran.r-project.org/package=indiaFisheries",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "infernet",
+      "version": "0.7.0",
+      "type": "new",
+      "description": "Inferential Models for Many Different Types of Networks",
+      "url": "https://cran.r-project.org/package=infernet",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "introTree",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Tree-Aware Filtering of D-Statistic Tables",
+      "url": "https://cran.r-project.org/package=introTree",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "irw",
+      "version": "1.5.0",
+      "type": "updated",
+      "description": "Access and Analyze Data from the Item Response Warehouse - [diffify](https://diffify.com/R/irw)",
+      "url": "https://cran.r-project.org/package=irw",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "itcSegment",
+      "version": "2.0",
+      "type": "updated",
+      "description": "Individual Tree Crowns Segmentation - [diffify](https://diffify.com/R/itcSegment)",
+      "url": "https://cran.r-project.org/package=itcSegment",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "jointjs",
+      "version": "0.0.1",
+      "type": "new",
+      "description": "Interactive 'JointJS' Diagrams",
+      "url": "https://cran.r-project.org/package=jointjs",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "jpeg",
+      "version": "0.1-12",
+      "type": "updated",
+      "description": "Read and write JPEG images - [diffify](https://diffify.com/R/jpeg)",
+      "url": "https://cran.r-project.org/package=jpeg",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "kerSeg",
+      "version": "1.1.1",
+      "type": "updated",
+      "description": "New Kernel-Based Change-Point Detection - [diffify](https://diffify.com/R/kerSeg)",
+      "url": "https://cran.r-project.org/package=kerSeg",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "komparedf",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Compare Data Frames Diagnostically",
+      "url": "https://cran.r-project.org/package=komparedf",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "lbfgs",
+      "version": "1.2.4",
+      "type": "updated",
+      "description": "Limited-Memory BFGS Optimization - [diffify](https://diffify.com/R/lbfgs)",
+      "url": "https://cran.r-project.org/package=lbfgs",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "lidR",
+      "version": "4.3.4",
+      "type": "updated",
+      "description": "Airborne Point Cloud Data Manipulation and Visualization for Forestry Applications - [diffify](https://diffify.com/R/lidR)",
+      "url": "https://cran.r-project.org/package=lidR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "lpirfs",
+      "version": "0.2.6",
+      "type": "updated",
+      "description": "Local Projections Impulse Response Functions - [diffify](https://diffify.com/R/lpirfs)",
+      "url": "https://cran.r-project.org/package=lpirfs",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "luxR",
+      "version": "0.2.0",
+      "type": "new",
+      "description": "Underwater Light and Aquatic Visual Ecology",
+      "url": "https://cran.r-project.org/package=luxR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "mascarade",
+      "version": "0.4.4",
+      "type": "updated",
+      "description": "Generating Cluster Masks for Single-Cell Dimensional Reduction Plots - [diffify](https://diffify.com/R/mascarade)",
+      "url": "https://cran.r-project.org/package=mascarade",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "mediawall",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Geometry for TV Mounting and Media Wall Planning",
+      "url": "https://cran.r-project.org/package=mediawall",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "metainsight",
+      "version": "7.2.0",
+      "type": "updated",
+      "description": "A 'shiny' Application for Network Meta-Analysis - [diffify](https://diffify.com/R/metainsight)",
+      "url": "https://cran.r-project.org/package=metainsight",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "metapack",
+      "version": "0.3.1",
+      "type": "updated",
+      "description": "Bayesian Meta-Analysis and Network Meta-Analysis - [diffify](https://diffify.com/R/metapack)",
+      "url": "https://cran.r-project.org/package=metapack",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "missSBM",
+      "version": "1.2.1",
+      "type": "updated",
+      "description": "Handling Missing Data in Stochastic Block Models - [diffify](https://diffify.com/R/missSBM)",
+      "url": "https://cran.r-project.org/package=missSBM",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "missr",
+      "version": "2.3.1",
+      "type": "updated",
+      "description": "Test Missing Data Mechanisms (MCAR, MAR, MNAR) - [diffify](https://diffify.com/R/missr)",
+      "url": "https://cran.r-project.org/package=missr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "modEvA",
+      "version": "3.49",
+      "type": "updated",
+      "description": "Model Evaluation and Analysis - [diffify](https://diffify.com/R/modEvA)",
+      "url": "https://cran.r-project.org/package=modEvA",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "monocombo",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Mono-Combo Seamless Clinical Trial Design, Simulation, and",
+      "url": "https://cran.r-project.org/package=monocombo",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "mosum",
+      "version": "1.3.0",
+      "type": "updated",
+      "description": "Moving Sum Based Procedures for Changes in the Mean - [diffify](https://diffify.com/R/mosum)",
+      "url": "https://cran.r-project.org/package=mosum",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "msigdbr",
+      "version": "26.2.0",
+      "type": "updated",
+      "description": "MSigDB Gene Sets for Multiple Organisms in a Tidy Data Format - [diffify](https://diffify.com/R/msigdbr)",
+      "url": "https://cran.r-project.org/package=msigdbr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "multimod",
+      "version": "0.6.0",
+      "type": "new",
+      "description": "Define and Render Mathematical Models Across Modeling Languages",
+      "url": "https://cran.r-project.org/package=multimod",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "muxpack",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Import Network Data from Multiplex Network Packages ('MuxPack')",
+      "url": "https://cran.r-project.org/package=muxpack",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "mvbutils",
+      "version": "2.13.9",
+      "type": "updated",
+      "description": "General utilities, workspace organization, code and doc editing, live package maintenance, etc - [diffify](https://diffify.com/R/mvbutils)",
+      "url": "https://cran.r-project.org/package=mvbutils",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "neuronsDG",
+      "version": "1.0.2",
+      "type": "updated",
+      "description": "Modelling Neurons via Dichotomized Gaussians - [diffify](https://diffify.com/R/neuronsDG)",
+      "url": "https://cran.r-project.org/package=neuronsDG",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "nlpsem",
+      "version": "1.0.1",
+      "type": "updated",
+      "description": "Nonlinear Longitudinal Process in Structural Equation Modeling - [diffify](https://diffify.com/R/nlpsem)",
+      "url": "https://cran.r-project.org/package=nlpsem",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "nycOpenData",
+      "version": "0.2.4",
+      "type": "updated",
+      "description": "A Lightweight Interface to NYC Open Data APIs - [diffify](https://diffify.com/R/nycOpenData)",
+      "url": "https://cran.r-project.org/package=nycOpenData",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "ontlr",
+      "version": "1.1.0",
+      "type": "new",
+      "description": "Access Brazil's National Transport and Logistics Observatory",
+      "url": "https://cran.r-project.org/package=ontlr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "openCHAID",
+      "version": "0.2.0",
+      "type": "new",
+      "description": "CHAID and Exhaustive CHAID Trees Validated Against 'IBM SPSS",
+      "url": "https://cran.r-project.org/package=openCHAID",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "ordbetareg",
+      "version": "1.0.1",
+      "type": "updated",
+      "description": "Ordered Beta and Ordered Dirichlet Regression Models with 'brms' - [diffify](https://diffify.com/R/ordbetareg)",
+      "url": "https://cran.r-project.org/package=ordbetareg",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "orderly",
+      "version": "2.0.5",
+      "type": "updated",
+      "description": "Lightweight Reproducible Reporting - [diffify](https://diffify.com/R/orderly)",
+      "url": "https://cran.r-project.org/package=orderly",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "pannotator",
+      "version": "1.1.1",
+      "type": "updated",
+      "description": "Visualisation and Annotation of 360 Degree Imagery - [diffify](https://diffify.com/R/pannotator)",
+      "url": "https://cran.r-project.org/package=pannotator",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "peruflora",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Integrate Peruvian Flora Taxonomy and Conservation Sources",
+      "url": "https://cran.r-project.org/package=peruflora",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "pidpos",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Detection of Personal Data via Natural Language Processing",
+      "url": "https://cran.r-project.org/package=pidpos",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "pixr",
+      "version": "0.1.2",
+      "type": "updated",
+      "description": "Access Brazilian Central Bank 'PIX' Open Data 'API' - [diffify](https://diffify.com/R/pixr)",
+      "url": "https://cran.r-project.org/package=pixr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "plotbb",
+      "version": "1.0.1",
+      "type": "updated",
+      "description": "Grammar of Graphics on 'base' Graphics - [diffify](https://diffify.com/R/plotbb)",
+      "url": "https://cran.r-project.org/package=plotbb",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "plotdap",
+      "version": "1.3.0",
+      "type": "updated",
+      "description": "Easily Visualize Data from 'ERDDAP™' Servers via the 'rerddap' Package - [diffify](https://diffify.com/R/plotdap)",
+      "url": "https://cran.r-project.org/package=plotdap",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "pmartR",
+      "version": "2.5.2",
+      "type": "updated",
+      "description": "Panomics Marketplace - Quality Control and Statistical Analysis for Panomics Data - [diffify](https://diffify.com/R/pmartR)",
+      "url": "https://cran.r-project.org/package=pmartR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "poissonexact",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Exact Conditional Inference for Poisson Regression",
+      "url": "https://cran.r-project.org/package=poissonexact",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "pons",
+      "version": "0.1.1",
+      "type": "new",
+      "description": "Interface to Microsoft Word and Excel",
+      "url": "https://cran.r-project.org/package=pons",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "praatpicture",
+      "version": "1.10.0",
+      "type": "updated",
+      "description": "'Praat Picture' Style Plots of Acoustic Data - [diffify](https://diffify.com/R/praatpicture)",
+      "url": "https://cran.r-project.org/package=praatpicture",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "pre",
+      "version": "1.1.2",
+      "type": "updated",
+      "description": "Prediction Rule Ensembles - [diffify](https://diffify.com/R/pre)",
+      "url": "https://cran.r-project.org/package=pre",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "predtools",
+      "version": "0.0.5",
+      "type": "updated",
+      "description": "Prediction Model Tools - [diffify](https://diffify.com/R/predtools)",
+      "url": "https://cran.r-project.org/package=predtools",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "promis2eq5d",
+      "version": "0.1.1",
+      "type": "updated",
+      "description": "Map 'PROMIS' Profiles to 'EQ-5D' Utilities with Uncertainty - [diffify](https://diffify.com/R/promis2eq5d)",
+      "url": "https://cran.r-project.org/package=promis2eq5d",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "qccps",
+      "version": "0.1.1",
+      "type": "new",
+      "description": "Quality Control Charts for Positively Skewed Variables",
+      "url": "https://cran.r-project.org/package=qccps",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "qspquest",
+      "version": "0.1.2",
+      "type": "updated",
+      "description": "Pharmacology Model Simulation and Bounded Estimation - [diffify](https://diffify.com/R/qspquest)",
+      "url": "https://cran.r-project.org/package=qspquest",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "rChEA3",
+      "version": "1.0.2",
+      "type": "updated",
+      "description": "R Client for the 'ChEA3' Transcription Factor Enrichment API - [diffify](https://diffify.com/R/rChEA3)",
+      "url": "https://cran.r-project.org/package=rChEA3",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "rLakeHabitat",
+      "version": "1.0.4",
+      "type": "updated",
+      "description": "Interpolate Bathymetry and Quantify Physical Aquatic Habitat - [diffify](https://diffify.com/R/rLakeHabitat)",
+      "url": "https://cran.r-project.org/package=rLakeHabitat",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "rYWAASB",
+      "version": "0.4.3",
+      "type": "updated",
+      "description": "Simultaneous Selection by Trait and WAASB Index - [diffify](https://diffify.com/R/rYWAASB)",
+      "url": "https://cran.r-project.org/package=rYWAASB",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "ragg",
+      "version": "1.6.0",
+      "type": "updated",
+      "description": "Graphic Devices Based on AGG - [diffify](https://diffify.com/R/ragg)",
+      "url": "https://cran.r-project.org/package=ragg",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "randomizeR",
+      "version": "3.0.3",
+      "type": "updated",
+      "description": "Randomization for Clinical Trials - [diffify](https://diffify.com/R/randomizeR)",
+      "url": "https://cran.r-project.org/package=randomizeR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "rcartocolor",
+      "version": "2.2.0",
+      "type": "updated",
+      "description": "'CARTOColors' Palettes - [diffify](https://diffify.com/R/rcartocolor)",
+      "url": "https://cran.r-project.org/package=rcartocolor",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "rcupp",
+      "version": "0.0.2",
+      "type": "new",
+      "description": "'Rcpp' Bridge to a Fixed 'CUDA' GPU Operator Library",
+      "url": "https://cran.r-project.org/package=rcupp",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "rdyncall",
+      "version": "0.10.3",
+      "type": "updated",
+      "description": "Improved Foreign Function Interface and Dynamic Bindings to C Libraries - [diffify](https://diffify.com/R/rdyncall)",
+      "url": "https://cran.r-project.org/package=rdyncall",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "reapeR",
+      "version": "0.2.1",
+      "type": "updated",
+      "description": "Interface to the 'REAPER' Library - [diffify](https://diffify.com/R/reapeR)",
+      "url": "https://cran.r-project.org/package=reapeR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "regdisagg",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Coherent Spatio-Temporal Disaggregation of Regional Accounts",
+      "url": "https://cran.r-project.org/package=regdisagg",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "reproducible",
+      "version": "3.3.0",
+      "type": "updated",
+      "description": "Enhance Reproducibility of R Code - [diffify](https://diffify.com/R/reproducible)",
+      "url": "https://cran.r-project.org/package=reproducible",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "riot",
+      "version": "1.2.2",
+      "type": "updated",
+      "description": "R Inputs/Outputs for Tractography - [diffify](https://diffify.com/R/riot)",
+      "url": "https://cran.r-project.org/package=riot",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "robview",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Comprehensive Visualization of Risk-of-Bias Assessments",
+      "url": "https://cran.r-project.org/package=robview",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "roundRobinR",
+      "version": "2.0.1",
+      "type": "updated",
+      "description": "Manipulate and Analyze Round Robin Dyadic Data - [diffify](https://diffify.com/R/roundRobinR)",
+      "url": "https://cran.r-project.org/package=roundRobinR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "rquasar",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Survey Microdata to Publication Tables with a 'Rust' Backend",
+      "url": "https://cran.r-project.org/package=rquasar",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "saeHB.unit",
+      "version": "0.2.0",
+      "type": "updated",
+      "description": "Basic Unit Level Model with Hierarchical Bayes and EBLUP - [diffify](https://diffify.com/R/saeHB.unit)",
+      "url": "https://cran.r-project.org/package=saeHB.unit",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "safestats",
+      "version": "0.9.0",
+      "type": "updated",
+      "description": "Safe Anytime-Valid Inference - [diffify](https://diffify.com/R/safestats)",
+      "url": "https://cran.r-project.org/package=safestats",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "sbom",
+      "version": "0.1.1",
+      "type": "new",
+      "description": "Create, Read and Validate Software Bills of Materials",
+      "url": "https://cran.r-project.org/package=sbom",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "scholidonline",
+      "version": "0.3.0",
+      "type": "updated",
+      "description": "Resolution, Conversion, Linking and Metadata for Scholarly Identifiers - [diffify](https://diffify.com/R/scholidonline)",
+      "url": "https://cran.r-project.org/package=scholidonline",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "sdcHierarchies",
+      "version": "0.24.0",
+      "type": "updated",
+      "description": "Create and (Interactively) Modify Nested Hierarchies - [diffify](https://diffify.com/R/sdcHierarchies)",
+      "url": "https://cran.r-project.org/package=sdcHierarchies",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "sdmxlite",
+      "version": "0.3.0",
+      "type": "new",
+      "description": "Lightweight Client for 'SDMX' Web Services",
+      "url": "https://cran.r-project.org/package=sdmxlite",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "seededlda",
+      "version": "1.5.1",
+      "type": "updated",
+      "description": "Seeded Sequential LDA for Topic Modeling - [diffify](https://diffify.com/R/seededlda)",
+      "url": "https://cran.r-project.org/package=seededlda",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "segmenTier",
+      "version": "0.1.4",
+      "type": "updated",
+      "description": "Similarity-Based Segmentation of Multidimensional Signals - [diffify](https://diffify.com/R/segmenTier)",
+      "url": "https://cran.r-project.org/package=segmenTier",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "selSurv",
+      "version": "0.1.2",
+      "type": "updated",
+      "description": "Inference after Cox-Lasso Variable Selection - [diffify](https://diffify.com/R/selSurv)",
+      "url": "https://cran.r-project.org/package=selSurv",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "senseweight",
+      "version": "0.0.2",
+      "type": "updated",
+      "description": "Sensitivity Analysis for Weighted Estimators - [diffify](https://diffify.com/R/senseweight)",
+      "url": "https://cran.r-project.org/package=senseweight",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "shadshiny",
+      "version": "0.4.0",
+      "type": "new",
+      "description": "'shadcn/ui' Components for 'Shiny'",
+      "url": "https://cran.r-project.org/package=shadshiny",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "sharedimp",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Shared Predictive Importance via Fold-Internal Residualization",
+      "url": "https://cran.r-project.org/package=sharedimp",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "shiny",
+      "version": "1.16.0",
+      "type": "updated",
+      "description": "Web Application Framework for R - [diffify](https://diffify.com/R/shiny)",
+      "url": "https://cran.r-project.org/package=shiny",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "shiny.semantic",
+      "version": "0.5.2",
+      "type": "updated",
+      "description": "Semantic UI Support for Shiny - [diffify](https://diffify.com/R/shiny.semantic)",
+      "url": "https://cran.r-project.org/package=shiny.semantic",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "shinychat",
+      "version": "0.5.1",
+      "type": "updated",
+      "description": "Chat UI Component for 'shiny' - [diffify](https://diffify.com/R/shinychat)",
+      "url": "https://cran.r-project.org/package=shinychat",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "shinylive",
+      "version": "0.6.0",
+      "type": "updated",
+      "description": "Run 'shiny' Applications in the Browser - [diffify](https://diffify.com/R/shinylive)",
+      "url": "https://cran.r-project.org/package=shinylive",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "simling",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Simulated Linguistic Data for Teaching and Learning Statistics",
+      "url": "https://cran.r-project.org/package=simling",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "spatbiome",
+      "version": "0.1.1",
+      "type": "updated",
+      "description": "A Nonparametric Test for Co-Clustering in Spatial Microbiome Data - [diffify](https://diffify.com/R/spatbiome)",
+      "url": "https://cran.r-project.org/package=spatbiome",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "spatsoc",
+      "version": "0.2.14",
+      "type": "updated",
+      "description": "Group Animal Relocation Data by Spatial and Temporal Relationship and Measure Intragroup Social Dynamics - [diffify](https://diffify.com/R/spatsoc)",
+      "url": "https://cran.r-project.org/package=spatsoc",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "speedyBBT",
+      "version": "2.0.0",
+      "type": "updated",
+      "description": "Efficient Bayesian Inference for the Bradley--Terry Model - [diffify](https://diffify.com/R/speedyBBT)",
+      "url": "https://cran.r-project.org/package=speedyBBT",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "spikedGLHT",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "General Linear Hypothesis Tests with Spiked Noise Covariance",
+      "url": "https://cran.r-project.org/package=spikedGLHT",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "stepFMR",
+      "version": "1.0.0",
+      "type": "new",
+      "description": "Finite Mixture Regression with Variable and Effect-Type",
+      "url": "https://cran.r-project.org/package=stepFMR",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "sustainas",
+      "version": "0.1.2",
+      "type": "new",
+      "description": "Sustainability Analysis for Fisheries and Livelihood Assessment",
+      "url": "https://cran.r-project.org/package=sustainas",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "svglite",
+      "version": "2.3.0",
+      "type": "updated",
+      "description": "An 'SVG' Graphics Device - [diffify](https://diffify.com/R/svglite)",
+      "url": "https://cran.r-project.org/package=svglite",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "textrecipes",
+      "version": "1.2.1",
+      "type": "updated",
+      "description": "Extra 'Recipes' for Text Processing - [diffify](https://diffify.com/R/textrecipes)",
+      "url": "https://cran.r-project.org/package=textrecipes",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "tidycreel",
+      "version": "9.0.0",
+      "type": "updated",
+      "description": "Tidy Interface for Creel Survey Design and Analysis - [diffify](https://diffify.com/R/tidycreel)",
+      "url": "https://cran.r-project.org/package=tidycreel",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "tidystata",
+      "version": "0.4.3",
+      "type": "updated",
+      "description": "Data Exploration and Preparation Inspired by 'Stata' - [diffify](https://diffify.com/R/tidystata)",
+      "url": "https://cran.r-project.org/package=tidystata",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "timesift",
+      "version": "0.6.2",
+      "type": "updated",
+      "description": "Learn Predictive Representations of Time-Varying Data - [diffify](https://diffify.com/R/timesift)",
+      "url": "https://cran.r-project.org/package=timesift",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "tobit.mean",
+      "version": "0.2.0",
+      "type": "updated",
+      "description": "Calculate Descriptive Statistics of Censored Vectors - [diffify](https://diffify.com/R/tobit.mean)",
+      "url": "https://cran.r-project.org/package=tobit.mean",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "topicsovertime",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Topics over Time: A Continuous-Time Topic Model",
+      "url": "https://cran.r-project.org/package=topicsovertime",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "traittree",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Scale Phylogenies by Phenotypic Change",
+      "url": "https://cran.r-project.org/package=traittree",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "treelayout",
+      "version": "0.1.2",
+      "type": "updated",
+      "description": "Tree Layout Algorithms for Phylogenetic Trees and Other Tree-Like Structures - [diffify](https://diffify.com/R/treelayout)",
+      "url": "https://cran.r-project.org/package=treelayout",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "tsbox",
+      "version": "0.4.3",
+      "type": "updated",
+      "description": "Class-Agnostic Time Series - [diffify](https://diffify.com/R/tsbox)",
+      "url": "https://cran.r-project.org/package=tsbox",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "tukeytrend",
+      "version": "0.8",
+      "type": "updated",
+      "description": "Tukeys Trend Test via Multiple Marginal Models - [diffify](https://diffify.com/R/tukeytrend)",
+      "url": "https://cran.r-project.org/package=tukeytrend",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "vctrs",
+      "version": "0.7.4",
+      "type": "updated",
+      "description": "Vector Helpers - [diffify](https://diffify.com/R/vctrs)",
+      "url": "https://cran.r-project.org/package=vctrs",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "washr",
+      "version": "1.3.1",
+      "type": "updated",
+      "description": "Publication Toolkit for Water, Sanitation and Hygiene (WASH) Data - [diffify](https://diffify.com/R/washr)",
+      "url": "https://cran.r-project.org/package=washr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "whippr",
+      "version": "1.0.0",
+      "type": "updated",
+      "description": "Tools for Manipulating Gas Exchange Data - [diffify](https://diffify.com/R/whippr)",
+      "url": "https://cran.r-project.org/package=whippr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "winpipe",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Interface to Windows Named Pipes",
+      "url": "https://cran.r-project.org/package=winpipe",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "xdvir",
+      "version": "0.3-0",
+      "type": "updated",
+      "description": "Render 'LaTeX' in Plots - [diffify](https://diffify.com/R/xdvir)",
+      "url": "https://cran.r-project.org/package=xdvir",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "xrnet",
+      "version": "1.0.2",
+      "type": "updated",
+      "description": "Hierarchical Regularized Regression - [diffify](https://diffify.com/R/xrnet)",
+      "url": "https://cran.r-project.org/package=xrnet",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "zeitgebr",
+      "version": "0.3.8",
+      "type": "updated",
+      "description": "Analysis of Circadian Behaviours - [diffify](https://diffify.com/R/zeitgebr)",
+      "url": "https://cran.r-project.org/package=zeitgebr",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
+    {
+      "package_name": "zuid",
+      "version": "0.1.0",
+      "type": "new",
+      "description": "Universally Unique Identifiers, Their Encodings and Their Kin",
+      "url": "https://cran.r-project.org/package=zuid",
+      "post_date": "2026-12-14",
+      "week": "2026-W51"
+    },
     {
       "package_name": "GammaGammaCov",
       "version": "0.1.0",
@@ -258,960 +2238,6 @@
       "url": "https://cran.r-project.org/package=zuhttp",
       "post_date": "2026-12-07",
       "week": "2026-W50"
-    },
-    {
-      "package_name": "AFTMicroMed",
-      "version": "0.0.2",
-      "type": "new",
-      "description": "Microbiome Mediation Analysis with Accelerated Failure Time Model",
-      "url": "https://cran.r-project.org/package=AFTMicroMed",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "AIRes",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Declared Use of Artificial Intelligence in Research Publications and Policies",
-      "url": "https://cran.r-project.org/package=AIRes",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "AMRvalid",
-      "version": "1.0.0",
-      "type": "new",
-      "description": "Population-Aware Evaluation of Antimicrobial Resistance Predictions",
-      "url": "https://cran.r-project.org/package=AMRvalid",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "BayesX",
-      "version": "0.3-4",
-      "type": "updated",
-      "description": "R Utilities Accompanying the Software Package BayesX - [diffify](https://diffify.com/R/BayesX)",
-      "url": "https://cran.r-project.org/package=BayesX",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "BayesXsrc",
-      "version": "3.0-8",
-      "type": "updated",
-      "description": "Distribution of the 'BayesX' C++ Sources - [diffify](https://diffify.com/R/BayesXsrc)",
-      "url": "https://cran.r-project.org/package=BayesXsrc",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "Bergm.ws",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Bayesian Multi-Layer ERGMs for Weighted and Signed Weighted Networks",
-      "url": "https://cran.r-project.org/package=Bergm.ws",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "Bstergm",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Bayesian Separable Temporal Exponential Random Graph Models",
-      "url": "https://cran.r-project.org/package=Bstergm",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "C50",
-      "version": "1.0.0",
-      "type": "updated",
-      "description": "C5.0 Decision Trees and Rule-Based Models - [diffify](https://diffify.com/R/C50)",
-      "url": "https://cran.r-project.org/package=C50",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "Compositional",
-      "version": "8.6",
-      "type": "updated",
-      "description": "Compositional Data Analysis - [diffify](https://diffify.com/R/Compositional)",
-      "url": "https://cran.r-project.org/package=Compositional",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "Cubist",
-      "version": "1.0.0",
-      "type": "updated",
-      "description": "Rule- And Instance-Based Regression Modeling - [diffify](https://diffify.com/R/Cubist)",
-      "url": "https://cran.r-project.org/package=Cubist",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "DBItest",
-      "version": "1.9.0",
-      "type": "updated",
-      "description": "Testing DBI Backends - [diffify](https://diffify.com/R/DBItest)",
-      "url": "https://cran.r-project.org/package=DBItest",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "DesignComplexSurvival",
-      "version": "0.4.0",
-      "type": "new",
-      "description": "Simulation-Free Design of Complex Time-to-Event Trials",
-      "url": "https://cran.r-project.org/package=DesignComplexSurvival",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "DistFamilyFit",
-      "version": "0.1.1",
-      "type": "new",
-      "description": "Fitting and Comparing Flexible Continuous Distribution Families",
-      "url": "https://cran.r-project.org/package=DistFamilyFit",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "EnvStats",
-      "version": "3.1.0",
-      "type": "updated",
-      "description": "Package for Environmental Statistics, Including US EPA Guidance - [diffify](https://diffify.com/R/EnvStats)",
-      "url": "https://cran.r-project.org/package=EnvStats",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "IFLSTM",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Intuitionistic Fuzzy Long Short-Term Memory Network for Time Series",
-      "url": "https://cran.r-project.org/package=IFLSTM",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "MixedDeepMM",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Deep Mixture Models for Continuous and Mixed-Type Data",
-      "url": "https://cran.r-project.org/package=MixedDeepMM",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "MoPlot",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Visualize and Interpret Contrasts in Regression Models",
-      "url": "https://cran.r-project.org/package=MoPlot",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "NeutroDOE",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Neutrosophic Analysis of Experimental Designs",
-      "url": "https://cran.r-project.org/package=NeutroDOE",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "OrthoScoreTraj",
-      "version": "0.4.0",
-      "type": "new",
-      "description": "Dropout-orthogonal gene signature scoring and UMAP-free geodesic trajectory inference for single-cell RNA-seq, with an RcppArmadillo backend and donor-aware GAM dynamic gene testing.",
-      "url": "https://github.com/Abdelmoumene-Chetibi/OrthoScoreTraj",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "R2BayesX",
-      "version": "1.1-7",
-      "type": "updated",
-      "description": "Estimate Structured Additive Regression Models with 'BayesX' - [diffify](https://diffify.com/R/R2BayesX)",
-      "url": "https://cran.r-project.org/package=R2BayesX",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "SurfaceMesh",
-      "version": "0.1.2",
-      "type": "new",
-      "description": "3D Surface Meshes Based on 'CGAL'",
-      "url": "https://cran.r-project.org/package=SurfaceMesh",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "UnitTrans",
-      "version": "0.2.0",
-      "type": "new",
-      "description": "Distributions on the Unit Interval via Transformations of Baseline Laws",
-      "url": "https://cran.r-project.org/package=UnitTrans",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "V8",
-      "version": "8.3.0",
-      "type": "updated",
-      "description": "Embedded JavaScript and WebAssembly Engine for R - [diffify](https://diffify.com/R/V8)",
-      "url": "https://cran.r-project.org/package=V8",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "adarvmapsr",
-      "version": "0.1.20",
-      "type": "new",
-      "description": "Interactive Epidemiological Spot Maps for India",
-      "url": "https://cran.r-project.org/package=adarvmapsr",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "arrow",
-      "version": "26.0.1.1",
-      "type": "updated",
-      "description": "Integration to 'Apache' 'Arrow' - [diffify](https://diffify.com/R/arrow)",
-      "url": "https://cran.r-project.org/package=arrow",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "bamlss",
-      "version": "1.2-6",
-      "type": "updated",
-      "description": "Bayesian Additive Models for Location, Scale, and Shape (and Beyond) - [diffify](https://diffify.com/R/bamlss)",
-      "url": "https://cran.r-project.org/package=bamlss",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "bayesintervals",
-      "version": "3.0.0",
-      "type": "new",
-      "description": "Reducible Imprecision and Bayesian Intervals for Mixed Models",
-      "url": "https://cran.r-project.org/package=bayesintervals",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "bayesplot",
-      "version": "1.17.0",
-      "type": "updated",
-      "description": "Plotting for Bayesian Models - [diffify](https://diffify.com/R/bayesplot)",
-      "url": "https://cran.r-project.org/package=bayesplot",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "bigrquerystorage",
-      "version": "1.3.1",
-      "type": "updated",
-      "description": "An Interface to Google's 'BigQuery Storage' API - [diffify](https://diffify.com/R/bigrquerystorage)",
-      "url": "https://cran.r-project.org/package=bigrquerystorage",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "blockmodeling",
-      "version": "1.1.9",
-      "type": "updated",
-      "description": "Generalized and Classical Blockmodeling of Valued Networks - [diffify](https://diffify.com/R/blockmodeling)",
-      "url": "https://cran.r-project.org/package=blockmodeling",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "bodycon",
-      "version": "0.2.1",
-      "type": "new",
-      "description": "Estimation of Animal Body Condition Indices",
-      "url": "https://cran.r-project.org/package=bodycon",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "bonsai",
-      "version": "0.5.0",
-      "type": "updated",
-      "description": "Model Wrappers for Tree-Based Models - [diffify](https://diffify.com/R/bonsai)",
-      "url": "https://cran.r-project.org/package=bonsai",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "cancensus",
-      "version": "0.6.3",
-      "type": "updated",
-      "description": "Access, Retrieve, and Work with Canadian Census Data and Geography - [diffify](https://diffify.com/R/cancensus)",
-      "url": "https://cran.r-project.org/package=cancensus",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "chatcache",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Persistent Cache for 'ellmer' and 'shinychat' Large Language Model Interactions",
-      "url": "https://cran.r-project.org/package=chatcache",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "cohortBuilder.db",
-      "version": "1.0.0",
-      "type": "new",
-      "description": "Database Source Layer for 'cohortBuilder'",
-      "url": "https://cran.r-project.org/package=cohortBuilder.db",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "condepe",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Access the Open Data of the Pernambuco Observatory",
-      "url": "https://cran.r-project.org/package=condepe",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "correctedWS",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Corrected Welch-Satterthwaite Degrees of Freedom",
-      "url": "https://cran.r-project.org/package=correctedWS",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "dbparser",
-      "version": "2.3.0",
-      "type": "updated",
-      "description": "Drugs Databases Parser - [diffify](https://diffify.com/R/dbparser)",
-      "url": "https://cran.r-project.org/package=dbparser",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "deephelp",
-      "version": "0.3.5",
-      "type": "new",
-      "description": "Translate R Help Pages to Chinese with 'DeepSeek'",
-      "url": "https://cran.r-project.org/package=deephelp",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "discrim",
-      "version": "1.2.0",
-      "type": "updated",
-      "description": "Model Wrappers for Discriminant Analysis - [diffify](https://diffify.com/R/discrim)",
-      "url": "https://cran.r-project.org/package=discrim",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "edgemodelr",
-      "version": "0.7.0",
-      "type": "new",
-      "description": "Run large language models locally in R from 'GGUF' files via 'llama.cpp', with model loading, streaming text completions, embedding extraction, and grammar-constrained output, and no external API.",
-      "url": "https://cran.r-project.org/package=edgemodelr",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "emplikDTA",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Empirical Likelihood Inference for Diagnostic Test Accuracy",
-      "url": "https://cran.r-project.org/package=emplikDTA",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "eulerr",
-      "version": "8.4.2",
-      "type": "updated",
-      "description": "Area-Proportional Euler and Venn Diagrams - [diffify](https://diffify.com/R/eulerr)",
-      "url": "https://cran.r-project.org/package=eulerr",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "factorDistADMM",
-      "version": "0.1.6",
-      "type": "new",
-      "description": "Distributed ADMM for High-Dimensional Static Factor Models",
-      "url": "https://cran.r-project.org/package=factorDistADMM",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "feasiblesize",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Feasible Sample Sizes from Incomplete Design Information",
-      "url": "https://cran.r-project.org/package=feasiblesize",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "fewclust",
-      "version": "0.4.3",
-      "type": "new",
-      "description": "Regression for Clustered Binary Outcomes with Few Clusters",
-      "url": "https://cran.r-project.org/package=fewclust",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "finid",
-      "version": "0.1.1",
-      "type": "new",
-      "description": "Validation and Normalization of Financial Identifiers",
-      "url": "https://cran.r-project.org/package=finid",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "flatratemath",
-      "version": "0.2.0",
-      "type": "new",
-      "description": "Benchmark Math for Flat-Rate Software Subscriptions",
-      "url": "https://cran.r-project.org/package=flatratemath",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "flextable",
-      "version": "0.10.5",
-      "type": "updated",
-      "description": "Functions for Tabular Reporting - [diffify](https://diffify.com/R/flextable)",
-      "url": "https://cran.r-project.org/package=flextable",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "galah",
-      "version": "2.4.0",
-      "type": "updated",
-      "description": "Biodiversity Data from the GBIF Node Network - [diffify](https://diffify.com/R/galah)",
-      "url": "https://cran.r-project.org/package=galah",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "gamfluence",
-      "version": "0.1.1",
-      "type": "new",
-      "description": "Deletion Influence Diagnostics for 'mgcv' Additive Models",
-      "url": "https://cran.r-project.org/package=gamfluence",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "ggiraph",
-      "version": "0.9.7",
-      "type": "updated",
-      "description": "Make 'ggplot2' Graphics Interactive - [diffify](https://diffify.com/R/ggiraph)",
-      "url": "https://cran.r-project.org/package=ggiraph",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "gridpin",
-      "version": "0.10.0",
-      "type": "updated",
-      "description": "Offline geocoding with one file per country: this release adds Poland and New Zealand, 13 countries in total. Installs from R-universe, not on CRAN.",
-      "url": "https://gridpin.r-universe.dev/gridpin",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "horizonclaims",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Claims About the Risk at a Fixed Time from Censored Data",
-      "url": "https://cran.r-project.org/package=horizonclaims",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "immunarch",
-      "version": "0.11.0",
-      "type": "updated",
-      "description": "Multi-Modal Immune Repertoire Analytics for Immunotherapy and Vaccine Design in R - [diffify](https://diffify.com/R/immunarch)",
-      "url": "https://cran.r-project.org/package=immunarch",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "jmpread",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Read 'JMP' Binary Data Tables in Native R",
-      "url": "https://cran.r-project.org/package=jmpread",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "knbsdata",
-      "version": "0.5.0",
-      "type": "new",
-      "description": "Discover, Retrieve and Cite Official Kenyan Statistics",
-      "url": "https://cran.r-project.org/package=knbsdata",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "largecardinals",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Symbolic Large Cardinals and Scoped Finite Mathematical Models",
-      "url": "https://cran.r-project.org/package=largecardinals",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "locuszoomr",
-      "version": "1.4.0",
-      "type": "updated",
-      "description": "Gene Locus Plot with Gene Annotations - [diffify](https://diffify.com/R/locuszoomr)",
-      "url": "https://cran.r-project.org/package=locuszoomr",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "manifoldsR",
-      "version": "0.5.0",
-      "type": "new",
-      "description": "Fast Low-Dimensional Embeddings and Clustering via 'Rust'",
-      "url": "https://cran.r-project.org/package=manifoldsR",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "mclust",
-      "version": "6.1.4",
-      "type": "updated",
-      "description": "Gaussian Mixture Modelling for Model-Based Clustering, Classification, and Density Estimation - [diffify](https://diffify.com/R/mclust)",
-      "url": "https://cran.r-project.org/package=mclust",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "metascience",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Catalogue and Shared Infrastructure for Open Metascience Tools",
-      "url": "https://cran.r-project.org/package=metascience",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "mosaicresid",
-      "version": "0.1.1",
-      "type": "new",
-      "description": "Residual-Shaded Mosaic Plots for 'ggplot2'",
-      "url": "https://cran.r-project.org/package=mosaicresid",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "nctools",
-      "version": "0.2.0",
-      "type": "new",
-      "description": "Tools for Manipulating netCDF Files",
-      "url": "https://cran.r-project.org/package=nctools",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "officer",
-      "version": "0.7.9",
-      "type": "updated",
-      "description": "Manipulation of Microsoft Word, PowerPoint and Excel Documents - [diffify](https://diffify.com/R/officer)",
-      "url": "https://cran.r-project.org/package=officer",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "openair",
-      "version": "3.2.0",
-      "type": "updated",
-      "description": "Tools for the Analysis of Air Pollution Data - [diffify](https://diffify.com/R/openair)",
-      "url": "https://cran.r-project.org/package=openair",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "pamflow",
-      "version": "0.6.1",
-      "type": "new",
-      "description": "End-to-End Passive Acoustic Monitoring Workflow",
-      "url": "https://cran.r-project.org/package=pamflow",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "performance",
-      "version": "0.20.0",
-      "type": "updated",
-      "description": "Assessment of Regression Models Performance - [diffify](https://diffify.com/R/performance)",
-      "url": "https://cran.r-project.org/package=performance",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "pharos",
-      "version": "0.1.6",
-      "type": "new",
-      "description": "Descriptive Statistics Graphics and Utilities",
-      "url": "https://cran.r-project.org/package=pharos",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "pimeta",
-      "version": "1.1.4",
-      "type": "updated",
-      "description": "Prediction Intervals for Random-Effects Meta-Analysis - [diffify](https://diffify.com/R/pimeta)",
-      "url": "https://cran.r-project.org/package=pimeta",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "poilog",
-      "version": "0.5.0",
-      "type": "updated",
-      "description": "Poisson Lognormal and Bivariate Poisson Lognormal Distribution - [diffify](https://diffify.com/R/poilog)",
-      "url": "https://cran.r-project.org/package=poilog",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "posterior",
-      "version": "1.8.0",
-      "type": "updated",
-      "description": "Tools for Working with Posterior Distributions - [diffify](https://diffify.com/R/posterior)",
-      "url": "https://cran.r-project.org/package=posterior",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "precisionenvelope",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Sharp Precision Envelopes for Outcomes Missing at Random",
-      "url": "https://cran.r-project.org/package=precisionenvelope",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "processx",
-      "version": "3.10.0",
-      "type": "updated",
-      "description": "Execute and Control System Processes - [diffify](https://diffify.com/R/processx)",
-      "url": "https://cran.r-project.org/package=processx",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "projpred",
-      "version": "3.0.0",
-      "type": "updated",
-      "description": "Projection Predictive Feature Selection - [diffify](https://diffify.com/R/projpred)",
-      "url": "https://cran.r-project.org/package=projpred",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "rairai",
-      "version": "0.2.7",
-      "type": "new",
-      "description": "Model Context Protocol Server for Package Intelligence",
-      "url": "https://cran.r-project.org/package=rairai",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "replayr",
-      "version": "0.4.0",
-      "type": "new",
-      "description": "Read Input Recordings of Video Games",
-      "url": "https://cran.r-project.org/package=replayr",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "revdbayes",
-      "version": "1.5.8",
-      "type": "updated",
-      "description": "Ratio-of-Uniforms Sampling for Bayesian Extreme Value Analysis - [diffify](https://diffify.com/R/revdbayes)",
-      "url": "https://cran.r-project.org/package=revdbayes",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "rice",
-      "version": "2.4.1",
-      "type": "updated",
-      "description": "Radiocarbon Equations - [diffify](https://diffify.com/R/rice)",
-      "url": "https://cran.r-project.org/package=rice",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "rnndescent",
-      "version": "0.3.0",
-      "type": "updated",
-      "description": "Nearest Neighbor Descent Method for Approximate Nearest Neighbors - [diffify](https://diffify.com/R/rnndescent)",
-      "url": "https://cran.r-project.org/package=rnndescent",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "roll",
-      "version": "1.2.1",
-      "type": "updated",
-      "description": "Rolling and Expanding Statistics - [diffify](https://diffify.com/R/roll)",
-      "url": "https://cran.r-project.org/package=roll",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "rsconnect",
-      "version": "1.12.0",
-      "type": "updated",
-      "description": "Deploy Docs, Apps, and APIs to 'Posit Connect', 'shinyapps.io', and 'RPubs' - [diffify](https://diffify.com/R/rsconnect)",
-      "url": "https://cran.r-project.org/package=rsconnect",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "rules",
-      "version": "1.1.0",
-      "type": "updated",
-      "description": "Model Wrappers for Rule-Based Models - [diffify](https://diffify.com/R/rules)",
-      "url": "https://cran.r-project.org/package=rules",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "safeconduct",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Fetch Files Through a Real Browser When a Plain Request is Refused",
-      "url": "https://cran.r-project.org/package=safeconduct",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "seqout",
-      "version": "0.2.8",
-      "type": "new",
-      "description": "Client for Querying the 'Seqout' Genomics Metadata Database",
-      "url": "https://cran.r-project.org/package=seqout",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "shinyglass",
-      "version": "0.6.0",
-      "type": "updated",
-      "description": "Liquid Glass themes for Shiny. This version adds a mouse-following shine on cards and buttons, a shrinking top bar on dashboards, glass sliders and progress bars, and a motion = FALSE switch.",
-      "url": "https://cran.r-project.org/package=shinyglass",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "ssrfr",
-      "version": "1.0.0",
-      "type": "new",
-      "description": "Server-Side Request Forgery Guard for Outbound Requests",
-      "url": "https://cran.r-project.org/package=ssrfr",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "statacompat",
-      "version": "1.0",
-      "type": "new",
-      "description": "Reproduce Selected 'Stata' Expression and Missing-Value Semantics",
-      "url": "https://cran.r-project.org/package=statacompat",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "statelier",
-      "version": "0.2.0",
-      "type": "new",
-      "description": "Confidence Intervals and Hypothesis Tests with a Consistent Layout",
-      "url": "https://cran.r-project.org/package=statelier",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "survivalGPU",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Fast and Scalable Implementations for Survival Models",
-      "url": "https://cran.r-project.org/package=survivalGPU",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "survlearning",
-      "version": "0.3.5",
-      "type": "new",
-      "description": "Unified Statistical Learning for Survival and Reliability",
-      "url": "https://cran.r-project.org/package=survlearning",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "systemfonts",
-      "version": "1.3.4",
-      "type": "updated",
-      "description": "System Native Font Finding - [diffify](https://diffify.com/R/systemfonts)",
-      "url": "https://cran.r-project.org/package=systemfonts",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "tarchetypes",
-      "version": "0.14.2",
-      "type": "updated",
-      "description": "Archetypes for Targets - [diffify](https://diffify.com/R/tarchetypes)",
-      "url": "https://cran.r-project.org/package=tarchetypes",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "targets",
-      "version": "1.12.1",
-      "type": "updated",
-      "description": "Dynamic Function-Oriented 'Make'-Like Declarative Pipelines - [diffify](https://diffify.com/R/targets)",
-      "url": "https://cran.r-project.org/package=targets",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "taxaudit",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "Taxonomic Audit, Character Ontology, and Pairwise Diagnosability",
-      "url": "https://cran.r-project.org/package=taxaudit",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "terra",
-      "version": "1.9-60",
-      "type": "updated",
-      "description": "Spatial Data Analysis - [diffify](https://diffify.com/R/terra)",
-      "url": "https://cran.r-project.org/package=terra",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "textshaping",
-      "version": "1.1.0",
-      "type": "updated",
-      "description": "Bindings to the 'HarfBuzz' and 'Fribidi' Libraries for Text Shaping - [diffify](https://diffify.com/R/textshaping)",
-      "url": "https://cran.r-project.org/package=textshaping",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "tm.hyslaw",
-      "version": "0.2.0",
-      "type": "new",
-      "description": "'teal' Modules for Hy's Law Monitoring and Evaluation of Drug-Induced Serious Hepatotoxicity (eDISH) Plots",
-      "url": "https://cran.r-project.org/package=tm.hyslaw",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "tm.ttni",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "'teal' Module for Time-to-Next-Intervention and Time-to-Event Tables",
-      "url": "https://cran.r-project.org/package=tm.ttni",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "tokenusagedata",
-      "version": "0.1.0",
-      "type": "new",
-      "description": "AI Token Prices, Context Windows and Model Sizes",
-      "url": "https://cran.r-project.org/package=tokenusagedata",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "vapour",
-      "version": "0.20.0",
-      "type": "updated",
-      "description": "Access to the 'Geospatial Data Abstraction Library' ('GDAL') - [diffify](https://diffify.com/R/vapour)",
-      "url": "https://cran.r-project.org/package=vapour",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "vegan",
-      "version": "2.7-8",
-      "type": "updated",
-      "description": "Community Ecology Package - [diffify](https://diffify.com/R/vegan)",
-      "url": "https://cran.r-project.org/package=vegan",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "visNICE",
-      "version": "1.0.0",
-      "type": "new",
-      "description": "Visualise NICE Guidance Documents in a Network",
-      "url": "https://cran.r-project.org/package=visNICE",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "webserver",
-      "version": "1.0-1",
-      "type": "new",
-      "description": "Web/HTTP Server for R",
-      "url": "https://cran.r-project.org/package=webserver",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "xplorerr",
-      "version": "0.2.1",
-      "type": "updated",
-      "description": "Tools for Interactive Data Exploration - [diffify](https://diffify.com/R/xplorerr)",
-      "url": "https://cran.r-project.org/package=xplorerr",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
-    },
-    {
-      "package_name": "yardstick",
-      "version": "1.5.0",
-      "type": "updated",
-      "description": "Tidy Characterizations of Model Performance - [diffify](https://diffify.com/R/yardstick)",
-      "url": "https://cran.r-project.org/package=yardstick",
-      "post_date": "2026-11-30",
-      "week": "2026-W49"
     }
   ]
 }

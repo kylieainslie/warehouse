@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-13T15:45:23Z",
+  "updated": "2026-12-20T07:50:59Z",
   "hidden_gems": [
     {
       "name": "unmarked",
       "title": "Models for Data from Unmarked Animals",
       "description": "Fits hierarchical models of animal abundance and\noccurrence to data collected using survey methods such as point\ncounts, site occupancy sampling, distance sampling, removal\nsampling, and double observ",
-      "version": "1.5.2.9002",
+      "version": "1.5.2.9005",
       "stars": 12,
-      "score": 13.4863,
+      "score": 13.5255,
       "usedby": 17,
       "published": "",
       "created": "",
@@ -86,6 +86,20 @@
       "user": "jinghuazhao"
     },
     {
+      "name": "nlmixr2est",
+      "title": "Nonlinear Mixed Effects Models in Population PK/PD, Estimation\nRoutines",
+      "description": "Fit and compare nonlinear mixed-effects models in\ndifferential equations with flexible dosing information\ncommonly seen in pharmacokinetics and pharmacodynamics\n(Almquist, Leander, and Jirstrand 2015\n",
+      "version": "7.2.1",
+      "stars": 14,
+      "score": 11.4681,
+      "usedby": 13,
+      "published": "",
+      "created": "",
+      "maintainer": "Matthew Fidler",
+      "url": "https://nlmixr2.r-universe.dev/nlmixr2est",
+      "user": "nlmixr2"
+    },
+    {
       "name": "Rcmdr",
       "title": "R Commander",
       "description": "A platform-independent basic-statistics GUI (graphical\nuser interface) for R, based on the tcltk package.",
@@ -126,20 +140,6 @@
       "maintainer": "Matthew Denwood",
       "url": "https://ku-awdc.r-universe.dev/runjags",
       "user": "ku-awdc"
-    },
-    {
-      "name": "nlmixr2est",
-      "title": "Nonlinear Mixed Effects Models in Population PK/PD, Estimation\nRoutines",
-      "description": "Fit and compare nonlinear mixed-effects models in\ndifferential equations with flexible dosing information\ncommonly seen in pharmacokinetics and pharmacodynamics\n(Almquist, Leander, and Jirstrand 2015\n",
-      "version": "7.2.1",
-      "stars": 15,
-      "score": 11.433,
-      "usedby": 13,
-      "published": "",
-      "created": "",
-      "maintainer": "Matthew Fidler",
-      "url": "https://nlmixr2.r-universe.dev/nlmixr2est",
-      "user": "nlmixr2"
     },
     {
       "name": "EnvStats",
@@ -215,9 +215,9 @@
       "name": "gsDesign",
       "title": "Group Sequential Design",
       "description": "Derives group sequential clinical trial designs and\ndescribes their properties. Particular focus on time-to-event,\nbinary, and continuous outcomes. Largely based on methods\ndescribed in Jennison, Chri",
-      "version": "4.0.0",
+      "version": "4.0.0.9003",
       "stars": 63,
-      "score": 14.8688,
+      "score": 14.8632,
       "usedby": 8,
       "published": "",
       "created": "",
@@ -243,9 +243,9 @@
       "name": "riskRegression",
       "title": "Risk Regression Models and Prediction Scores for Survival\nAnalysis with Competing Risks",
       "description": "Implementation of the following methods for event history\nanalysis. Risk regression models for survival endpoints also in\nthe presence of competing risks are fitted using binomial\nregression based on ",
-      "version": "2026.11.25",
-      "stars": 59,
-      "score": 14.3781,
+      "version": "2026.12.19",
+      "stars": 58,
+      "score": 14.394,
       "usedby": 52,
       "published": "",
       "created": "",
@@ -259,7 +259,7 @@
       "description": "Implementation of various statistical models for\nmultivariate event history data\n<doi:10.1007/s10985-013-9244-x>. Including multivariate\ncumulative incidence models <doi:10.1002/sim.6016>, and\nbivaria",
       "version": "1.3.13",
       "stars": 17,
-      "score": 14.1967,
+      "score": 14.2008,
       "usedby": 56,
       "published": "",
       "created": "",
@@ -268,18 +268,18 @@
       "user": "kkholst"
     },
     {
-      "name": "phylobase",
-      "title": "Base Package for Phylogenetic Structures and Comparative Data",
-      "description": "Provides a base S4 class for comparative methods,\nincorporating one or more trees and trait data.",
-      "version": "0.8.12",
-      "stars": 20,
-      "score": 11.4789,
-      "usedby": 19,
+      "name": "scran",
+      "title": "Methods for Single-Cell RNA-Seq Data Analysis",
+      "description": "Implements miscellaneous functions for interpretation of\nsingle-cell RNA-seq data. Methods are provided for assignment\nof cell cycle phase, detection of highly variable and\nsignificantly correlated ge",
+      "version": "1.43.0",
+      "stars": 48,
+      "score": 13.7258,
+      "usedby": 42,
       "published": "",
       "created": "",
-      "maintainer": "Francois Michonneau",
-      "url": "https://fmichonneau.r-universe.dev/phylobase",
-      "user": "fmichonneau"
+      "maintainer": "Aaron Lun",
+      "url": "https://bioc.r-universe.dev/scran",
+      "user": "bioc"
     }
   ]
 }

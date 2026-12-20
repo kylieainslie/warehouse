@@ -1,6 +1,6 @@
 [
   {
-    "id": 9953,
+    "id": 9968,
     "package_name": "bbr",
     "title": "R package for bbi",
     "description": "R package for making calls to bbi for running",
@@ -13,7 +13,7 @@
     "stars": 27
   },
   {
-    "id": 9954,
+    "id": 9969,
     "package_name": "bbr.bayes",
     "title": "Bayesian modeling with BBR",
     "description": "This package extends the BBR package for Bayesian modeling.",
@@ -26,7 +26,7 @@
     "stars": 6
   },
   {
-    "id": 15883,
+    "id": 15914,
     "package_name": "ghpm",
     "title": "GHPM",
     "description": "Github Project Manager",
@@ -39,7 +39,7 @@
     "stars": 2
   },
   {
-    "id": 19271,
+    "id": 19313,
     "package_name": "metrumrg",
     "title": "Pharmacometric Tools for Data Preparation, Modeling, Simulation,",
     "description": "",
@@ -52,7 +52,7 @@
     "stars": 3
   },
   {
-    "id": 19897,
+    "id": 19941,
     "package_name": "mpn.scorecard",
     "title": "Generate a scorecard with various measures of R package quality and risk",
     "description": "Collects various measures of quality and risk-of-use for an R package",
@@ -65,7 +65,7 @@
     "stars": 3
   },
   {
-    "id": 19932,
+    "id": 19976,
     "package_name": "mrgda",
     "title": "Tools for Data Assembly",
     "description": "Run various tests on an NMTRAN dataset to validate it prior to modeling.",
@@ -78,11 +78,11 @@
     "stars": 4
   },
   {
-    "id": 19933,
+    "id": 19977,
     "package_name": "mrggsave",
     "title": "Save and Arrange Annotated Plots",
     "description": "Plots are annotated with the name of the generating",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "maintainer": "Kyle Baron <kyleb@metrumrg.com>",
     "url": "https://github.com/metrumresearchgroup/mrggsave",
     "exports": [],
@@ -91,7 +91,7 @@
     "stars": 0
   },
   {
-    "id": 19934,
+    "id": 19978,
     "package_name": "mrgmisc",
     "title": "MRG Helpers",
     "description": "Metrum Research Group Helper Functions.",
@@ -104,7 +104,7 @@
     "stars": 4
   },
   {
-    "id": 19935,
+    "id": 19979,
     "package_name": "mrgsim.ds",
     "title": "'Apache' 'Arrow' Dataset-Backed Simulation Outputs for 'mrgsolve'",
     "description": "Provides an 'Apache' 'Arrow'-backed simulation output",
@@ -117,7 +117,7 @@
     "stars": 0
   },
   {
-    "id": 19938,
+    "id": 19982,
     "package_name": "mrgsolve",
     "title": "Simulate from ODE-Based Models",
     "description": "Fast simulation from ordinary differential equation",
@@ -130,11 +130,11 @@
     "stars": 175,
     "cran_version": "2.0.1",
     "published": "2026-05-20",
-    "downloads": 2449,
+    "downloads": 2815,
     "revdeps": 6
   },
   {
-    "id": 19939,
+    "id": 19983,
     "package_name": "mrgvalidate",
     "title": "Create Validation Docs For R Packages",
     "description": "R package for generating validation documents for other R packages developed by Metrum.",
@@ -147,7 +147,7 @@
     "stars": 2
   },
   {
-    "id": 19940,
+    "id": 19984,
     "package_name": "mrgvalidatetestreference",
     "title": "Test reference for mrgvalidate",
     "description": "Frozen clone of rbabylon at",
@@ -160,7 +160,7 @@
     "stars": 0
   },
   {
-    "id": 19941,
+    "id": 19985,
     "package_name": "mrgvalprep",
     "title": "Preprocessing for mrgvalidate",
     "description": "Helpers for gathering, formatting, and preprocessing inputs to mrgvalidate.",
@@ -173,7 +173,7 @@
     "stars": 1
   },
   {
-    "id": 20633,
+    "id": 20677,
     "package_name": "nmrec",
     "title": "Read, Parse, and Modify NONMEM Control Records",
     "description": "An interface for reading records from a NONMEM control",
@@ -186,7 +186,7 @@
     "stars": 1
   },
   {
-    "id": 21449,
+    "id": 21493,
     "package_name": "paquet",
     "title": "File Streams for Big Data",
     "description": "Provides tools for creating and managing file streams in support",
@@ -199,7 +199,7 @@
     "stars": 1
   },
   {
-    "id": 22146,
+    "id": 22192,
     "package_name": "pmforest",
     "title": "Create forest plots",
     "description": "Create forest plots.",
@@ -212,7 +212,7 @@
     "stars": 2
   },
   {
-    "id": 22154,
+    "id": 22200,
     "package_name": "pmparams",
     "title": "R package for parameter tables",
     "description": "`pmparams` is a library written in R that generates clear, well-formatted parameter tables to report NONMEM model results.",
@@ -225,7 +225,7 @@
     "stars": 1
   },
   {
-    "id": 22156,
+    "id": 22202,
     "package_name": "pmplots",
     "title": "Plots for Pharmacometrics",
     "description": "Very light wrappers around 'ggplot2' plotting code tailored for",
@@ -238,7 +238,7 @@
     "stars": 12
   },
   {
-    "id": 22162,
+    "id": 22208,
     "package_name": "pmtables",
     "title": "Tables for Pharmacometrics",
     "description": "Summarize data sets and create publication-quality tables for",
@@ -251,7 +251,7 @@
     "stars": 11
   },
   {
-    "id": 22837,
+    "id": 22884,
     "package_name": "qctools",
     "title": "QC Management and Helpers",
     "description": "Create, append and review the QC log. Provides helper functions for completing QC tasks.",
@@ -264,7 +264,7 @@
     "stars": 1
   },
   {
-    "id": 23921,
+    "id": 23970,
     "package_name": "review",
     "title": "QC Management and Helpers",
     "description": "Functions for managing logs of reviews of subversioned",
@@ -277,7 +277,7 @@
     "stars": 2
   },
   {
-    "id": 24488,
+    "id": 24538,
     "package_name": "rrsq",
     "title": "R interface to r simple queue (rsq)",
     "description": "An R interface to r simple queue (rsq).",
@@ -290,7 +290,7 @@
     "stars": 1
   },
   {
-    "id": 25743,
+    "id": 25800,
     "package_name": "simpar",
     "title": "Create Parameters for Simulation with Uncertainty",
     "description": "Given the parameter estimates of a mixed effect model, this",
@@ -303,7 +303,7 @@
     "stars": 3
   },
   {
-    "id": 29264,
+    "id": 29331,
     "package_name": "yspec",
     "title": "Data Specification for Pharmacometrics",
     "description": "Generate Define.pdf from yaml specification.",

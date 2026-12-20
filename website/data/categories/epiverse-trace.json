@@ -1,6 +1,6 @@
 [
   {
-    "id": 13844,
+    "id": 13867,
     "package_name": "epiparameter",
     "title": "Classes and Helper Functions for Working with Epidemiological\nParameters",
     "description": "Classes and helper functions for loading, extracting,\nconverting, manipulating, plotting and aggregating\nepidemiological parameters for infectious diseases.\nEpidemiological parameters extracted from the literature are\nloaded from the 'epiparameterDB' R package.",
@@ -49,12 +49,12 @@
     "stars": 39,
     "cran_version": "0.4.1",
     "published": "2025-01-24",
-    "downloads": 534,
+    "downloads": 450,
     "revdeps": 1,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/epiparameter/HEAD/man/figures/logo.png"
   },
   {
-    "id": 18301,
+    "id": 18340,
     "package_name": "linelist",
     "title": "Tagging and Validating Epidemiological Data",
     "description": "Provides tools to help storing and handling case line list\ndata. The 'linelist' class adds a tagging system to classical\n'data.frame' objects to identify key epidemiological data such\nas dates of symptom onset, epidemiological case definition,\nage, gender or disease outcome. Once tagged, these variables\ncan be seamlessly used in downstream analyses, making data\npipelines more robust and reliable.",
@@ -89,12 +89,12 @@
     "stars": 11,
     "cran_version": "2.0.1",
     "published": "2025-06-25",
-    "downloads": 1148,
+    "downloads": 1219,
     "revdeps": 2,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/linelist/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 13815,
+    "id": 13838,
     "package_name": "epichains",
     "title": "Simulating and Analysing Transmission Chain Statistics Using\nBranching Process Models",
     "description": "Provides methods to simulate and analyse the size and\nlength of branching processes with an arbitrary offspring\ndistribution. These can be used, for example, to analyse the\ndistribution of chain sizes or length of infectious disease\noutbreaks, as discussed in Farrington et al. (2003)\n<doi:10.1093/biostatistics/4.2.279>.",
@@ -124,12 +124,12 @@
     "stars": 10,
     "cran_version": "0.1.1",
     "published": "2024-10-14",
-    "downloads": 419,
+    "downloads": 385,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/epichains/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 25790,
+    "id": 25847,
     "package_name": "simulist",
     "title": "Simulate Disease Outbreak Line List and Contacts Data",
     "description": "Tools to simulate realistic raw case data for an epidemic\nin the form of line lists and contacts using a branching\nprocess. Simulated outbreaks are parameterised with\nepidemiological parameters and can have age-structured\npopulations, age-stratified hospitalisation and death risk and\ntime-varying case fatality risk.",
@@ -155,12 +155,12 @@
     "stars": 11,
     "cran_version": "0.7.0",
     "published": "2026-02-06",
-    "downloads": 420,
+    "downloads": 441,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/simulist/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 14564,
+    "id": 14589,
     "package_name": "finalsize",
     "title": "Calculate the Final Size of an Epidemic",
     "description": "Calculate the final size of a\nsusceptible-infectious-recovered epidemic in a population with\ndemographic variation in contact patterns and susceptibility to\ndisease, as discussed in Miller (2012)\n<doi:10.1007/s11538-012-9749-6>.",
@@ -186,12 +186,12 @@
     "stars": 15,
     "cran_version": "0.2.1",
     "published": "2024-04-09",
-    "downloads": 563,
+    "downloads": 565,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/finalsize/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 11073,
+    "id": 11091,
     "package_name": "cfr",
     "title": "Estimate Disease Severity and Case Ascertainment",
     "description": "Estimate the severity of a disease and ascertainment of\ncases, as discussed in Nishiura et al. (2009)\n<doi:10.1371/journal.pone.0006852>.",
@@ -219,12 +219,12 @@
     "stars": 15,
     "cran_version": "0.2.0",
     "published": "2025-02-21",
-    "downloads": 503,
+    "downloads": 451,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/cfr/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 26892,
+    "id": 26951,
     "package_name": "superspreading",
     "title": "Understand Individual-Level Variation in Infectious Disease\nTransmission",
     "description": "Estimate and understand individual-level variation in\ntransmission. Implements density and cumulative compound\nPoisson discrete distribution functions (Kremer et al. (2021)\n<doi:10.1038/s41598-021-93578-x>), as well as functions to\ncalculate infectious disease outbreak statistics given\nepidemiological parameters on individual-level transmission;\nincluding the probability of an outbreak becoming an\nepidemic/extinct (Kucharski et al. (2020)\n<doi:10.1016/S1473-3099(20)30144-4>), or the cluster size\nstatistics, e.g. what proportion of cases cause X\\% of\ntransmission (Lloyd-Smith et al. (2005)\n<doi:10.1038/nature04153>).",
@@ -254,12 +254,12 @@
     "stars": 5,
     "cran_version": "0.4.0",
     "published": "2025-07-15",
-    "downloads": 398,
+    "downloads": 402,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/superspreading/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 28473,
+    "id": 28541,
     "package_name": "vaccineff",
     "title": "Estimate Vaccine Effectiveness Based on Different Study Designs",
     "description": "Provides tools for estimating vaccine effectiveness and\nrelated metrics. The 'vaccineff_data' class manages key\nfeatures for preparing, visualizing, and organizing cohort\ndata, as well as estimating vaccine effectiveness. The results\nand model performance are assessed using the 'vaccineff' class.",
@@ -280,12 +280,12 @@
     "stars": 17,
     "cran_version": "1.0.4",
     "published": "2026-10-21",
-    "downloads": 827,
+    "downloads": 874,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/vaccineff/HEAD/man/figures/logo.png"
   },
   {
-    "id": 13821,
+    "id": 13844,
     "package_name": "epidemics",
     "title": "Composable Epidemic Scenario Modelling",
     "description": "A library of compartmental epidemic models taken from the\npublished literature, and classes to represent affected\npopulations, public health response measures including\nnon-pharmaceutical interventions on social contacts,\nnon-pharmaceutical and pharmaceutical interventions that affect\ndisease transmissibility, vaccination regimes, and disease\nseasonality, which can be combined to compose epidemic scenario\nmodels.",
@@ -333,7 +333,7 @@
     "logo": "https://raw.githubusercontent.com/epiverse-trace/epidemics/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 11317,
+    "id": 11336,
     "package_name": "cleanepi",
     "title": "Clean and Standardize Epidemiological Data",
     "description": "Cleaning and standardizing tabular data package, tailored\nspecifically for curating epidemiological data. It streamlines\nvarious data cleaning tasks that are typically expected when\nworking with datasets in epidemiology. It returns the processed\ndata in the same format, and generates a comprehensive report\ndetailing the outcomes of each cleaning task.",
@@ -372,12 +372,12 @@
     "stars": 14,
     "cran_version": "1.1.2",
     "published": "2025-10-29",
-    "downloads": 536,
+    "downloads": 494,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/cleanepi/HEAD/inst/extdata/logo.svg"
   },
   {
-    "id": 23591,
+    "id": 23639,
     "package_name": "readepi",
     "title": "Read Data from Relational Database Management Systems and Health\nInformation Systems",
     "description": "Import Data from Relational Database Management Systems\n(RDBMS) and Health Information Systems ('HIS'). The current\nversion of the package supports importing data from RDBMS\nincluding 'MS SQL', 'MySQL', 'PostGRESQL', and 'SQLite', as\nwell as from two HIS platforms: 'DHIS2' and 'SORMAS'.",
@@ -412,31 +412,9 @@
     "stars": 6,
     "cran_version": "1.0.6",
     "published": "2026-04-23",
-    "downloads": 459,
+    "downloads": 445,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/readepi/HEAD/man/figures/logo.svg"
-  },
-  {
-    "id": 13845,
-    "package_name": "epiparameterDB",
-    "title": "Database of Epidemiological Parameters",
-    "description": "A data package containing a database of epidemiological\nparameters. It stores the data for the 'epiparameter' R\npackage. Epidemiological parameter estimates are extracted from\nthe literature.",
-    "version": "0.1.0.9000",
-    "maintainer": "Joshua W. Lambert <joshua.lambert@lshtm.ac.uk>",
-    "url": "https://github.com/epiverse-trace/epiparameterDB/,\nhttps://epiverse-trace.github.io/epiparameterDB/",
-    "exports": [],
-    "topics": [
-      ["data-package"],
-      ["epidemiology"],
-      ["epiverse"]
-    ],
-    "score": 5.9542,
-    "stars": 3,
-    "cran_version": "0.1.0",
-    "published": "2024-11-28",
-    "downloads": 474,
-    "revdeps": 1,
-    "logo": "https://raw.githubusercontent.com/epiverse-trace/epiparameterDB/HEAD/man/figures/logo.svg"
   },
   {
     "id": 1486,
@@ -479,12 +457,12 @@
     "stars": 12,
     "cran_version": "1.0.0",
     "published": "2025-03-06",
-    "downloads": 497,
+    "downloads": 420,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/ColOpenData/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 13803,
+    "id": 13826,
     "package_name": "epiCo",
     "title": "Statistical and Viz Tools for Vector-Borne Diseases in Colombia",
     "description": "Provides statistical and visualization tools for the\nanalysis of demographic indicators, and spatio-temporal\nbehavior and characterization of outbreaks of vector-borne\ndiseases (VBDs) in Colombia. It implements travel times\nestimated in Bravo-Vega C., Santos-Vega M., & Cordovez J.M.\n(2022), and the endemic channel method (Bortman, M.  (1999)\n<https://iris.paho.org/handle/10665.2/8562>).",
@@ -518,12 +496,34 @@
     "stars": 12,
     "cran_version": "1.0.1",
     "published": "2025-01-15",
-    "downloads": 417,
+    "downloads": 368,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/epiCo/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 25827,
+    "id": 13868,
+    "package_name": "epiparameterDB",
+    "title": "Database of Epidemiological Parameters",
+    "description": "A data package containing a database of epidemiological\nparameters. It stores the data for the 'epiparameter' R\npackage. Epidemiological parameter estimates are extracted from\nthe literature.",
+    "version": "0.1.0.9000",
+    "maintainer": "Joshua W. Lambert <joshua.lambert@lshtm.ac.uk>",
+    "url": "https://github.com/epiverse-trace/epiparameterDB/,\nhttps://epiverse-trace.github.io/epiparameterDB/",
+    "exports": [],
+    "topics": [
+      ["data-package"],
+      ["epidemiology"],
+      ["epiverse"]
+    ],
+    "score": 5.7324,
+    "stars": 3,
+    "cran_version": "0.1.0",
+    "published": "2024-11-28",
+    "downloads": 432,
+    "revdeps": 1,
+    "logo": "https://raw.githubusercontent.com/epiverse-trace/epiparameterDB/HEAD/man/figures/logo.svg"
+  },
+  {
+    "id": 25883,
     "package_name": "sivirep",
     "title": "Data Wrangling and Automated Reports from 'SIVIGILA' Source",
     "description": "Data wrangling, pre-processing, and generating automated\nreports from Colombia's epidemiological surveillance system,\n'SIVIGILA' <https://portalsivigila.ins.gov.co/>. It provides a\ncustomizable R Markdown template for analysis and automatic\ngeneration of epidemiological reports that can be adapted to\nlocal, regional, and national contexts. This tool offers a\nstandardized and reproducible workflow that helps to reduce\nmanual labor and potential errors in report generation,\nimproving their efficiency and consistency.",
@@ -603,7 +603,7 @@
     "logo": "https://raw.githubusercontent.com/epiverse-trace/sivirep/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 20833,
+    "id": 20877,
     "package_name": "numberize",
     "title": "Convert Words to Numbers in Multiple Languages",
     "description": "Converts written out numbers into their equivalent\nnumbers. Supports numbers written out in English, French, or\nSpanish.",
@@ -620,12 +620,12 @@
     "stars": 4,
     "cran_version": "1.0.2",
     "published": "2025-04-08",
-    "downloads": 508,
+    "downloads": 464,
     "revdeps": 1,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/numberize/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 27916,
+    "id": 27981,
     "package_name": "tracetheme",
     "title": "A 'ggplot2' Theme and Scale Using 'Epiverse-TRACE' Visual Style",
     "description": "A 'ggplot2' theme and scale using 'Epiverse-TRACE' visual\nstyle, colour scheme, and visualisation guidelines.",
@@ -640,7 +640,7 @@
     "stars": 1
   },
   {
-    "id": 13851,
+    "id": 13874,
     "package_name": "episoap",
     "title": "A Store of Outbreak Analytics Pipelines",
     "description": "A store of outbreak analytics pipelines using different",
@@ -654,7 +654,7 @@
     "logo": "https://raw.githubusercontent.com/epiverse-trace/episoap/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 24784,
+    "id": 24837,
     "package_name": "safeframe",
     "title": "Generic Data Tagging and Validation Tool",
     "description": "Provides tools to help tag and validate data according to user-specified rules. The 'safeframe' class adds variable level attributes to 'data.frame' columns. Once tagged, these variables can be seamlessly used in downstream analyses, making data pipelines clearer, more robust, and more reliable.",
@@ -667,12 +667,12 @@
     "stars": 0,
     "cran_version": "1.0.0",
     "published": "2025-06-27",
-    "downloads": 314,
+    "downloads": 279,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/safeframe/HEAD/man/figures/logo.svg"
   },
   {
-    "id": 25346,
+    "id": 25399,
     "package_name": "serofoi",
     "title": "",
     "description": "",
@@ -685,7 +685,7 @@
     "stars": 0,
     "cran_version": "1.0.3",
     "published": "2025-03-31",
-    "downloads": 458,
+    "downloads": 419,
     "revdeps": 0,
     "logo": "https://raw.githubusercontent.com/epiverse-trace/serofoi/HEAD/man/figures/logo.png"
   }
