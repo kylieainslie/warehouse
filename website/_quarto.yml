@@ -30,6 +30,10 @@ website:
         text: Submit Package
         icon: plus-circle
 
+  page-footer:
+    left: "[Code of Conduct](https://github.com/kylieainslie/warehouse/blob/main/CODE_OF_CONDUCT.md) · MIT License"
+    right: "This site is powered by [Netlify](https://www.netlify.com)"
+
 format:
   html:
     theme: cosmo
