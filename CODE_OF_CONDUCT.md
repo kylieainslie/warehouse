@@ -48,10 +48,16 @@ comments, commits, code, wiki edits, issues, and other contributions that are
 not aligned to this Code of Conduct, and will communicate reasons for moderation
 decisions when appropriate.
 
+The Warehouse is maintained by one person, so "community leaders" in this
+document means the project maintainer.
+
 ## Scope
 
 This Code of Conduct applies within all community spaces, and also applies when
 an individual is officially representing the community in public spaces.
+For The Warehouse, community spaces include the GitHub repository (issues, pull
+requests and discussions), package reviews and package submissions made through
+the website, and any other channel run by the project.
 Examples of representing our community include using an official e-mail address,
 posting via an official social media account, or acting as an appointed
 representative at an online or offline event.
@@ -64,6 +70,17 @@ All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the
 reporter of any incident.
+
+The form does not ask for your name or email address, so you can report
+anonymously. If you would like a reply, leave contact details in the form.
+
+## Package Reviews
+
+Reviews on The Warehouse are public and are about other people's work. Reviews
+should critique packages, not people: say what worked and what didn't, and be
+specific. Reviews that are abusive, personal, discriminatory or deliberately
+misleading may be edited or removed, and the person who wrote them may be
+prevented from submitting further reviews.
 
 ## Enforcement Guidelines
 
@@ -118,7 +135,10 @@ version 2.1, available at
 <https://www.contributor-covenant.org/version/2/1/code_of_conduct.html>.
 
 Community Impact Guidelines were inspired by
-[Mozilla's code of conduct enforcement ladder][https://github.com/mozilla/inclusion].
+[Mozilla's code of conduct enforcement ladder](https://github.com/mozilla/inclusion).
+
+The sections on scope, package reviews and reporting were adapted for The
+Warehouse.
 
 For answers to common questions about this code of conduct, see the FAQ at
 <https://www.contributor-covenant.org/faq>. Translations are available at <https://www.contributor-covenant.org/translations>.
