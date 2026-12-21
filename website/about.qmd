@@ -105,6 +105,7 @@ The Warehouse is:
 - **Leave reviews**: [Share your experience →](submit-review.qmd)
 - **Contribute**: [GitHub repository →](https://github.com/kylieainslie/warehouse)
 - **Report issues**: Found a problem? Let us know!
+- **Code of Conduct**: Everyone taking part is expected to follow our [Code of Conduct →](https://github.com/kylieainslie/warehouse/blob/main/CODE_OF_CONDUCT.md). To report a concern in confidence, use [this confidential form](https://forms.gle/oWMMRV6soWPmkPKK7).
 
 ## Contact
 

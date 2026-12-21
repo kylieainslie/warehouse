@@ -150,6 +150,10 @@ Pull requests are welcome.
 
 MIT
 
+## Code of Conduct
+
+Please note that the warehouse project is released with a [Contributor Code of Conduct](https://contributor-covenant.org/version/2/1/CODE_OF_CONDUCT.html). By contributing to this project, you agree to abide by its terms.
+
 ## Credits
 
 Package data from [CRAN](https://cran.r-project.org),
