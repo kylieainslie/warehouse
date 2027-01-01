@@ -10,10 +10,10 @@ module.exports = {
     fast: 'claude-haiku-5-5',
 
     // Balanced model for complex tasks (chat, analysis)
-    balanced: 'claude-sonnet-5-5',
+    balanced: 'claude-sonnet-5-6',
 
     // Most capable model for difficult tasks (if needed)
-    powerful: 'claude-sonnet-5-5'
+    powerful: 'claude-sonnet-5-6'
   },
 
   // Rate limiting defaults (requests per window)
